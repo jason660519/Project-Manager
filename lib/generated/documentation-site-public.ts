@@ -4,7 +4,7 @@ import type { DocumentationSiteManifest } from '../documentation/types';
 
 export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
   "sync": {
-    "generatedAt": "2026-12-31T04:26:00.795Z",
+    "generatedAt": "2026-12-31T05:14:13.870Z",
     "generatorVersion": "2.0.0",
     "mode": "heuristic",
     "sourceRoot": "docs",
@@ -429,8 +429,8 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
       "folderPath": "docs/guides",
       "title": "Product Showcase",
       "summary": "Project Manager is a desktop shell for planning, dispatching, and tracking work across projects, IDE sessions, and AI agents. The screens below are captured from the application running l...",
-      "content": "\n# Product Showcase\n\nProject Manager is a desktop shell for planning, dispatching, and tracking work across projects, IDE sessions, and AI agents. The screens below are captured from the application running locally in browser mode with its bundled sample project, so every screen reflects the real interface rather than a mockup.\n\n## Project Progress Dashboard\n\n![Project Progress Dashboard with feature rows, progress bars, status selectors, dependency columns and dispatch controls](./images/showcase/dashboard-development.png)\n\n*Projects Dashboard → Desktop App Development: overall progress, per-feature status, dependency columns, and dispatch controls in a single sheet. Columns can be shown or hidden from the toolbar to match your workflow.*\n\n## Documentation Hub\n\n![Documentation Hub with folder tree, document list, rendered Markdown preview and sync summary](./images/showcase/documentation-hub.png)\n\n*The Documentation Hub reads Markdown from the project, groups it by folder, and labels every entry as public, internal, or restricted so only public pages are proposed for publishing.*\n\n## AI SDKs\n\n![AI SDKs catalogue listing Anthropic Claude models with provider tabs along the bottom](./images/showcase/ai-sdks.png)\n\n*AI SDKs keeps the provider and model catalogue in one place — Anthropic, OpenAI, Gemini, DeepSeek, Grok, and others — with per-model type, limits, and sampling defaults.*\n\n## Progress Templates\n\n![Progress Templates Setting showing a configurable column layout for the Desktop App Development template](./images/showcase/progress-templates.png)\n\n*Built-in progress templates cover more than software: Desktop App Development, Backend API Development, Hardware R&D, and Marketing Campaign templates can each be customised column by column.*\n\n## AI Assistants Control Console\n\n![AI Assistants Control Console with assistant selector, history panel, chat area and workflow tabs](./images/showcase/ai-assistant.png)\n\n*The AI Assistants Control Console brings chat, session history, skills, workflow runs, permissions, and audit history together for each assistant instance.*\n",
-      "contentHash": "af3cbf4cbbf621b0",
+      "content": "\n# Product Showcase\n\nProject Manager is a desktop shell for planning, dispatching, and tracking work across projects, IDE sessions, and AI agents. The screens below are captured from the application running locally in browser mode with its bundled sample project, so every screen reflects the real interface rather than a mockup.\n\n## Project Progress Dashboard\n\n![Project Progress Dashboard with feature rows, progress bars, status selectors, dependency columns and dispatch controls](./images/showcase/dashboard-development.png)\n\n*Projects Dashboard → Desktop App Development: overall progress, per-feature status, dependency columns, and dispatch controls in a single sheet. Columns can be shown or hidden from the toolbar to match your workflow.*\n\n## Documentation Hub\n\n![Documentation Hub with folder tree, document list, rendered Markdown preview and sync summary](./images/showcase/documentation-hub.png)\n\n*The Documentation Hub reads Markdown from the project, groups it by folder, and labels every entry as public, internal, or restricted so only public pages are proposed for publishing.*\n\n## AI SDKs\n\n![AI SDKs catalogue listing Anthropic Claude models with provider tabs along the bottom](./images/showcase/ai-sdks.png)\n\n*AI SDKs keeps the provider and model catalogue in one place — Anthropic, OpenAI, Gemini, DeepSeek, Grok, and others — with per-model type, limits, and sampling defaults.*\n\n## Progress Templates\n\n![Progress Templates Setting showing a configurable column layout for the Desktop App Development template](./images/showcase/progress-templates.png)\n\n*Built-in progress templates cover more than software: Desktop App Development, Backend API Development, Hardware R&D, and Marketing Campaign templates can each be customised column by column.*\n\n## AI Assistants Control Console\n\n![AI Assistants tab of the AI Assistants Control Console listing engineer roles, default models and allowed commands](./images/showcase/ai-assistant.png)\n\n*The AI Assistants workspace keeps every console sheet one click away along the bottom — Chat, Engineers (shown here with the default role roster), Overview, Profile, Skills, Workflow Runs, Daily Logs, Dreaming, Permissions, and Audit.*\n",
+      "contentHash": "89820e3d1a740b98",
       "readingMinutes": 2,
       "classification": "public",
       "classificationSource": "frontmatter",
@@ -449,7 +449,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:25:26.204Z"
+      "updatedAt": "2026-12-31T05:14:13.870Z"
     },
     {
       "id": "guides/standards/index",

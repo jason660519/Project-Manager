@@ -36,6 +36,6 @@ Project Manager is a desktop shell for planning, dispatching, and tracking work 
 
 ## AI Assistants Control Console
 
-![AI Assistants Control Console with assistant selector, history panel, chat area and workflow tabs](./images/showcase/ai-assistant.png)
+![AI Assistants tab of the AI Assistants Control Console listing engineer roles, default models and allowed commands](./images/showcase/ai-assistant.png)
 
-*The AI Assistants Control Console brings chat, session history, skills, workflow runs, permissions, and audit history together for each assistant instance.*
+*The AI Assistants workspace keeps every console sheet one click away along the bottom — Chat, Engineers (shown here with the default role roster), Overview, Profile, Skills, Workflow Runs, Daily Logs, Dreaming, Permissions, and Audit.*
