@@ -4,7 +4,7 @@ import type { DocumentationSiteManifest } from '../documentation/types';
 
 export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
   "sync": {
-    "generatedAt": "2026-06-22T00:16:49.375Z",
+    "generatedAt": "2026-12-31T03:59:16.099Z",
     "generatorVersion": "2.0.0",
     "mode": "heuristic",
     "sourceRoot": "docs",
@@ -197,7 +197,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "deployment"
       ],
       "warnings": [],
-      "updatedAt": "2026-05-16T20:51:36.000Z"
+      "updatedAt": "2026-12-31T03:38:47.872Z"
     },
     {
       "id": "guides/features/agent-workflows",
@@ -229,7 +229,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-06-04T09:39:12.077Z"
+      "updatedAt": "2026-12-31T03:38:47.876Z"
     },
     {
       "id": "guides/features/dispatch",
@@ -239,10 +239,10 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
       "folderSlug": "guides/features",
       "folderPath": "docs/guides/features",
       "title": "Dispatch",
-      "summary": "Dispatch sends a task from Project Manager to a local IDE or AI agent. It handles context assembly, adapter selection, and status tracking automatically. Task selected → Context assembled...",
-      "content": "\n# Dispatch\n\nDispatch sends a task from Project Manager to a local IDE or AI agent. It handles context assembly, adapter selection, and status tracking automatically.\n\n## How It Works\n\n```\nTask selected → Context assembled → Adapter invoked → IDE / Agent opens → Status updated\n```\n\n1. Project Manager assembles the task context (title, description, linked files, feature spec).\n2. The selected adapter translates context into the target IDE or agent format.\n3. The adapter opens the IDE or launches the agent CLI with the assembled prompt.\n4. Task status is updated to **in-progress** and the dispatch is logged.\n\n## Supported Adapters\n\n| Adapter | Type | Notes |\n|---|---|---|\n| VS Code | IDE | Opens workspace with task context injected |\n| Cursor | IDE | Passes task to Cursor's AI panel |\n| Windsurf | IDE | Opens with Cascade context |\n| Claude (CLI) | Agent | Launches `claude` with assembled prompt |\n\n## Dispatch History\n\nThe Dispatch panel in the sidebar shows recent dispatches with their status and timestamps. Click any entry to see the full context that was sent.\n",
-      "contentHash": "4e9bfc6fe5d28238",
-      "readingMinutes": 1,
+      "summary": "Dispatch sends a feature or task from Project Manager to a local IDE, an AI agent CLI or an agent desktop app. It handles context assembly, target selection and run tracking. Feature sele...",
+      "content": "\n# Dispatch\n\nDispatch sends a feature or task from Project Manager to a local IDE, an AI agent CLI or an agent desktop app. It handles context assembly, target selection and run tracking.\n\n## How It Works\n\n```\nFeature selected → Task Dispatch dialog → Execution target chosen → Context assembled → IDE / CLI / App launched\n```\n\n1. You open **Task Dispatch** from a feature row in the Projects Dashboard or the Features view.\n2. Project Manager assembles the task context — the feature spec, the assigned AI Engineer's role prompt, reference files, skills, and any MCP servers injected for the run.\n3. You choose the **Execution Target** (IDE / Editor, Agent CLI or Agent App). The dialog also lets you pick the AI Engineer, model, prompt template, workflow template or an auto-retry loop.\n4. The adapter runs the target's command with its `argsTemplate` (for example `claude --cwd {root} {prompt}`) or opens the IDE/app.\n5. In the Tauri app the launch is real; in browser mode dispatch produces a dry-run plan only, and local command availability cannot be verified.\n\n## Supported Adapters\n\nAdapters are configured per project in `.project-manager/config.json` (`adapters.ides`, `adapters.agents`) and merged with the built-in registry in `lib/adapters/registry.ts`. The dialog marks a target as **missing** when its command is not on your machine, and as **blocked** when the command is installed but disabled by the System CLI policy (enable it in Integrations Hub → Commands).\n\n| Adapter id | Type | Command | Source |\n|---|---|---|---|\n| `claude-code` | Agent CLI | `claude` | Ships in the repo's `.project-manager/config.json` |\n| `codex` | Agent CLI | `codex` | Ships in the repo's `.project-manager/config.json` |\n| `cursor` | IDE | `cursor` | Ships in the repo's `.project-manager/config.json` |\n| `Trae` | IDE | `trae` | Built-in |\n| `VSCode` | IDE | `code` | Built-in |\n| `Antigravity` | IDE | `antigravity` | Built-in |\n| `Kiro` | IDE | `kiro` | Built-in |\n| `openai-cli` | Agent CLI | `openai` | Built-in |\n| `xmux` | Agent CLI | `cmux` | Built-in (`cmux` is an alias for `xmux`) |\n| `codex-app` | Agent App | `open -a Codex` | Built-in; Project Manager opens the desktop app but cannot stream logs or kill it |\n| `anthropic-app` | Agent App | `open -a Claude` | Built-in; same limitation as `codex-app` |\n\nNew project scaffolds (`lib/storage/createProjectScaffold.ts`) start with the IDEs `Cursor` and `VSCode` and the agent CLIs `claude-code` and `codex`. Edit the project's `.project-manager/config.json` to add, remove or re-point targets.\n\n## Launch Options\n\nThe Task Dispatch dialog offers several ways to launch the selected target:\n\n- **Dispatch** — hand the assembled prompt to the chosen execution target.\n- **Run in Project Manager** — a PM-managed run whose logs and kill action are supported.\n- **Open CLI in Terminal** — open a terminal with the prepared command line.\n- **Open in IDE** / **Open in App** — open the IDE or desktop app for the task.\n- **Background** — keep the dialog open while the run continues.\n\n## Browser Mode vs Tauri App\n\n| Capability | Browser mode | Tauri app |\n|---|---|---|\n| Target availability preflight | Not available | Checks the command on this machine |\n| Agent CLI dispatch | Dry-run plan only | Real execution |\n| PM-managed run logs and kill | Not available | Supported |\n| IDE / App launch | Dry-run only | Real launch |\n\nFor the end-to-end walkthrough of adding a project and choosing your first target, see [Getting Started](../getting-started.md).\n",
+      "contentHash": "e8d48d40c2ae2e6e",
+      "readingMinutes": 3,
       "classification": "public",
       "classificationSource": "frontmatter",
       "classificationConfidence": 0.95,
@@ -260,7 +260,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-05-23T16:57:23.000Z"
+      "updatedAt": "2026-12-31T03:58:29.193Z"
     },
     {
       "id": "guides/features/documentation",
@@ -291,7 +291,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-05-23T16:57:31.000Z"
+      "updatedAt": "2026-12-31T03:38:47.876Z"
     },
     {
       "id": "guides/features/workstation",
@@ -301,10 +301,10 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
       "folderSlug": "guides/features",
       "folderPath": "docs/guides/features",
       "title": "Workstation",
-      "summary": "The Workstation is the main operational view of Project Manager. It shows all tasks across your connected projects in a unified table. 1. Select a task row. 2. Click **Dispatch** in the a...",
-      "content": "\n# Workstation\n\nThe Workstation is the main operational view of Project Manager. It shows all tasks across your connected projects in a unified table.\n\n## Layout\n\n| Column | Description |\n|---|---|\n| **Task** | Task title and linked feature folder |\n| **Status** | Current status badge (planned / in-progress / done / blocked) |\n| **Priority** | P0–P3 priority level |\n| **Adapter** | Target IDE or agent runtime |\n| **Updated** | Last modified timestamp |\n\n## Dispatching a Task\n\n1. Select a task row.\n2. Click **Dispatch** in the action bar (or press `D`).\n3. Choose an adapter — VS Code, Cursor, Windsurf, or a Claude agent.\n4. Confirm dispatch. The task status changes to **in-progress** and the IDE opens automatically.\n\n## Filtering and Search\n\nUse the search bar to filter by task name, status, or priority. Click any column header to sort. Active filters are shown as chips below the search bar and can be cleared individually.\n",
-      "contentHash": "108504d7f915e4d0",
-      "readingMinutes": 1,
+      "summary": "\"Workstation\" is not a separate route in Project Manager. It is the shared page layout used by the main views, implemented in `components/layout/WorkstationFrame.tsx`: a full-height heade...",
+      "content": "\n# Workstation\n\n\"Workstation\" is not a separate route in Project Manager. It is the shared page layout used by the main views, implemented in `components/layout/WorkstationFrame.tsx`: a full-height header and sheet body above an Excel-style strip of bottom sheet tabs. The Projects Dashboard, Engineers, Settings, Keys, Integrations Hub, Logs and the other main surfaces are all built on this frame.\n\n> Earlier versions of this page described a standalone Workstation view with its own task table, a `D` shortcut and a sidebar Dispatch panel. No such view, shortcut or sidebar panel exists in the current codebase — task dispatch is opened from the Projects Dashboard and the Features view.\n\n## Layout\n\n| Region | What it does |\n|---|---|\n| Header | View title, global actions (search, filters, export) and status badges |\n| Body | The full-height sheet for the active tab |\n| Bottom sheet tabs | Excel-style tabs that switch sheets in place without re-rendering the header |\n\n## Dispatching a Task\n\n1. Open the **Projects Dashboard** (or the **Features** view) and find the feature row you want to run.\n2. Open **Task Dispatch** from that row's dispatch action.\n3. Pick an **Execution Target** — targets are grouped into **IDE / Editor**, **Agent CLI** and **Agent App**.\n4. Choose how to launch it: **Dispatch**, **Run in Project Manager** (PM-managed run with logs and kill), **Open CLI in Terminal**, **Open in IDE** or **Open in App**, optionally in the **Background**.\n5. Confirm. In the Tauri app the target is launched for real; in browser mode dispatch is a dry-run plan.\n\n## Execution targets\n\nTargets come from the project's `.project-manager/config.json` (`adapters.ides`, `adapters.agents`) merged with the built-in adapter registry. The repository's own config ships with:\n\n| Adapter id | Type | Command |\n|---|---|---|\n| `cursor` | IDE | `cursor` |\n| `claude-code` | Agent CLI | `claude` |\n| `codex` | Agent CLI | `codex` |\n\nThe built-in registry (`lib/adapters/registry.ts`) additionally provides `Trae` (`trae`), `VSCode` (`code`), `Antigravity` (`antigravity`), `Kiro` (`kiro`), `openai-cli` (`openai`), `xmux` (`cmux`), and the app targets `codex-app` and `anthropic-app`. A target is only usable when its command is installed on the machine (Tauri mode preflights this; browser mode cannot).\n\n## Filtering and Search\n\nViews built on the WorkstationFrame provide their own toolbar. The Projects Dashboard tables, for example, support search, alignment, frozen rows and columns, hidden rows and saved column-width presets, with per-phase preferences stored in the browser's `localStorage`.\n",
+      "contentHash": "5aae7ec0eb5f4f8c",
+      "readingMinutes": 2,
       "classification": "public",
       "classificationSource": "frontmatter",
       "classificationConfidence": 0.95,
@@ -323,7 +323,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-05-23T16:57:17.000Z"
+      "updatedAt": "2026-12-31T03:58:29.186Z"
     },
     {
       "id": "guides/features/xmux",
@@ -354,7 +354,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-05-25T06:39:55.000Z"
+      "updatedAt": "2026-12-31T03:38:47.877Z"
     },
     {
       "id": "guides/getting-started",
@@ -364,10 +364,10 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
       "folderSlug": "guides",
       "folderPath": "docs/guides",
       "title": "Getting Started with Project Manager",
-      "summary": "Project Manager is an engineering dashboard that centralises your projects, dispatches work to IDEs and AI agents, and keeps your team in sync across tools. - macOS 13 or later - Node.js...",
-      "content": "\n# Getting Started with Project Manager\n\nProject Manager is an engineering dashboard that centralises your projects, dispatches work to IDEs and AI agents, and keeps your team in sync across tools.\n\n## Prerequisites\n\n- macOS 13 or later\n- Node.js 20+\n- Rust toolchain (for development builds)\n\n## Installation\n\nDownload the latest release from the Releases page and open the `.dmg` installer. Drag Project Manager to your Applications folder and launch it.\n\n## First Launch\n\n1. **Import a project** — Click **New Project** in the sidebar and point to your project directory or an existing `.project-manager.json` file.\n2. **Connect your IDE** — Go to **Settings → Adapters** and select your IDE (VS Code, Cursor, or Windsurf).\n3. **Start the workstation** — Open the Workstation view to see all active tasks, dispatch work, and monitor agent runs.\n\n## Next Steps\n\n- [Workstation](features/workstation.md) — manage tasks and dispatch work\n- [Dispatch](features/dispatch.md) — send tasks to your IDE or AI agent\n- [Documentation](features/documentation.md) — browse and publish project docs\n",
-      "contentHash": "0074ce5b9752a2e7",
-      "readingMinutes": 1,
+      "summary": "Project Manager is an engineering dashboard that centralises your projects, dispatches work to local IDEs and AI agents, and keeps your team in sync across tools. - **Node.js 22** and npm...",
+      "content": "\n# Getting Started with Project Manager\n\nProject Manager is an engineering dashboard that centralises your projects, dispatches work to local IDEs and AI agents, and keeps your team in sync across tools.\n\n## Prerequisites\n\n- **Node.js 22** and npm — Node 22 is what the repository's CI and this guide were verified with (Node 22.22.3, npm 10.9.8). `package.json` does not declare an `engines` field or ship an `.nvmrc` yet, so use Node 22 unless you are prepared to test another version yourself.\n- **Rust 1.95 or later** — only needed for the Tauri desktop shell. `src-tauri/Cargo.toml` declares `rust-version = \"1.95.0\"`. Browser mode does not need Rust.\n- On Linux, a Tauri build also needs the system packages the CI installs before `cargo check`: `libwebkit2gtk-4.1-dev`, `libappindicator3-dev`, `librsvg2-dev`, `patchelf`, `libssl-dev`.\n\n## Installation (from source)\n\nProject Manager is not published as a downloadable release yet — the repository currently has **no GitHub Releases and no tags**, so there is no `.dmg` installer to download. Run it from a local clone instead:\n\n```bash\ngit clone https://github.com/jason660519/Project-Manager.git\ncd Project-Manager\nnpm install\n```\n\nFor AI calls in browser mode, copy the sample environment file as described in the repository README's **Browser Mode** section and fill in the provider value it documents.\n\n## Run it\n\nTwo execution modes share the same codebase:\n\n| Mode | Command | Opens |\n|---|---|---|\n| Browser mode (dev / E2E) | `npm run dev` | http://localhost (port 43187) |\n| Tauri desktop app | `npm run tauri:dev` | Native desktop window (requires the Rust toolchain) |\n\n- `./start_project_manager.sh` is a one-click wrapper that checks/installs dependencies on first run and launches the Tauri app. `./start_project_manager.sh web` starts only the Next.js server. If port 43187 is taken, `PROJECT_MANAGER_FORCE_KILL_PORT=1 ./start_project_manager.sh start` takes it over.\n- `npm run tauri:build` builds a production desktop bundle on your machine (it refuses plaintext development settings in release builds).\n- Browser mode proxies AI calls through the Next.js server route (`/api/anthropic`) and stores provider settings in environment variables; dispatching an agent CLI is a dry-run only. The Tauri app runs real processes and stores provider settings in the OS secure store (debug builds use a local development file).\n\n## First Launch\n\n1. **Add a project** — The landing page is the Projects Dashboard. Open the **Projects** sheet tab and click **Add Project** to import a local folder or a GitHub URL. Running AI Initialize on a project scans its root and writes (or updates) `.project-manager/config.json` in that project.\n2. **Check your execution targets** — Adapters are **not** configured in the Settings page. They live in the project's `.project-manager/config.json` under `adapters.ides` and `adapters.agents`. The repository's own config ships with:\n   - IDE: `cursor` (command `cursor`)\n   - Agent CLIs: `claude-code` (command `claude`) and `codex` (command `codex`)\n\n   The built-in registry (`lib/adapters/registry.ts`) also knows the IDEs `Trae`, `VSCode`, `Antigravity`, `Kiro`, the agent CLIs `openai-cli`, `xmux`, and the desktop app targets `codex-app` and `anthropic-app`. Each adapter's `command` must exist on your `PATH`; in Tauri mode the Task Dispatch dialog tells you whether a target is available or missing, while browser mode cannot verify local commands.\n3. **Dispatch a feature** — Open the Projects Dashboard or the **Features** view, pick a feature and open **Task Dispatch**. Choose an **Execution Target** (`IDE / Editor`, `Agent CLI` or `Agent App`), then press **Dispatch** (or **Run in Project Manager** / **Open CLI in Terminal** / **Open in IDE** / **Open in App**). In the Tauri app the target is launched for real; in browser mode dispatch only produces a dry-run plan.\n\n## Next Steps\n\n- [Projects Dashboard](features/dashboard.md) — portfolio view, project import and per-phase feature tables\n- [Workstation](features/workstation.md) — the shared WorkstationFrame layout and how features are dispatched\n- [Dispatch](features/dispatch.md) — how dispatch works and which adapters exist\n- [Documentation](features/documentation.md) — browse and publish project docs\n",
+      "contentHash": "425f00141f243e4c",
+      "readingMinutes": 3,
       "classification": "public",
       "classificationSource": "frontmatter",
       "classificationConfidence": 0.95,
@@ -382,10 +382,11 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "customers"
       ],
       "tags": [
-        "guides"
+        "guides",
+        "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-05-23T16:57:11.000Z"
+      "updatedAt": "2026-12-31T03:59:16.099Z"
     },
     {
       "id": "guides/index",
@@ -416,7 +417,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-06-04T02:42:48.383Z"
+      "updatedAt": "2026-12-31T03:38:47.877Z"
     },
     {
       "id": "guides/standards/index",
@@ -449,7 +450,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-06-21T23:09:09.711Z"
+      "updatedAt": "2026-12-31T03:38:47.878Z"
     },
     {
       "id": "guides/standards/industry-localization-practices",
@@ -481,7 +482,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-05-28T22:46:13.000Z"
+      "updatedAt": "2026-12-31T03:38:47.878Z"
     },
     {
       "id": "guides/standards/multilingual-interface-architecture",
@@ -514,7 +515,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-05-30T08:54:13.557Z"
+      "updatedAt": "2026-12-31T03:38:47.878Z"
     },
     {
       "id": "guides/standards/standards-update-governance",
@@ -547,7 +548,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-05-28T22:46:13.000Z"
+      "updatedAt": "2026-12-31T03:38:47.878Z"
     }
   ],
   "routes": [

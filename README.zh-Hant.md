@@ -42,12 +42,19 @@ Project Manager 支援兩種執行方式，同一份 codebase，功能略有差�
 
 ## 快速開始
 
+### 前置需求
+
+- Node.js 22 與 npm（CI 使用 Node 22；本機以 Node 22.22.3 / npm 10.9.8 驗證；`package.json` 目前沒有宣告 `engines`，也尚未提供 `.nvmrc`）
+- Rust 1.95 以上（僅 Tauri 桌面模式需要；`src-tauri/Cargo.toml` 宣告 `rust-version = "1.95.0"`）
+- 目前沒有發佈任何 GitHub Release 或 `.dmg`，請從原始碼啟動；`npm run tauri:build` 可在本機自行打包桌面安裝檔
+
 ### 一鍵啟動（推薦）
 
 `start_project_manager.sh` 是一鍵 wrapper，第一次執行會自動偵測並安裝相依（Node、Rust、npm packages），之後直接啟動：
 
 ```bash
-cd <你的本機 Project-Manager 路徑>
+git clone https://github.com/jason660519/Project-Manager.git
+cd Project-Manager
 ./start_project_manager.sh           # 自動偵測並啟動 Tauri 桌面 app（首次會自動安裝相依）
 ./start_project_manager.sh all       # 啟動 PM + Hermes + OpenClaw，並自動開啟輔助頁面
 ./start_project_manager.sh web       # 只啟動 Next.js web server（不啟動 Tauri）
@@ -76,7 +83,8 @@ cd <你的本機 Project-Manager 路徑>
 ### Browser Mode（推薦給開發 / E2E 測試）
 
 ```bash
-cd <你的本機 Project-Manager 路徑>
+git clone https://github.com/jason660519/Project-Manager.git
+cd Project-Manager
 npm install
 cp .env.example .env          # 填入 ANTHROPIC_API_KEY
 npm run dev
@@ -95,7 +103,7 @@ npm run tauri:build           # 打包成 .app / .exe；會拒絕 PM_DEV_PLAINTE
 
 ## 目前 MVP 範圍
 
-- 從 `config/samples/project-manager.sample.json` 載入專案、Feature 與 Adapter 設定。
+- 從各專案根目錄的 `.project-manager/config.json` 載入專案、Feature 與 Adapter 設定（格式範例：`config/samples/project-manager.sample.json`）。
 - 在首頁 Dashboard 顯示 Feature 進度、狀態與派遣操作。
 - 透過 `/api/bridge/execute` 產生 adapter dry-run 執行計畫，涵蓋 IDE、agent 與未來 domain-tool targets。
 - Browser mode：AI 呼叫透過 `/api/anthropic` server route 代理，key 不暴露至 browser。
@@ -109,7 +117,7 @@ npm run tauri:build           # 打包成 .app / .exe；會拒絕 PM_DEV_PLAINTE
 - `npm run build`
 - `npm run docs:check`
 - `npm run docs:site:check`
-- `npm run standards:check`
+- `npm run standards:colors`
 - `npm audit --omit=dev`
 
 ## 技術文件入口

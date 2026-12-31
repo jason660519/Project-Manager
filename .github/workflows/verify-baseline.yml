@@ -89,3 +89,12 @@ jobs:
 
       - name: E2E (tauri-pilot smoke)
         run: npm run e2e:pilot:smoke
+
+      - name: Upload tauri-pilot E2E report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tauri-pilot-e2e-report
+          path: .project-manager/e2e-reports/tauri-pilot
+          if-no-files-found: ignore
+          retention-days: 7
