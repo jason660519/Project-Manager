@@ -33,6 +33,7 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Getting Started', link: '/getting-started' },
+      { text: 'Showcase', link: '/showcase' },
       { text: 'Features', link: '/features/xmux' },
       { text: 'Solutions', link: '/solutions/' },
       { text: 'Standards', link: '/standards/' },
@@ -42,7 +43,10 @@ export default defineConfig({
     sidebar: [
       {
         text: 'Overview',
-        items: [{ text: 'Getting Started', link: '/getting-started' }],
+        items: [
+          { text: 'Getting Started', link: '/getting-started' },
+          { text: 'Product Showcase', link: '/showcase' },
+        ],
       },
       {
         text: 'Pain points & solutions',

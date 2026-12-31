@@ -6,6 +6,30 @@ Project Manager 是一個跨專案、跨工種、跨專業、跨語言、跨工�
 
 軟體專案、IDE 與 coding agents 只是其中一個 supported vertical，不是產品邊界；同一套 orchestration model 應可服務 software、product、architecture、construction、structural、civil、MEP、procurement、operations、QA 與 executive stakeholders。
 
+## 產品畫面展示
+
+以下畫面皆為 Project Manager 在本機以瀏覽器模式（browser mode）搭配內建範例專案實際執行時擷取，呈現真實介面而非 mockup。
+
+### 專案進度儀表板（Project Progress Dashboard）
+
+![專案進度儀表板：含 Feature 列、進度條、狀態選單、相依性欄位與派遣按鈕](./docs/guides/images/showcase/dashboard-development.png)
+
+*專案儀表板 → Desktop App Development：在同一張表中檢視整體進度、各 Feature 狀態、相依性欄位與派遣操作；可從工具列顯示或隱藏欄位，配合自己的工作流程。*
+
+### 文件中心（Documentation Hub）
+
+![文件中心：資料夾樹、文件清單、Markdown 預覽與同步摘要](./docs/guides/images/showcase/documentation-hub.png)
+
+*文件中心會讀取專案中的 Markdown、依資料夾分組，並將每筆文件標示為 public、internal 或 restricted，只會把 public 頁面列入發布候選。*
+
+### AI SDKs
+
+![AI SDKs 目錄：列出 Anthropic Claude 模型，底部為各供應商分頁](./docs/guides/images/showcase/ai-sdks.png)
+
+*AI SDKs 集中管理供應商與模型目錄——Anthropic、OpenAI、Gemini、DeepSeek、Grok 等——可設定每個模型的類型、上限與取樣預設值。*
+
+完整展示（含 Progress Templates 與 AI Assistants Control Console）請見 [Product Showcase](https://jason660519.github.io/Project-Manager/showcase)。
+
 ## 專案路徑
 
 - **代碼主體**: `<你的本機 Project-Manager 路徑>`

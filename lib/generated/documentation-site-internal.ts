@@ -4,17 +4,17 @@ import type { DocumentationSiteManifest } from '../documentation/types';
 
 export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
   "sync": {
-    "generatedAt": "2026-12-31T03:59:16.099Z",
+    "generatedAt": "2026-12-31T04:26:00.795Z",
     "generatorVersion": "2.0.0",
     "mode": "heuristic",
     "sourceRoot": "docs",
     "manifestAudience": "internal",
-    "totalDocuments": 106,
+    "totalDocuments": 107,
     "totalFolders": 16,
-    "publicDocuments": 36,
+    "publicDocuments": 37,
     "internalDocuments": 69,
     "restrictedDocuments": 1,
-    "publishableDocuments": 12,
+    "publishableDocuments": 13,
     "reviewRequiredDocuments": 66,
     "warningCount": 134
   },
@@ -26,7 +26,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "sourcePath": "docs",
       "label": "All Docs",
       "title": "Documentation",
-      "summary": "106 documentation files indexed from docs.",
+      "summary": "107 documentation files indexed from docs.",
       "parentSlug": null,
       "folderSlugs": [
         "architecture",
@@ -44,14 +44,14 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "file-naming-standards"
       ],
       "classificationCounts": {
-        "public": 36,
+        "public": 37,
         "internal": 69,
         "restricted": 1
       },
-      "publishableCount": 12,
+      "publishableCount": 13,
       "reviewRequiredCount": 66,
       "visibilityCounts": {
-        "public": 36,
+        "public": 37,
         "internal": 69,
         "restricted": 1
       },
@@ -276,7 +276,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "sourcePath": "docs/guides",
       "label": "Guides",
       "title": "Guides",
-      "summary": "32 documentation files indexed from docs/guides.",
+      "summary": "33 documentation files indexed from docs/guides.",
       "parentSlug": "",
       "folderSlugs": [
         "guides/features",
@@ -285,17 +285,18 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       ],
       "docIds": [
         "guides/getting-started",
-        "guides/index"
+        "guides/index",
+        "guides/showcase"
       ],
       "classificationCounts": {
-        "public": 32,
+        "public": 33,
         "internal": 0,
         "restricted": 0
       },
-      "publishableCount": 11,
+      "publishableCount": 12,
       "reviewRequiredCount": 21,
       "visibilityCounts": {
-        "public": 32,
+        "public": 33,
         "internal": 0,
         "restricted": 0
       },
@@ -670,7 +671,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.871Z"
+      "updatedAt": "2026-12-31T04:07:52.390Z"
     },
     {
       "id": "architecture/adr-002-schema-versioning",
@@ -702,7 +703,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "adr"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.871Z"
+      "updatedAt": "2026-12-31T04:07:52.390Z"
     },
     {
       "id": "architecture/adr-003-prompt-assembly",
@@ -736,7 +737,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.871Z"
+      "updatedAt": "2026-12-31T04:07:52.390Z"
     },
     {
       "id": "architecture/adr-004-api-call-security",
@@ -774,7 +775,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T03:38:47.871Z"
+      "updatedAt": "2026-12-31T04:07:52.390Z"
     },
     {
       "id": "architecture/adr-005-beta-testing",
@@ -810,7 +811,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.871Z"
+      "updatedAt": "2026-12-31T04:07:52.390Z"
     },
     {
       "id": "architecture/adr-006-schema-v2-sync-fields",
@@ -843,7 +844,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.871Z"
+      "updatedAt": "2026-12-31T04:07:52.390Z"
     },
     {
       "id": "architecture/adr-007-schema-v3-project-progress-fields",
@@ -876,7 +877,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.871Z"
+      "updatedAt": "2026-12-31T04:07:52.390Z"
     },
     {
       "id": "architecture/adr-008-dashboard-folder-consolidation",
@@ -908,7 +909,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "adr"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.871Z"
+      "updatedAt": "2026-12-31T04:07:52.390Z"
     },
     {
       "id": "architecture/adr-009-schema-v5-feature-readme-path",
@@ -941,7 +942,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.871Z"
+      "updatedAt": "2026-12-31T04:07:52.390Z"
     },
     {
       "id": "architecture/adr-010-documentation-site-static-sync",
@@ -973,7 +974,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "adr"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.871Z"
+      "updatedAt": "2026-12-31T04:07:52.390Z"
     },
     {
       "id": "architecture/adr-011-schema-v6-located-section",
@@ -1006,7 +1007,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.390Z"
     },
     {
       "id": "architecture/adr-012-schema-v8-engineer-cron",
@@ -1042,7 +1043,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.390Z"
     },
     {
       "id": "architecture/adr-013-agent-workflow-dag-control-plane",
@@ -1077,7 +1078,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "architecture/adr-013-xmux-libghostty-terminal",
@@ -1110,7 +1111,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "architecture/adr-014-spawn-token-event-correlation",
@@ -1145,7 +1146,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "architecture/adr-015-mobile-voice-remote-control",
@@ -1181,7 +1182,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "architecture/adr-016-supabase-cloud-control-plane-and-developer-runner",
@@ -1217,7 +1218,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "architecture/adr-017-schema-v10-engineer-access-policies",
@@ -1252,7 +1253,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "architecture/architecture-overview",
@@ -1289,7 +1290,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "architecture/readme",
@@ -1321,7 +1322,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "archive/archived-20260512-05-adr-tauri",
@@ -1358,7 +1359,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "deployment/readme",
@@ -1389,7 +1390,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "deployment"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "design/shared-ai-desktop-style",
@@ -1426,7 +1427,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "engineering/ai-sdks-store",
@@ -1461,7 +1462,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "engineering/document-classification-standard",
@@ -1495,7 +1496,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/documentation-site-sync",
@@ -1526,7 +1527,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "engineering"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/domain-glossary",
@@ -1562,7 +1563,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/external-ssd-internalization-report",
@@ -1594,7 +1595,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/hermes-agent-plugin",
@@ -1626,7 +1627,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/ingestion-pipeline",
@@ -1658,7 +1659,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/legacy-surface-guard",
@@ -1690,7 +1691,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/llm-vlm-arena-evaluation-spec-v1",
@@ -1724,7 +1725,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/multi-ai-config",
@@ -1756,7 +1757,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/ollama-docker-usage",
@@ -1788,7 +1789,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/openclaw-plugin",
@@ -1821,7 +1822,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/plugin-guide",
@@ -1856,7 +1857,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/pm-system-installer",
@@ -1890,7 +1891,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/readme",
@@ -1924,7 +1925,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "engineering/runtime-bridge",
@@ -1960,7 +1961,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.873Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/security-and-secrets",
@@ -1996,7 +1997,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.874Z"
+      "updatedAt": "2026-12-31T04:07:52.392Z"
     },
     {
       "id": "engineering/storage-and-schema",
@@ -2029,7 +2030,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.874Z"
+      "updatedAt": "2026-12-31T04:07:52.393Z"
     },
     {
       "id": "engineering/supabase-cloud-auth",
@@ -2064,7 +2065,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T03:38:47.874Z"
+      "updatedAt": "2026-12-31T04:07:52.393Z"
     },
     {
       "id": "engineering/supabase-db-design-standard",
@@ -2099,7 +2100,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T03:38:47.874Z"
+      "updatedAt": "2026-12-31T04:07:52.393Z"
     },
     {
       "id": "engineering/table-sheet-inventory",
@@ -2131,7 +2132,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.874Z"
+      "updatedAt": "2026-12-31T04:07:52.393Z"
     },
     {
       "id": "engineering/table-standards",
@@ -2165,7 +2166,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T03:38:47.874Z"
+      "updatedAt": "2026-12-31T04:07:52.393Z"
     },
     {
       "id": "engineering/technical-documentation-audit",
@@ -2199,7 +2200,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.874Z"
+      "updatedAt": "2026-12-31T04:07:52.393Z"
     },
     {
       "id": "engineering/ui-components-report",
@@ -2231,7 +2232,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.874Z"
+      "updatedAt": "2026-12-31T04:07:52.393Z"
     },
     {
       "id": "engineering/update-project-progress-dashboard-guide",
@@ -2264,7 +2265,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions local service ports"
       ],
-      "updatedAt": "2026-12-31T03:38:47.874Z"
+      "updatedAt": "2026-12-31T04:07:52.393Z"
     },
     {
       "id": "engineering/verification-runbook",
@@ -2299,7 +2300,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T03:38:47.874Z"
+      "updatedAt": "2026-12-31T04:07:52.393Z"
     },
     {
       "id": "file-naming-standards",
@@ -2333,7 +2334,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "No classification frontmatter and folder is not covered by the classification standard",
         "Folder is not covered by the classification standard"
       ],
-      "updatedAt": "2026-12-31T03:38:47.874Z"
+      "updatedAt": "2026-12-31T04:07:52.393Z"
     },
     {
       "id": "guides/features/agent-workflows",
@@ -2365,7 +2366,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/ai-assistants-control-console",
@@ -2401,7 +2402,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/channels",
@@ -2437,7 +2438,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/chat",
@@ -2474,7 +2475,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions environment files",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/company-standards",
@@ -2511,7 +2512,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions execution or command policy",
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/cron-jobs",
@@ -2546,7 +2547,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/dashboard",
@@ -2582,7 +2583,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/dispatch",
@@ -2613,7 +2614,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:58:29.193Z"
+      "updatedAt": "2026-12-31T04:25:26.110Z"
     },
     {
       "id": "guides/features/documentation",
@@ -2644,7 +2645,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/engineers",
@@ -2680,7 +2681,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/execution-policy",
@@ -2714,7 +2715,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/feature-management",
@@ -2749,7 +2750,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/integrations-hub",
@@ -2784,7 +2785,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/keys",
@@ -2820,7 +2821,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.395Z"
     },
     {
       "id": "guides/features/logs",
@@ -2855,7 +2856,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.395Z"
     },
     {
       "id": "guides/features/sessions",
@@ -2891,7 +2892,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.395Z"
     },
     {
       "id": "guides/features/settings",
@@ -2928,7 +2929,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.395Z"
     },
     {
       "id": "guides/features/workstation",
@@ -2960,7 +2961,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:58:29.186Z"
+      "updatedAt": "2026-12-31T04:25:26.110Z"
     },
     {
       "id": "guides/features/xmux",
@@ -2991,7 +2992,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.395Z"
     },
     {
       "id": "guides/getting-started",
@@ -3023,7 +3024,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:59:16.099Z"
+      "updatedAt": "2026-12-31T04:25:26.110Z"
     },
     {
       "id": "guides/index",
@@ -3033,9 +3034,9 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "folderSlug": "guides",
       "folderPath": "docs/guides",
       "title": "Index",
-      "summary": "Documentation page generated from the repo docs folder.",
-      "content": "",
-      "contentHash": "dc9004106663fff3",
+      "summary": "Project Manager is a desktop shell for planning, dispatching, and tracking work across projects, IDE sessions, and AI agents. The screens below are captured from the application running l...",
+      "content": "\n## Product Showcase\n\nProject Manager is a desktop shell for planning, dispatching, and tracking work across projects, IDE sessions, and AI agents. The screens below are captured from the application running locally in browser mode with its bundled sample project, so every screen reflects the real interface rather than a mockup.\n\n### Project Progress Dashboard\n\n![Project Progress Dashboard with feature rows, progress bars, status selectors, dependency columns and dispatch controls](./images/showcase/dashboard-development.png)\n\n*Projects Dashboard → Desktop App Development: overall progress, per-feature status, dependency columns, and dispatch controls in a single sheet. Columns can be shown or hidden from the toolbar to match your workflow.*\n\n### Documentation Hub\n\n![Documentation Hub with folder tree, document list, rendered Markdown preview and sync summary](./images/showcase/documentation-hub.png)\n\n*The Documentation Hub reads Markdown from the project, groups it by folder, and labels every entry as public, internal, or restricted so only public pages are proposed for publishing.*\n\n### AI SDKs\n\n![AI SDKs catalogue listing Anthropic Claude models with provider tabs along the bottom](./images/showcase/ai-sdks.png)\n\n*AI SDKs keeps the provider and model catalogue in one place — Anthropic, OpenAI, Gemini, DeepSeek, Grok, and others — with per-model type, limits, and sampling defaults.*\n\n[See the full showcase — including Progress Templates and the AI Assistants Control Console →](/showcase)\n",
+      "contentHash": "9c8909bc0e2eec6c",
       "readingMinutes": 1,
       "classification": "public",
       "classificationSource": "frontmatter",
@@ -3054,7 +3055,38 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:26:00.795Z"
+    },
+    {
+      "id": "guides/showcase",
+      "slug": "guides/showcase",
+      "route": "/documentation/guides/showcase",
+      "sourcePath": "docs/guides/showcase.md",
+      "folderSlug": "guides",
+      "folderPath": "docs/guides",
+      "title": "Product Showcase",
+      "summary": "Project Manager is a desktop shell for planning, dispatching, and tracking work across projects, IDE sessions, and AI agents. The screens below are captured from the application running l...",
+      "content": "\n# Product Showcase\n\nProject Manager is a desktop shell for planning, dispatching, and tracking work across projects, IDE sessions, and AI agents. The screens below are captured from the application running locally in browser mode with its bundled sample project, so every screen reflects the real interface rather than a mockup.\n\n## Project Progress Dashboard\n\n![Project Progress Dashboard with feature rows, progress bars, status selectors, dependency columns and dispatch controls](./images/showcase/dashboard-development.png)\n\n*Projects Dashboard → Desktop App Development: overall progress, per-feature status, dependency columns, and dispatch controls in a single sheet. Columns can be shown or hidden from the toolbar to match your workflow.*\n\n## Documentation Hub\n\n![Documentation Hub with folder tree, document list, rendered Markdown preview and sync summary](./images/showcase/documentation-hub.png)\n\n*The Documentation Hub reads Markdown from the project, groups it by folder, and labels every entry as public, internal, or restricted so only public pages are proposed for publishing.*\n\n## AI SDKs\n\n![AI SDKs catalogue listing Anthropic Claude models with provider tabs along the bottom](./images/showcase/ai-sdks.png)\n\n*AI SDKs keeps the provider and model catalogue in one place — Anthropic, OpenAI, Gemini, DeepSeek, Grok, and others — with per-model type, limits, and sampling defaults.*\n\n## Progress Templates\n\n![Progress Templates Setting showing a configurable column layout for the Desktop App Development template](./images/showcase/progress-templates.png)\n\n*Built-in progress templates cover more than software: Desktop App Development, Backend API Development, Hardware R&D, and Marketing Campaign templates can each be customised column by column.*\n\n## AI Assistants Control Console\n\n![AI Assistants Control Console with assistant selector, history panel, chat area and workflow tabs](./images/showcase/ai-assistant.png)\n\n*The AI Assistants Control Console brings chat, session history, skills, workflow runs, permissions, and audit history together for each assistant instance.*\n",
+      "contentHash": "af3cbf4cbbf621b0",
+      "readingMinutes": 2,
+      "classification": "public",
+      "classificationSource": "frontmatter",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Public product showcase page with application screenshots from the bundled sample project and no internal or sensitive content.",
+      "matchedPolicyRule": "CLS-FRONTMATTER-OVERRIDE",
+      "publish": true,
+      "reviewStatus": "approved",
+      "needsReview": false,
+      "visibility": "public",
+      "audience": [
+        "users",
+        "customers"
+      ],
+      "tags": [
+        "guides"
+      ],
+      "warnings": [],
+      "updatedAt": "2026-12-31T04:25:26.204Z"
     },
     {
       "id": "guides/solutions/coordinator-agent-framework",
@@ -3086,7 +3118,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.395Z"
     },
     {
       "id": "guides/solutions/fragmented-tools",
@@ -3120,7 +3152,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.395Z"
     },
     {
       "id": "guides/solutions/index",
@@ -3151,7 +3183,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.395Z"
     },
     {
       "id": "guides/solutions/live-agent-observability",
@@ -3183,7 +3215,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.395Z"
     },
     {
       "id": "guides/solutions/multi-project-multi-task",
@@ -3214,7 +3246,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.395Z"
     },
     {
       "id": "guides/solutions/prompt-context-automation",
@@ -3246,7 +3278,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.395Z"
     },
     {
       "id": "guides/solutions/realtime-voice-asr-tts",
@@ -3278,7 +3310,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "guides/standards/index",
@@ -3311,7 +3343,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "guides/standards/industry-localization-practices",
@@ -3343,7 +3375,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "guides/standards/multilingual-interface-architecture",
@@ -3376,7 +3408,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "guides/standards/standards-update-governance",
@@ -3409,7 +3441,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "integrations/company-standards-plugin-contract",
@@ -3445,7 +3477,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "integrations/readme",
@@ -3476,7 +3508,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "integrations"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "product/competitive-analysis",
@@ -3507,7 +3539,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "product"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "product/project-manager-prd",
@@ -3543,7 +3575,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "product/readme",
@@ -3574,7 +3606,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "product"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "product/target-audience",
@@ -3608,7 +3640,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "product/user-scenarios",
@@ -3644,7 +3676,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "project-process/2026-05-12-dev-storage-abstraction",
@@ -3680,7 +3712,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/2026-05-18-plugin-runtime-isolation",
@@ -3715,7 +3747,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/2026-05-19-execution-target-dispatch-update",
@@ -3749,7 +3781,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/2026-05-24-commercial-readiness-status",
@@ -3782,7 +3814,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/2026-05-25-commercial-readiness-update",
@@ -3816,7 +3848,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/2026-05-28-xmux-select-element-verification",
@@ -3848,7 +3880,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "runbook"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/2026-05-29-llm-arena-evaluation-validation-report",
@@ -3883,7 +3915,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local service ports"
       ],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/2026-05-29-llm-arena-reference-flow",
@@ -3919,7 +3951,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local service ports",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/2026-05-29-vlm-arena-image-persistence-report",
@@ -3951,7 +3983,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/2026-05-29-vlm-image-to-image-evaluation-report",
@@ -3986,7 +4018,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local service ports"
       ],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/commands/daily-report",
@@ -4020,7 +4052,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/commands/debug-retro",
@@ -4052,7 +4084,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/commands/feature-kickoff",
@@ -4084,7 +4116,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/commands/feature-resume",
@@ -4115,7 +4147,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "project-process"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/commands/update-progress",
@@ -4146,7 +4178,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "project-process"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.397Z"
     },
     {
       "id": "project-process/commands/verify-before-complete",
@@ -4177,7 +4209,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "project-process"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.398Z"
     },
     {
       "id": "superpowers/plans/2026-06-22-progress-templates-delete-custom-sheet",
@@ -4210,7 +4242,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "No classification frontmatter and folder is not covered by the classification standard",
         "Folder is not covered by the classification standard"
       ],
-      "updatedAt": "2026-12-31T03:38:47.879Z"
+      "updatedAt": "2026-12-31T04:07:52.398Z"
     }
   ],
   "routes": [
@@ -4301,6 +4333,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
     "guides/features/xmux",
     "guides/getting-started",
     "guides/index",
+    "guides/showcase",
     "guides/solutions/coordinator-agent-framework",
     "guides/solutions/fragmented-tools",
     "guides/solutions/index",

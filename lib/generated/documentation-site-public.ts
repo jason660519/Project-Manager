@@ -4,17 +4,17 @@ import type { DocumentationSiteManifest } from '../documentation/types';
 
 export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
   "sync": {
-    "generatedAt": "2026-12-31T03:59:16.099Z",
+    "generatedAt": "2026-12-31T04:26:00.795Z",
     "generatorVersion": "2.0.0",
     "mode": "heuristic",
     "sourceRoot": "docs",
     "manifestAudience": "public",
-    "totalDocuments": 12,
+    "totalDocuments": 13,
     "totalFolders": 5,
-    "publicDocuments": 36,
+    "publicDocuments": 37,
     "internalDocuments": 69,
     "restrictedDocuments": 1,
-    "publishableDocuments": 12,
+    "publishableDocuments": 13,
     "reviewRequiredDocuments": 66,
     "warningCount": 134
   },
@@ -26,7 +26,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
       "sourcePath": "docs",
       "label": "All Docs",
       "title": "Documentation",
-      "summary": "12 documentation files indexed from docs.",
+      "summary": "13 documentation files indexed from docs.",
       "parentSlug": null,
       "folderSlugs": [
         "deployment",
@@ -34,14 +34,14 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
       ],
       "docIds": [],
       "classificationCounts": {
-        "public": 12,
+        "public": 13,
         "internal": 0,
         "restricted": 0
       },
-      "publishableCount": 12,
+      "publishableCount": 13,
       "reviewRequiredCount": 0,
       "visibilityCounts": {
-        "public": 12,
+        "public": 13,
         "internal": 0,
         "restricted": 0
       },
@@ -81,7 +81,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
       "sourcePath": "docs/guides",
       "label": "Guides",
       "title": "Guides",
-      "summary": "11 documentation files indexed from docs/guides.",
+      "summary": "12 documentation files indexed from docs/guides.",
       "parentSlug": "",
       "folderSlugs": [
         "guides/features",
@@ -89,17 +89,18 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
       ],
       "docIds": [
         "guides/getting-started",
-        "guides/index"
+        "guides/index",
+        "guides/showcase"
       ],
       "classificationCounts": {
-        "public": 11,
+        "public": 12,
         "internal": 0,
         "restricted": 0
       },
-      "publishableCount": 11,
+      "publishableCount": 12,
       "reviewRequiredCount": 0,
       "visibilityCounts": {
-        "public": 11,
+        "public": 12,
         "internal": 0,
         "restricted": 0
       },
@@ -197,7 +198,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "deployment"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.872Z"
+      "updatedAt": "2026-12-31T04:07:52.391Z"
     },
     {
       "id": "guides/features/agent-workflows",
@@ -229,7 +230,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/dispatch",
@@ -260,7 +261,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:58:29.193Z"
+      "updatedAt": "2026-12-31T04:25:26.110Z"
     },
     {
       "id": "guides/features/documentation",
@@ -291,7 +292,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.876Z"
+      "updatedAt": "2026-12-31T04:07:52.394Z"
     },
     {
       "id": "guides/features/workstation",
@@ -323,7 +324,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:58:29.186Z"
+      "updatedAt": "2026-12-31T04:25:26.110Z"
     },
     {
       "id": "guides/features/xmux",
@@ -354,7 +355,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:07:52.395Z"
     },
     {
       "id": "guides/getting-started",
@@ -386,7 +387,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:59:16.099Z"
+      "updatedAt": "2026-12-31T04:25:26.110Z"
     },
     {
       "id": "guides/index",
@@ -396,9 +397,9 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
       "folderSlug": "guides",
       "folderPath": "docs/guides",
       "title": "Index",
-      "summary": "Documentation page generated from the repo docs folder.",
-      "content": "",
-      "contentHash": "dc9004106663fff3",
+      "summary": "Project Manager is a desktop shell for planning, dispatching, and tracking work across projects, IDE sessions, and AI agents. The screens below are captured from the application running l...",
+      "content": "\n## Product Showcase\n\nProject Manager is a desktop shell for planning, dispatching, and tracking work across projects, IDE sessions, and AI agents. The screens below are captured from the application running locally in browser mode with its bundled sample project, so every screen reflects the real interface rather than a mockup.\n\n### Project Progress Dashboard\n\n![Project Progress Dashboard with feature rows, progress bars, status selectors, dependency columns and dispatch controls](./images/showcase/dashboard-development.png)\n\n*Projects Dashboard → Desktop App Development: overall progress, per-feature status, dependency columns, and dispatch controls in a single sheet. Columns can be shown or hidden from the toolbar to match your workflow.*\n\n### Documentation Hub\n\n![Documentation Hub with folder tree, document list, rendered Markdown preview and sync summary](./images/showcase/documentation-hub.png)\n\n*The Documentation Hub reads Markdown from the project, groups it by folder, and labels every entry as public, internal, or restricted so only public pages are proposed for publishing.*\n\n### AI SDKs\n\n![AI SDKs catalogue listing Anthropic Claude models with provider tabs along the bottom](./images/showcase/ai-sdks.png)\n\n*AI SDKs keeps the provider and model catalogue in one place — Anthropic, OpenAI, Gemini, DeepSeek, Grok, and others — with per-model type, limits, and sampling defaults.*\n\n[See the full showcase — including Progress Templates and the AI Assistants Control Console →](/showcase)\n",
+      "contentHash": "9c8909bc0e2eec6c",
       "readingMinutes": 1,
       "classification": "public",
       "classificationSource": "frontmatter",
@@ -417,7 +418,38 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.877Z"
+      "updatedAt": "2026-12-31T04:26:00.795Z"
+    },
+    {
+      "id": "guides/showcase",
+      "slug": "guides/showcase",
+      "route": "/documentation/guides/showcase",
+      "sourcePath": "docs/guides/showcase.md",
+      "folderSlug": "guides",
+      "folderPath": "docs/guides",
+      "title": "Product Showcase",
+      "summary": "Project Manager is a desktop shell for planning, dispatching, and tracking work across projects, IDE sessions, and AI agents. The screens below are captured from the application running l...",
+      "content": "\n# Product Showcase\n\nProject Manager is a desktop shell for planning, dispatching, and tracking work across projects, IDE sessions, and AI agents. The screens below are captured from the application running locally in browser mode with its bundled sample project, so every screen reflects the real interface rather than a mockup.\n\n## Project Progress Dashboard\n\n![Project Progress Dashboard with feature rows, progress bars, status selectors, dependency columns and dispatch controls](./images/showcase/dashboard-development.png)\n\n*Projects Dashboard → Desktop App Development: overall progress, per-feature status, dependency columns, and dispatch controls in a single sheet. Columns can be shown or hidden from the toolbar to match your workflow.*\n\n## Documentation Hub\n\n![Documentation Hub with folder tree, document list, rendered Markdown preview and sync summary](./images/showcase/documentation-hub.png)\n\n*The Documentation Hub reads Markdown from the project, groups it by folder, and labels every entry as public, internal, or restricted so only public pages are proposed for publishing.*\n\n## AI SDKs\n\n![AI SDKs catalogue listing Anthropic Claude models with provider tabs along the bottom](./images/showcase/ai-sdks.png)\n\n*AI SDKs keeps the provider and model catalogue in one place — Anthropic, OpenAI, Gemini, DeepSeek, Grok, and others — with per-model type, limits, and sampling defaults.*\n\n## Progress Templates\n\n![Progress Templates Setting showing a configurable column layout for the Desktop App Development template](./images/showcase/progress-templates.png)\n\n*Built-in progress templates cover more than software: Desktop App Development, Backend API Development, Hardware R&D, and Marketing Campaign templates can each be customised column by column.*\n\n## AI Assistants Control Console\n\n![AI Assistants Control Console with assistant selector, history panel, chat area and workflow tabs](./images/showcase/ai-assistant.png)\n\n*The AI Assistants Control Console brings chat, session history, skills, workflow runs, permissions, and audit history together for each assistant instance.*\n",
+      "contentHash": "af3cbf4cbbf621b0",
+      "readingMinutes": 2,
+      "classification": "public",
+      "classificationSource": "frontmatter",
+      "classificationConfidence": 0.95,
+      "classificationReason": "Public product showcase page with application screenshots from the bundled sample project and no internal or sensitive content.",
+      "matchedPolicyRule": "CLS-FRONTMATTER-OVERRIDE",
+      "publish": true,
+      "reviewStatus": "approved",
+      "needsReview": false,
+      "visibility": "public",
+      "audience": [
+        "users",
+        "customers"
+      ],
+      "tags": [
+        "guides"
+      ],
+      "warnings": [],
+      "updatedAt": "2026-12-31T04:25:26.204Z"
     },
     {
       "id": "guides/standards/index",
@@ -450,7 +482,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "guides/standards/industry-localization-practices",
@@ -482,7 +514,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "guides/standards/multilingual-interface-architecture",
@@ -515,7 +547,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     },
     {
       "id": "guides/standards/standards-update-governance",
@@ -548,7 +580,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T03:38:47.878Z"
+      "updatedAt": "2026-12-31T04:07:52.396Z"
     }
   ],
   "routes": [
@@ -565,6 +597,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
     "guides/features/xmux",
     "guides/getting-started",
     "guides/index",
+    "guides/showcase",
     "guides/standards/index",
     "guides/standards/industry-localization-practices",
     "guides/standards/multilingual-interface-architecture",

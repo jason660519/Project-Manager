@@ -6,6 +6,30 @@ Project Manager is a cross-project, cross-discipline project-management orchestr
 
 Software projects, IDEs, and coding agents are one supported vertical, not the product boundary. The same orchestration model should support software, product, architecture, construction, structural, civil, MEP, procurement, operations, QA, and executive stakeholders.
 
+## Product Showcase
+
+The screens below are captured from Project Manager running locally in browser mode with its bundled sample project, so every screen reflects the real interface rather than a mockup.
+
+### Project Progress Dashboard
+
+![Project Progress Dashboard with feature rows, progress bars, status selectors, dependency columns and dispatch controls](./docs/guides/images/showcase/dashboard-development.png)
+
+*Projects Dashboard → Desktop App Development: overall progress, per-feature status, dependency columns, and dispatch controls in a single sheet. Columns can be shown or hidden from the toolbar to match your workflow.*
+
+### Documentation Hub
+
+![Documentation Hub with folder tree, document list, rendered Markdown preview and sync summary](./docs/guides/images/showcase/documentation-hub.png)
+
+*The Documentation Hub reads Markdown from the project, groups it by folder, and labels every entry as public, internal, or restricted so only public pages are proposed for publishing.*
+
+### AI SDKs
+
+![AI SDKs catalogue listing Anthropic Claude models with provider tabs along the bottom](./docs/guides/images/showcase/ai-sdks.png)
+
+*AI SDKs keeps the provider and model catalogue in one place — Anthropic, OpenAI, Gemini, DeepSeek, Grok, and others — with per-model type, limits, and sampling defaults.*
+
+[See the full showcase](https://jason660519.github.io/Project-Manager/showcase) for Progress Templates and the AI Assistants Control Console.
+
 ## Project Paths
 
 - **Codebase Root**: `<your-local-project-manager-path>`
