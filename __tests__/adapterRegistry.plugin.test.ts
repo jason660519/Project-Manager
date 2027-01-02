@@ -38,6 +38,59 @@ function saveCatalog(catalog: PluginCatalog) {
 }
 
 describe('adapter registry plugin agents', () => {
+  it('keeps existing built-in dispatch targets and appends the new CLI and IDE entries', () => {
+    const adapters = listAdapters(config);
+    expect(adapters.map((adapter) => adapter.id)).toEqual([
+      'Trae',
+      'Cursor',
+      'VSCode',
+      'Antigravity',
+      'Kiro',
+      'Zed',
+      'codex',
+      'claude-code',
+      'openai-cli',
+      'xmux',
+      'gemini',
+      'aider',
+      'opencode',
+      'copilot',
+      'muse',
+      'grok',
+      'codex-app',
+      'anthropic-app',
+    ]);
+    expect(adapters.find((adapter) => adapter.id === 'Zed')).toMatchObject({
+      name: 'Zed',
+      type: 'ide',
+      command: 'zed',
+    });
+    expect(adapters.find((adapter) => adapter.id === 'gemini')).toMatchObject({
+      command: 'gemini',
+      argsTemplate: ['-p', '{prompt}'],
+    });
+    expect(adapters.find((adapter) => adapter.id === 'aider')).toMatchObject({
+      command: 'aider',
+      argsTemplate: ['--yes', '--message', '{prompt}'],
+    });
+    expect(adapters.find((adapter) => adapter.id === 'opencode')).toMatchObject({
+      command: 'opencode',
+      argsTemplate: ['run', '{prompt}'],
+    });
+    expect(adapters.find((adapter) => adapter.id === 'copilot')).toMatchObject({
+      command: 'copilot',
+      argsTemplate: ['-p', '{prompt}'],
+    });
+    expect(adapters.find((adapter) => adapter.id === 'muse')).toMatchObject({
+      command: 'muse',
+      argsTemplate: ['exec', '{prompt}'],
+    });
+    expect(adapters.find((adapter) => adapter.id === 'grok')).toMatchObject({
+      command: 'grok',
+      argsTemplate: ['-p', '{prompt}'],
+    });
+  });
+
   it('exposes enabled Hermes/OpenClaw CLI plugins as runtime agent adapters', async () => {
     saveCatalog({
       schemaVersion: 2,

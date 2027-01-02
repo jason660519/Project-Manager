@@ -51,6 +51,12 @@ export const BUILT_IN_ADAPTER_SUPPORTS: Readonly<Record<string, CapabilityKind[]
   'openai-cli':  [...FULL_CAPABILITY_SET],
   'xmux':        [...FULL_CAPABILITY_SET],
   'cmux':        [...FULL_CAPABILITY_SET],
+  'gemini':      [...FULL_CAPABILITY_SET],
+  'aider':       [...FULL_CAPABILITY_SET],
+  'opencode':    [...FULL_CAPABILITY_SET],
+  'copilot':     [...FULL_CAPABILITY_SET],
+  'muse':        [...FULL_CAPABILITY_SET],
+  'grok':        [...FULL_CAPABILITY_SET],
   // Agent apps.
   'codex-app':     [...FULL_CAPABILITY_SET],
   'anthropic-app': [...FULL_CAPABILITY_SET],
@@ -60,6 +66,7 @@ export const BUILT_IN_ADAPTER_SUPPORTS: Readonly<Record<string, CapabilityKind[]
   'Trae':        [],
   'Antigravity': [],
   'Kiro':        [],
+  'Zed':         [],
 };
 
 /** Returns the seed candidate list installed on first v7 migration. */

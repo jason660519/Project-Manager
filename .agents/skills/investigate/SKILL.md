@@ -72,7 +72,7 @@ Only walk this table after Pass 1 didn't match — Pass 2 patterns are narrower 
 
 Also check:
 - `TODOS.md` (if present) for related known issues
-- `docs/architecture/ADR-*.md` for closed decisions the symptom may collide with
+- `docs/architecture/ADR-*.md` and `docs/architecture/decisions/ADR-*.md` for closed decisions the symptom may collide with. ADR-018 lives at `docs/architecture/decisions/ADR-018-hexagonal-ports-and-adapters.md`.
 - `git log` for prior fixes in the same area — **recurring bugs are an architectural smell**
 
 If the symptom matches none of the above and is generic (framework error), WebSearch for `"<framework> <sanitized error>"` — strip paths, IDs, customer-looking strings before searching.

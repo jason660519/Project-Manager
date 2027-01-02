@@ -22,6 +22,14 @@
 [Runtime Adapters] ---> (Local IDE / AI Agent CLI)
 ```
 
+## 1.1 Hexagonal target (ADR-018)
+
+ADR-018 is the closed decision for Ports and Adapters: [`decisions/ADR-018-hexagonal-ports-and-adapters.md`](./decisions/ADR-018-hexagonal-ports-and-adapters.md).
+
+The current Runtime Adapters, plugin catalog, ingestion paths, secret helpers, session store, and GitHub sync are adapter implementations. They are not the architecture boundary. New third-party apps enter by registering a Port implementation. Domain code, use cases, UI, and Tauri commands must not bind to a vendor.
+
+The first Ports named by ADR-018 are `DispatchPort`, `PluginRegistryPort`, `IngestionPort`, `SecretPort`, `SessionPort`, and `SourceSyncPort`. This overview still describes the current implementation. Ports are not implemented yet.
+
 ## 2. Core Components
 
 ### 2.1 Ingestion Layer
@@ -116,6 +124,14 @@ Detailed operating notes live under `docs/engineering/`:
       v
 [Runtime Adapters] --->（本地 IDE / AI Agent CLI）
 ```
+
+## 1.1 六角形目標（ADR-018）
+
+ADR-018 是 Ports and Adapters 的已定案決策：[`decisions/ADR-018-hexagonal-ports-and-adapters.md`](./decisions/ADR-018-hexagonal-ports-and-adapters.md)。
+
+目前的 Runtime Adapters、plugin catalog、ingestion 路徑、secret helpers、session store 與 GitHub sync 都是 adapter 實作，不是架構邊界。新的第三方 app 只能透過註冊 Port 實作進入。Domain code、use cases、UI 與 Tauri commands 不得綁定特定廠商。
+
+ADR-018 點名的第一批 Ports 是 `DispatchPort`、`PluginRegistryPort`、`IngestionPort`、`SecretPort`、`SessionPort` 與 `SourceSyncPort`。本文件仍描述目前實作。Ports 尚未實作。
 
 ## 2. 核心組件
 

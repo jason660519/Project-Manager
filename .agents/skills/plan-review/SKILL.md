@@ -88,7 +88,7 @@ cargo check --manifest-path src-tauri/Cargo.toml
 **Mandatory reading (only the parts relevant to the plan):**
 
 - `AGENTS.md` — project conventions, bridge discipline, schemaVersion rules.
-- `docs/architecture/ADR-*.md` — **closed decisions** that the plan must respect (or explicitly propose to reopen).
+- `docs/architecture/ADR-*.md` and `docs/architecture/decisions/ADR-*.md` — **closed decisions** that the plan must respect (or explicitly propose to reopen). ADR-018 lives at `docs/architecture/decisions/ADR-018-hexagonal-ports-and-adapters.md`.
 - `docs/engineering/README.md` and any sub-doc the plan touches (bridge, storage, ingestion, security, sessions, GitHub sync, release).
 - `schema/project-manager.schema.json` — if the plan changes `.project-manager.json` shape.
 - Any `TODOS.md` or equivalent in the affected area.
