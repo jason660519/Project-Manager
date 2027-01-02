@@ -2,20 +2,20 @@
 
 > **Created Date**: 2026-05-12
 > **Created By**: GitHub Copilot
-> **Last Modified**: 2026-06-21
-> **Modified By**: Codex
-> **Version**: 1.5
+> **Last Modified**: 2027-01-02
+> **Modified By**: Grok
+> **Version**: 1.6
 > **Document Type**: Architecture / ADR Index
 
 ---
 
 ## Overview
 
-This directory contains all Architecture Decision Records (ADRs) for the Project Manager project.
+This directory is the ADR index for the Project Manager project. ADR-001 through ADR-017 remain here as `docs/architecture/ADR-*.md`. New ADRs, starting with ADR-018, live in [`docs/architecture/decisions/`](./decisions/) and follow the company ADR template.
 
 ADRs document important technical decisions, the context that led to them, and the reasoning behind the choice. They serve as a historical record of how the project's architecture has evolved.
 
-**此目錄包含 Project Manager 專案的所有架構決策記錄（ADR）。**
+**此目錄是 Project Manager 專案的 ADR 索引。ADR-001 到 ADR-017 仍留在這裡，路徑為 `docs/architecture/ADR-*.md`。新的 ADR（從 ADR-018 起）放在 [`docs/architecture/decisions/`](./decisions/)，並使用公司 ADR 模板。**
 
 ADR 記錄重要的技術決策、背景和決策理由，作為專案架構演進的歷史紀錄。
 
@@ -52,51 +52,46 @@ ADR 記錄重要的技術決策、背景和決策理由，作為專案架構演�
 
 ## How to Add a New ADR
 
-1. Create a new file: `ADR-###-kebab-case-title.md`
-2. Copy the template below
-3. Fill in the sections
-4. Add entry to the table above
-5. Commit with message: `[Author] docs(architecture): add ADR-###`
+New ADRs follow the company ADR standard and template. Do not move ADR-001 through ADR-017.
+
+1. Create a new file: `docs/architecture/decisions/ADR-NNN-kebab-title.md`
+2. Copy the company template below (`company-governance/templates/adr/ADR-template.md`)
+3. Fill in the sections. Use `Proposed` until the decision is accepted.
+4. Add an entry to the index table above, linking to `./decisions/ADR-NNN-kebab-title.md`
+5. Do not edit the decision text of an Accepted ADR. To change a decision, write a new ADR that supersedes it.
+6. Commit with message: `[Author] docs(architecture): add ADR-NNN`
+
+Company standard: `company-governance/standards/adr-standard.md`
 
 ### ADR Template
 
 ```markdown
-# ADR-###: Title of Decision
+# ADR-NNN: <decision title>
 
-> **Created Date**: YYYY-MM-DD
-> **Created By**: Author Name
-> **Last Modified**: YYYY-MM-DD
-> **Modified By**: Author Name
-> **Status**: Proposed | Accepted | Superseded
-> **Decision Maker**: Name
+- Status: Proposed <!-- Proposed | Accepted | Superseded by ADR-XXX | Deprecated -->
+- Date: YYYY-MM-DD
+- Deciders: <names>
 
-## Background
+## Context
 
-Context and problem statement.
+What problem are we solving? What constraints apply (technical, schedule, team, existing contracts)? Why decide now?
 
 ## Decision
 
-What decision was made and why.
-
-## Rationale
-
-Why this decision was chosen over alternatives.
-
-## Evaluated Alternatives
-
-Other options that were considered.
-
-## Risks & Mitigation
-
-Potential risks and how to address them.
+What we decided to do. Use active, affirmative sentences: "We will …".
 
 ## Consequences
 
-Impact on the project and team.
+Benefits, costs, risks, and follow-up work. Record both positive and negative effects.
+
+## Alternatives considered
+
+- **Option A** — why it was not chosen.
+- **Option B** — why it was not chosen.
 
 ## References
 
-Related documents, links, and resources.
+- Links to related PRs, issues, documents, and standards.
 ```
 
 ---
@@ -119,6 +114,7 @@ Related documents, links, and resources.
 | 2026-05-19 | 1.2     | Codex          | Added ADR-007 through ADR-009 to index |
 | 2026-05-24 | 1.3     | Codex          | Added ADR-011 to index |
 | 2026-05-28 | 1.4     | Codex          | Added ADR-012 and ADR-013 to index |
+| 2027-01-02 | 1.6     | Grok           | Point new ADRs at `docs/architecture/decisions/` and the company template; keep ADR-001 through ADR-017 in place |
 
 ---
 

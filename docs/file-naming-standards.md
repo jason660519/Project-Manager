@@ -2,9 +2,9 @@
 
 > **Created Date**: 2026-05-12
 > **Created By**: GitHub Copilot
-> **Last Modified**: 2026-05-26
-> **Modified By**: Codex
-> **Version**: 1.9
+> **Last Modified**: 2027-01-02
+> **Modified By**: Grok
+> **Version**: 1.10
 > **Document Type**: Technical Documentation
 > **Alignment Scope**: Company AI App Standards, Project Manager, SayDo
 
@@ -40,7 +40,7 @@
 | Product strategy, PRD, comparison, feature plan | `docs/product/` | English kebab-case | `competitive-analysis.md` | **internal** |
 | Engineering spec or runbook | `docs/engineering/` | English kebab-case | `runtime-bridge.md` | internal |
 | UI/design guidance | `docs/design/` | English kebab-case | `shared-ai-desktop-style.md` | public |
-| Architecture decision | `docs/architecture/` | `ADR-###-kebab-case.md` | `ADR-006-schema-v2-sync-fields.md` | internal |
+| Architecture decision | `docs/architecture/` for ADR-001 through ADR-017; `docs/architecture/decisions/` for new ADRs | `ADR-###-kebab-case.md` | `ADR-006-schema-v2-sync-fields.md`, `ADR-018-hexagonal-ports-and-adapters.md` | internal |
 | Project progress or handoff report | `docs/project-process/` | `YYYY-MM-DD-kebab-case.md` | `2026-05-15-technical-documentation-update.md` | internal |
 | Deprecated document | `docs/archive/` | `archived-YYYYMMDD-kebab-case.md` | `archived-20260512-adr-tauri.md` | internal |
 
@@ -72,7 +72,8 @@ Project Manager and SayDo use the same folder meanings:
 
 ```text
 docs/
-├── architecture/       # ADR index and ADR-### records                (internal)
+├── architecture/       # ADR index, ADR-001 through ADR-017, overview (internal)
+│   └── decisions/      # New ADRs using the company template          (internal)
 ├── archive/            # Deprecated docs only                          (internal)
 ├── design/             # UI/design system and design briefs            (public)
 ├── engineering/        # Engineering specs, command contracts, runbooks (internal)
@@ -161,6 +162,7 @@ All external integrations and plugins must strictly follow our Three-Tier Plugin
 
 | Date | Version | Modified By | Changes |
 | --- | --- | --- | --- |
+| 2027-01-02 | 1.10 | Grok | New ADRs live under `docs/architecture/decisions/`; ADR-001 through ADR-017 stay in `docs/architecture/` |
 | 2026-05-26 | 1.9 | Codex | Added debug-retro.md and test-scenarios.md as standard feature artifacts |
 | 2026-05-21 | 1.8 | Gemini Agent | Added GEMINI.md to root directory rules |
 | 2026-05-21 | 1.7 | AI Agent | Added Three-Tier Plugin and Vendor standards |
@@ -204,7 +206,7 @@ All external integrations and plugins must strictly follow our Three-Tier Plugin
 | 產品策略、PRD、比較報告、feature plan | `docs/product/` | 英文 kebab-case | `competitive-analysis.md` | **internal** |
 | 工程規格或 runbook | `docs/engineering/` | 英文 kebab-case | `runtime-bridge.md` | internal |
 | UI/design guidance | `docs/design/` | 英文 kebab-case | `shared-ai-desktop-style.md` | public |
-| Architecture decision | `docs/architecture/` | `ADR-###-kebab-case.md` | `ADR-006-schema-v2-sync-fields.md` | internal |
+| Architecture decision | ADR-001 到 ADR-017 放在 `docs/architecture/`；新 ADR 放在 `docs/architecture/decisions/` | `ADR-###-kebab-case.md` | `ADR-006-schema-v2-sync-fields.md`、`ADR-018-hexagonal-ports-and-adapters.md` | internal |
 | 專案進度或 handoff report | `docs/project-process/` | `YYYY-MM-DD-kebab-case.md` | `2026-05-15-technical-documentation-update.md` | internal |
 | 過時文件 | `docs/archive/` | `archived-YYYYMMDD-kebab-case.md` | `archived-20260512-adr-tauri.md` | internal |
 
@@ -236,7 +238,8 @@ Project Manager 與 SayDo 使用相同資料夾語意：
 
 ```text
 docs/
-├── architecture/       # ADR index and ADR-### records                  (internal)
+├── architecture/       # ADR 索引、ADR-001 到 ADR-017、overview           (internal)
+│   └── decisions/      # 使用公司模板的新 ADR                            (internal)
 ├── archive/            # Deprecated docs only                            (internal)
 ├── design/             # UI/design system and design briefs              (public)
 ├── engineering/        # Engineering specs, command contracts, runbooks  (internal)
@@ -325,6 +328,7 @@ Project Manager docs checker 會檢查：
 
 | 日期 | 版本 | 修改者 | 變更 |
 | --- | --- | --- | --- |
+| 2027-01-02 | 1.10 | Grok | 新 ADR 放在 `docs/architecture/decisions/`；ADR-001 到 ADR-017 仍留在 `docs/architecture/` |
 | 2026-05-26 | 1.9 | Codex | 新增 debug-retro.md 與 test-scenarios.md 為標準 feature artifacts |
 | 2026-05-21 | 1.8 | Gemini Agent | 於根目錄規則新增 GEMINI.md 規範 |
 | 2026-05-21 | 1.7 | AI Agent | 新增三維度外掛與第三方資源規範 |

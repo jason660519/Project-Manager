@@ -4,19 +4,19 @@ import type { DocumentationSiteManifest } from '../documentation/types';
 
 export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
   "sync": {
-    "generatedAt": "2027-01-02T00:35:15.627Z",
+    "generatedAt": "2027-01-02T08:18:32.003Z",
     "generatorVersion": "2.0.0",
     "mode": "heuristic",
     "sourceRoot": "docs",
     "manifestAudience": "internal",
-    "totalDocuments": 108,
+    "totalDocuments": 109,
     "totalFolders": 17,
     "publicDocuments": 37,
-    "internalDocuments": 70,
+    "internalDocuments": 71,
     "restrictedDocuments": 1,
     "publishableDocuments": 13,
-    "reviewRequiredDocuments": 67,
-    "warningCount": 135
+    "reviewRequiredDocuments": 68,
+    "warningCount": 138
   },
   "folders": [
     {
@@ -26,7 +26,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "sourcePath": "docs",
       "label": "All Docs",
       "title": "Documentation",
-      "summary": "108 documentation files indexed from docs.",
+      "summary": "109 documentation files indexed from docs.",
       "parentSlug": null,
       "folderSlugs": [
         "architecture",
@@ -45,14 +45,14 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       ],
       "classificationCounts": {
         "public": 37,
-        "internal": 70,
+        "internal": 71,
         "restricted": 1
       },
       "publishableCount": 13,
-      "reviewRequiredCount": 67,
+      "reviewRequiredCount": 68,
       "visibilityCounts": {
         "public": 37,
-        "internal": 70,
+        "internal": 71,
         "restricted": 1
       },
       "warnings": [
@@ -75,7 +75,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "sourcePath": "docs/architecture",
       "label": "Architecture",
       "title": "Architecture Decision Records (ADR)",
-      "summary": "This directory contains all Architecture Decision Records (ADRs) for the Project Manager project. ADRs document important technical decisions, the context that led to them, and the reason...",
+      "summary": "This directory is the ADR index for the Project Manager project. ADR-001 through ADR-017 remain here as `docs/architecture/ADR-*.md`. New ADRs, starting with ADR-018, live in [`docs/archi...",
       "parentSlug": "",
       "folderSlugs": [
         "architecture/decisions"
@@ -104,14 +104,14 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       ],
       "classificationCounts": {
         "public": 0,
-        "internal": 20,
+        "internal": 21,
         "restricted": 1
       },
       "publishableCount": 0,
-      "reviewRequiredCount": 12,
+      "reviewRequiredCount": 13,
       "visibilityCounts": {
         "public": 0,
-        "internal": 20,
+        "internal": 21,
         "restricted": 1
       },
       "warnings": [
@@ -130,26 +130,29 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "sourcePath": "docs/architecture/decisions",
       "label": "Decisions",
       "title": "Decisions",
-      "summary": "1 documentation file indexed from docs/architecture/decisions.",
+      "summary": "2 documentation files indexed from docs/architecture/decisions.",
       "parentSlug": "architecture",
       "folderSlugs": [],
       "docIds": [
+        "architecture/decisions/adr-018-adapter-inventory",
         "architecture/decisions/adr-018-hexagonal-ports-and-adapters"
       ],
       "classificationCounts": {
         "public": 0,
-        "internal": 1,
+        "internal": 2,
         "restricted": 0
       },
       "publishableCount": 0,
-      "reviewRequiredCount": 1,
+      "reviewRequiredCount": 2,
       "visibilityCounts": {
         "public": 0,
-        "internal": 1,
+        "internal": 2,
         "restricted": 0
       },
       "warnings": [
-        "Mentions secrets, tokens, or credentials"
+        "Mentions secrets, tokens, or credentials",
+        "Mentions local key storage",
+        "Mentions execution or command policy"
       ]
     },
     {
@@ -702,7 +705,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.304Z"
+      "updatedAt": "2027-01-02T07:49:45.349Z"
     },
     {
       "id": "architecture/adr-002-schema-versioning",
@@ -734,7 +737,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "adr"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.305Z"
+      "updatedAt": "2027-01-02T07:49:45.349Z"
     },
     {
       "id": "architecture/adr-003-prompt-assembly",
@@ -768,7 +771,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.305Z"
+      "updatedAt": "2027-01-02T07:49:45.349Z"
     },
     {
       "id": "architecture/adr-004-api-call-security",
@@ -806,7 +809,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2027-01-02T00:32:58.305Z"
+      "updatedAt": "2027-01-02T07:49:45.349Z"
     },
     {
       "id": "architecture/adr-005-beta-testing",
@@ -842,7 +845,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.305Z"
+      "updatedAt": "2027-01-02T07:49:45.349Z"
     },
     {
       "id": "architecture/adr-006-schema-v2-sync-fields",
@@ -875,7 +878,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.305Z"
+      "updatedAt": "2027-01-02T07:49:45.350Z"
     },
     {
       "id": "architecture/adr-007-schema-v3-project-progress-fields",
@@ -908,7 +911,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.305Z"
+      "updatedAt": "2027-01-02T07:49:45.350Z"
     },
     {
       "id": "architecture/adr-008-dashboard-folder-consolidation",
@@ -940,7 +943,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "adr"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.306Z"
+      "updatedAt": "2027-01-02T07:49:45.350Z"
     },
     {
       "id": "architecture/adr-009-schema-v5-feature-readme-path",
@@ -973,7 +976,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.306Z"
+      "updatedAt": "2027-01-02T07:49:45.350Z"
     },
     {
       "id": "architecture/adr-010-documentation-site-static-sync",
@@ -1005,7 +1008,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "adr"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.306Z"
+      "updatedAt": "2027-01-02T07:49:45.350Z"
     },
     {
       "id": "architecture/adr-011-schema-v6-located-section",
@@ -1038,7 +1041,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.306Z"
+      "updatedAt": "2027-01-02T07:49:45.351Z"
     },
     {
       "id": "architecture/adr-012-schema-v8-engineer-cron",
@@ -1074,7 +1077,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.306Z"
+      "updatedAt": "2027-01-02T07:49:45.351Z"
     },
     {
       "id": "architecture/adr-013-agent-workflow-dag-control-plane",
@@ -1109,7 +1112,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.306Z"
+      "updatedAt": "2027-01-02T07:49:45.351Z"
     },
     {
       "id": "architecture/adr-013-xmux-libghostty-terminal",
@@ -1142,7 +1145,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.306Z"
+      "updatedAt": "2027-01-02T07:49:45.351Z"
     },
     {
       "id": "architecture/adr-014-spawn-token-event-correlation",
@@ -1177,7 +1180,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.306Z"
+      "updatedAt": "2027-01-02T07:49:45.351Z"
     },
     {
       "id": "architecture/adr-015-mobile-voice-remote-control",
@@ -1213,7 +1216,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.307Z"
+      "updatedAt": "2027-01-02T07:49:45.351Z"
     },
     {
       "id": "architecture/adr-016-supabase-cloud-control-plane-and-developer-runner",
@@ -1249,7 +1252,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.307Z"
+      "updatedAt": "2027-01-02T07:49:45.352Z"
     },
     {
       "id": "architecture/adr-017-schema-v10-engineer-access-policies",
@@ -1284,7 +1287,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.307Z"
+      "updatedAt": "2027-01-02T07:49:45.352Z"
     },
     {
       "id": "architecture/architecture-overview",
@@ -1295,8 +1298,8 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "folderPath": "docs/architecture",
       "title": "Project Manager Architecture Design",
       "summary": "[Source Inputs] (Word, Excel, Markdown, JIRA) v [Ingestion Layer] <--- (AI Mapper / Static Converters) v [Canonical Project Manager JSON] v [Dashboard UI (TanStack Table)] v [Runtime Adap...",
-      "content": "# Project Manager Architecture Design\n\n---\n\n## English Version\n\n## 1. Data Flow\n\n```\n[Source Inputs] (Word, Excel, Markdown, JIRA)\n      |\n      v\n[Ingestion Layer] <--- (AI Mapper / Static Converters)\n      |\n      v\n[Canonical Project Manager JSON]\n      |\n      v\n[Dashboard UI (TanStack Table)]\n      |\n      v\n[Runtime Adapters] ---> (Local IDE / AI Agent CLI)\n```\n\n## 2. Core Components\n\n### 2.1 Ingestion Layer\n\nPurpose: normalize inconsistent upstream specification formats.\n\n- Static mapping for structured formats (Excel/CSV).\n- AI mapping for unstructured content (Word/PDF/notes).\n\n### 2.2 Runtime Adapters\n\nPurpose: convert UI interactions into executable work actions for software and non-software project domains.\n\n- IDE adapter launches local editor actions for software workflows.\n- Agent adapter builds prompts and triggers CLI tools or future domain-specific execution surfaces.\n\n### 2.3 Local Bridge\n\nPurpose: execute OS-level commands safely outside browser limits.\n\n- Handles process spawn/kill.\n- Handles file watch and event streaming.\n- Bridges frontend intents to runtime execution.\n\n### 2.4 Current Implementation Map\n\n| Area | Frontend Entry | Bridge Command | Notes |\n|---|---|---|---|\n| Config read/write | `lib/bridge/index.ts` | `read_config`, `write_config` | Read path runs schema migration before returning to UI. |\n| Project scan | `ProjectsView` | `scan_projects`, `list_project_files` | Browser mode shows virtual paths only. |\n| Agent execution | `TaskDispatchModal`, `BatchDispatchModal` | `spawn_agent`, `kill_process` | Tauri mode streams stdout, stderr, and exit events. |\n| AI calls | `callAnthropic` wrapper | `call_anthropic` | Browser mode uses `/api/anthropic`; shipped Tauri app uses Rust. |\n| Secrets | `KeysView`, plugin storage | `set_secret`, `get_secret`, `secrets_storage_backend` | Tauri release: OS Keychain. Tauri debug: `~/.project-manager/dev-secrets.json` (no Keychain prompts). |\n| Sessions | `SessionsView` | `list_sessions`, `read_session`, `save_session` | Stored under project `.project-manager/sessions/`. |\n| GitHub sync | `ProjectsView`, `MainClient` | `fetch_github_repo`, `fetch_github_issues`, `start_github_poll` | Background poll emits `github-updated`. |\n\n## 3. Data Alignment Strategy\n\nWhen upstream inputs change, Project Manager supports:\n\n- Snapshot mode: import and store a local immutable checkpoint.\n- Live sync mode: keep external source state in periodic sync.\n\n## 4. Document Format Strategy\n\nProject Manager uses a **hybrid format** policy based on the document's role in the workflow:\n\n| Role | Format | Rationale |\n|---|---|---|\n| Source / editable | `.md` | Token-efficient for AI consumption, clean git diff, low round-trip cost |\n| Generated report / review artifact | `.html` | Richer information density — tables, SVG, colour-coded status, interactive elements |\n\n### Markdown paths (source of truth, editable by AI and humans)\n\n`spec`, `tdd`, `tddProgressReport`, `debugRetro`, `testScenarios`, `unitIntegrationTest`, `e2eAcceptanceTestScriptFolder`, `developmentLogSummaryFolder`\n\n### HTML artifact paths (generated, read-only, for human review)\n\n`tddProgressReportHtml` — test-pass rates, coverage heatmap, failure cards  \n`devLogSummaryHtml` — timeline, diff comparisons, severity-coloured entries\n\nHTML artifacts are **disposable derivatives** of the source data. They are not committed as source of truth, so noisy diffs are acceptable. When regenerated, the `.html` path in `FeaturePaths` is updated in `.project-manager.json`.\n\n## 5. Engineering Runbooks\n\nDetailed operating notes live under `docs/engineering/`:\n\n- Runtime bridge and command/event contracts: [runtime-bridge.md](../engineering/runtime-bridge.md)\n- Storage, schema, and migration rules: [storage-and-schema.md](../engineering/storage-and-schema.md)\n- Spec ingestion behavior: [ingestion-pipeline.md](../engineering/ingestion-pipeline.md)\n- Secret handling and API boundaries: [security-and-secrets.md](../engineering/security-and-secrets.md)\n- Verification and release checks: [verification-runbook.md](../engineering/verification-runbook.md)\n\n---\n\n## 中文版本\n\n## 1. 資料流向\n\n```\n[來源資料]（Word、Excel、Markdown、JIRA）\n      |\n      v\n[Ingestion Layer] <---（AI Mapper / Static Converters）\n      |\n      v\n[Canonical Project Manager JSON]\n      |\n      v\n[Dashboard UI（TanStack Table）]\n      |\n      v\n[Runtime Adapters] --->（本地 IDE / AI Agent CLI）\n```\n\n## 2. 核心組件\n\n### 2.1 Ingestion Layer（攝取層）\n\n目的：把格式不一致的上游規格統一成可執行資料模型。\n\n- 對結構化格式（Excel/CSV）使用靜態欄位映射。\n- 對非結構化內容（Word/PDF/文字描述）使用 AI 映射。\n\n### 2.2 Runtime Adapters（執行適配器）\n\n目的：將 UI 操作轉換成軟體與非軟體專案領域都可執行的 work actions。\n\n- IDE Adapter 負責啟動軟體工作流中的本地編輯器動作。\n- Agent Adapter 負責組 Prompt 並觸發 CLI 或未來 domain-specific execution surfaces。\n\n### 2.3 Local Bridge（本地橋接層）\n\n目的：在瀏覽器限制之外安全執行 OS 層命令。\n\n- 管理 process 的啟動與終止。\n- 管理檔案監聽與事件串流。\n- 將前端意圖橋接到 runtime 執行層。\n\n### 2.4 目前實作對照\n\n| 區域 | 前端入口 | Bridge Command | 說明 |\n|---|---|---|---|\n| 設定讀寫 | `lib/bridge/index.ts` | `read_config`, `write_config` | 讀取後先跑 schema migration 再回 UI。 |\n| 專案掃描 | `ProjectsView` | `scan_projects`, `list_project_files` | Browser mode 只顯示虛擬路徑。 |\n| Agent 執行 | `TaskDispatchModal`, `BatchDispatchModal` | `spawn_agent`, `kill_process` | Tauri mode 會串流 stdout、stderr 與 exit events。 |\n| AI 呼叫 | `callAnthropic` wrapper | `call_anthropic` | Browser mode 走 `/api/anthropic`，正式 Tauri app 走 Rust。 |\n| Secrets | `KeysView`, plugin storage | `set_secret`, `get_secret`, `secrets_storage_backend` | Tauri release：OS Keychain。Tauri debug：`~/.project-manager/dev-secrets.json`（免 Keychain 彈窗）。 |\n| Sessions | `SessionsView` | `list_sessions`, `read_session`, `save_session` | 存在專案 `.project-manager/sessions/`。 |\n| GitHub sync | `ProjectsView`, `MainClient` | `fetch_github_repo`, `fetch_github_issues`, `start_github_poll` | 背景輪詢會發出 `github-updated`。 |\n\n### 2.5 雙模式執行架構（Dual Runtime Mode）\n\nProject Manager 支援兩種執行入口，由 `lib/bridge/index.ts` 的 `isTauri()` 自動偵測：\n\n```\nBrowser Mode（npm run dev/start）\n  前端 JS\n    └─ fetch('/api/anthropic')    ← Next.js server route\n         └─ process.env.ANTHROPIC_API_KEY → Anthropic API\n\nTauri App Mode（tauri dev / build）\n  前端 JS\n    └─ Tauri IPC invoke()\n         └─ Rust call_anthropic() → reqwest → Anthropic API\n              └─ API key 來自 Rust secret backend（release：Keychain；debug：dev 檔；永遠不進 JS 層）\n```\n\n**關鍵差異**：\n\n| 項目 | Browser Mode | Tauri Mode |\n|---|---|---|\n| AI API Key 位置 | Next.js server env var | Rust secret backend（release：Keychain；debug：dev 檔）|\n| Spawn Agent | Dry-run（`/api/bridge/execute`）| 真實子行程（Rust spawn）|\n| 適用場景 | 本機開發、E2E 測試 | Production 桌面 app |\n\n> Browser mode 的 Next.js server 必須跑在**使用者本機**，不適合部署到遠端 server 供多人共用（spawn 行為會發生在 server 機器上，不是使用者機器）。\n\n## 3. 資料對齊策略\n\n當上游資料來源更新時，Project Manager 支援：\n\n- Snapshot Mode：手動匯入並保存本機快照。\n- Live Sync Mode：定期同步外部來源狀態。\n\n## 4. 文件格式策略（Document Format Strategy）\n\nProject Manager 採用**混合格式**原則，依文件在工作流中的角色決定格式：\n\n| 角色 | 格式 | 原因 |\n|---|---|---|\n| 來源 / 可編輯 | `.md` | AI 讀取 token 效率高、git diff 乾淨、人機協作修改成本低 |\n| 生成報告 / 審閱產物 | `.html` | 資訊密度更高：表格、SVG、色標狀態、互動元件 |\n\n### Markdown 路徑（來源真相，AI 與人類均可編輯）\n\n`spec`、`tdd`、`tddProgressReport`、`debugRetro`、`testScenarios`、`unitIntegrationTest`、`e2eAcceptanceTestScriptFolder`、`developmentLogSummaryFolder`\n\n### HTML 產物路徑（生成、唯讀、供人工審閱）\n\n`tddProgressReportHtml` — 測試通過率、覆蓋率熱圖、失敗原因卡片  \n`devLogSummaryHtml` — 時間軸、diff 對照、嚴重程度色標\n\nHTML 產物是來源資料的**可拋棄衍生物**，不作為來源真相提交。重新生成時，`.project-manager.json` 內的對應 HTML 路徑欄位會被更新。\n\n## 5. 工程 Runbooks\n\n細節操作文件放在 `docs/engineering/`：\n\n- Runtime bridge 與 command/event contract：[runtime-bridge.md](../engineering/runtime-bridge.md)\n- Storage、schema 與 migration 規則：[storage-and-schema.md](../engineering/storage-and-schema.md)\n- 規格攝取行為：[ingestion-pipeline.md](../engineering/ingestion-pipeline.md)\n- Secret handling 與 API 邊界：[security-and-secrets.md](../engineering/security-and-secrets.md)\n- 驗證與 release checks：[verification-runbook.md](../engineering/verification-runbook.md)\n",
-      "contentHash": "39c2030f1c532f9b",
+      "content": "# Project Manager Architecture Design\n\n---\n\n## English Version\n\n## 1. Data Flow\n\n```\n[Source Inputs] (Word, Excel, Markdown, JIRA)\n      |\n      v\n[Ingestion Layer] <--- (AI Mapper / Static Converters)\n      |\n      v\n[Canonical Project Manager JSON]\n      |\n      v\n[Dashboard UI (TanStack Table)]\n      |\n      v\n[Runtime Adapters] ---> (Local IDE / AI Agent CLI)\n```\n\n## 1.1 Hexagonal target (ADR-018)\n\nADR-018 is the closed decision for Ports and Adapters: [`decisions/ADR-018-hexagonal-ports-and-adapters.md`](./decisions/ADR-018-hexagonal-ports-and-adapters.md).\n\nThe current Runtime Adapters, plugin catalog, ingestion paths, secret helpers, session store, and GitHub sync are adapter implementations. They are not the architecture boundary. New third-party apps enter by registering a Port implementation. Domain code, use cases, UI, and Tauri commands must not bind to a vendor.\n\nThe first Ports named by ADR-018 are `DispatchPort`, `PluginRegistryPort`, `IngestionPort`, `SecretPort`, `SessionPort`, and `SourceSyncPort`. This overview still describes the current implementation. Ports are not implemented yet.\n\n## 2. Core Components\n\n### 2.1 Ingestion Layer\n\nPurpose: normalize inconsistent upstream specification formats.\n\n- Static mapping for structured formats (Excel/CSV).\n- AI mapping for unstructured content (Word/PDF/notes).\n\n### 2.2 Runtime Adapters\n\nPurpose: convert UI interactions into executable work actions for software and non-software project domains.\n\n- IDE adapter launches local editor actions for software workflows.\n- Agent adapter builds prompts and triggers CLI tools or future domain-specific execution surfaces.\n\n### 2.3 Local Bridge\n\nPurpose: execute OS-level commands safely outside browser limits.\n\n- Handles process spawn/kill.\n- Handles file watch and event streaming.\n- Bridges frontend intents to runtime execution.\n\n### 2.4 Current Implementation Map\n\n| Area | Frontend Entry | Bridge Command | Notes |\n|---|---|---|---|\n| Config read/write | `lib/bridge/index.ts` | `read_config`, `write_config` | Read path runs schema migration before returning to UI. |\n| Project scan | `ProjectsView` | `scan_projects`, `list_project_files` | Browser mode shows virtual paths only. |\n| Agent execution | `TaskDispatchModal`, `BatchDispatchModal` | `spawn_agent`, `kill_process` | Tauri mode streams stdout, stderr, and exit events. |\n| AI calls | `callAnthropic` wrapper | `call_anthropic` | Browser mode uses `/api/anthropic`; shipped Tauri app uses Rust. |\n| Secrets | `KeysView`, plugin storage | `set_secret`, `get_secret`, `secrets_storage_backend` | Tauri release: OS Keychain. Tauri debug: `~/.project-manager/dev-secrets.json` (no Keychain prompts). |\n| Sessions | `SessionsView` | `list_sessions`, `read_session`, `save_session` | Stored under project `.project-manager/sessions/`. |\n| GitHub sync | `ProjectsView`, `MainClient` | `fetch_github_repo`, `fetch_github_issues`, `start_github_poll` | Background poll emits `github-updated`. |\n\n## 3. Data Alignment Strategy\n\nWhen upstream inputs change, Project Manager supports:\n\n- Snapshot mode: import and store a local immutable checkpoint.\n- Live sync mode: keep external source state in periodic sync.\n\n## 4. Document Format Strategy\n\nProject Manager uses a **hybrid format** policy based on the document's role in the workflow:\n\n| Role | Format | Rationale |\n|---|---|---|\n| Source / editable | `.md` | Token-efficient for AI consumption, clean git diff, low round-trip cost |\n| Generated report / review artifact | `.html` | Richer information density — tables, SVG, colour-coded status, interactive elements |\n\n### Markdown paths (source of truth, editable by AI and humans)\n\n`spec`, `tdd`, `tddProgressReport`, `debugRetro`, `testScenarios`, `unitIntegrationTest`, `e2eAcceptanceTestScriptFolder`, `developmentLogSummaryFolder`\n\n### HTML artifact paths (generated, read-only, for human review)\n\n`tddProgressReportHtml` — test-pass rates, coverage heatmap, failure cards  \n`devLogSummaryHtml` — timeline, diff comparisons, severity-coloured entries\n\nHTML artifacts are **disposable derivatives** of the source data. They are not committed as source of truth, so noisy diffs are acceptable. When regenerated, the `.html` path in `FeaturePaths` is updated in `.project-manager.json`.\n\n## 5. Engineering Runbooks\n\nDetailed operating notes live under `docs/engineering/`:\n\n- Runtime bridge and command/event contracts: [runtime-bridge.md](../engineering/runtime-bridge.md)\n- Storage, schema, and migration rules: [storage-and-schema.md](../engineering/storage-and-schema.md)\n- Spec ingestion behavior: [ingestion-pipeline.md](../engineering/ingestion-pipeline.md)\n- Secret handling and API boundaries: [security-and-secrets.md](../engineering/security-and-secrets.md)\n- Verification and release checks: [verification-runbook.md](../engineering/verification-runbook.md)\n\n---\n\n## 中文版本\n\n## 1. 資料流向\n\n```\n[來源資料]（Word、Excel、Markdown、JIRA）\n      |\n      v\n[Ingestion Layer] <---（AI Mapper / Static Converters）\n      |\n      v\n[Canonical Project Manager JSON]\n      |\n      v\n[Dashboard UI（TanStack Table）]\n      |\n      v\n[Runtime Adapters] --->（本地 IDE / AI Agent CLI）\n```\n\n## 1.1 六角形目標（ADR-018）\n\nADR-018 是 Ports and Adapters 的已定案決策：[`decisions/ADR-018-hexagonal-ports-and-adapters.md`](./decisions/ADR-018-hexagonal-ports-and-adapters.md)。\n\n目前的 Runtime Adapters、plugin catalog、ingestion 路徑、secret helpers、session store 與 GitHub sync 都是 adapter 實作，不是架構邊界。新的第三方 app 只能透過註冊 Port 實作進入。Domain code、use cases、UI 與 Tauri commands 不得綁定特定廠商。\n\nADR-018 點名的第一批 Ports 是 `DispatchPort`、`PluginRegistryPort`、`IngestionPort`、`SecretPort`、`SessionPort` 與 `SourceSyncPort`。本文件仍描述目前實作。Ports 尚未實作。\n\n## 2. 核心組件\n\n### 2.1 Ingestion Layer（攝取層）\n\n目的：把格式不一致的上游規格統一成可執行資料模型。\n\n- 對結構化格式（Excel/CSV）使用靜態欄位映射。\n- 對非結構化內容（Word/PDF/文字描述）使用 AI 映射。\n\n### 2.2 Runtime Adapters（執行適配器）\n\n目的：將 UI 操作轉換成軟體與非軟體專案領域都可執行的 work actions。\n\n- IDE Adapter 負責啟動軟體工作流中的本地編輯器動作。\n- Agent Adapter 負責組 Prompt 並觸發 CLI 或未來 domain-specific execution surfaces。\n\n### 2.3 Local Bridge（本地橋接層）\n\n目的：在瀏覽器限制之外安全執行 OS 層命令。\n\n- 管理 process 的啟動與終止。\n- 管理檔案監聽與事件串流。\n- 將前端意圖橋接到 runtime 執行層。\n\n### 2.4 目前實作對照\n\n| 區域 | 前端入口 | Bridge Command | 說明 |\n|---|---|---|---|\n| 設定讀寫 | `lib/bridge/index.ts` | `read_config`, `write_config` | 讀取後先跑 schema migration 再回 UI。 |\n| 專案掃描 | `ProjectsView` | `scan_projects`, `list_project_files` | Browser mode 只顯示虛擬路徑。 |\n| Agent 執行 | `TaskDispatchModal`, `BatchDispatchModal` | `spawn_agent`, `kill_process` | Tauri mode 會串流 stdout、stderr 與 exit events。 |\n| AI 呼叫 | `callAnthropic` wrapper | `call_anthropic` | Browser mode 走 `/api/anthropic`，正式 Tauri app 走 Rust。 |\n| Secrets | `KeysView`, plugin storage | `set_secret`, `get_secret`, `secrets_storage_backend` | Tauri release：OS Keychain。Tauri debug：`~/.project-manager/dev-secrets.json`（免 Keychain 彈窗）。 |\n| Sessions | `SessionsView` | `list_sessions`, `read_session`, `save_session` | 存在專案 `.project-manager/sessions/`。 |\n| GitHub sync | `ProjectsView`, `MainClient` | `fetch_github_repo`, `fetch_github_issues`, `start_github_poll` | 背景輪詢會發出 `github-updated`。 |\n\n### 2.5 雙模式執行架構（Dual Runtime Mode）\n\nProject Manager 支援兩種執行入口，由 `lib/bridge/index.ts` 的 `isTauri()` 自動偵測：\n\n```\nBrowser Mode（npm run dev/start）\n  前端 JS\n    └─ fetch('/api/anthropic')    ← Next.js server route\n         └─ process.env.ANTHROPIC_API_KEY → Anthropic API\n\nTauri App Mode（tauri dev / build）\n  前端 JS\n    └─ Tauri IPC invoke()\n         └─ Rust call_anthropic() → reqwest → Anthropic API\n              └─ API key 來自 Rust secret backend（release：Keychain；debug：dev 檔；永遠不進 JS 層）\n```\n\n**關鍵差異**：\n\n| 項目 | Browser Mode | Tauri Mode |\n|---|---|---|\n| AI API Key 位置 | Next.js server env var | Rust secret backend（release：Keychain；debug：dev 檔）|\n| Spawn Agent | Dry-run（`/api/bridge/execute`）| 真實子行程（Rust spawn）|\n| 適用場景 | 本機開發、E2E 測試 | Production 桌面 app |\n\n> Browser mode 的 Next.js server 必須跑在**使用者本機**，不適合部署到遠端 server 供多人共用（spawn 行為會發生在 server 機器上，不是使用者機器）。\n\n## 3. 資料對齊策略\n\n當上游資料來源更新時，Project Manager 支援：\n\n- Snapshot Mode：手動匯入並保存本機快照。\n- Live Sync Mode：定期同步外部來源狀態。\n\n## 4. 文件格式策略（Document Format Strategy）\n\nProject Manager 採用**混合格式**原則，依文件在工作流中的角色決定格式：\n\n| 角色 | 格式 | 原因 |\n|---|---|---|\n| 來源 / 可編輯 | `.md` | AI 讀取 token 效率高、git diff 乾淨、人機協作修改成本低 |\n| 生成報告 / 審閱產物 | `.html` | 資訊密度更高：表格、SVG、色標狀態、互動元件 |\n\n### Markdown 路徑（來源真相，AI 與人類均可編輯）\n\n`spec`、`tdd`、`tddProgressReport`、`debugRetro`、`testScenarios`、`unitIntegrationTest`、`e2eAcceptanceTestScriptFolder`、`developmentLogSummaryFolder`\n\n### HTML 產物路徑（生成、唯讀、供人工審閱）\n\n`tddProgressReportHtml` — 測試通過率、覆蓋率熱圖、失敗原因卡片  \n`devLogSummaryHtml` — 時間軸、diff 對照、嚴重程度色標\n\nHTML 產物是來源資料的**可拋棄衍生物**，不作為來源真相提交。重新生成時，`.project-manager.json` 內的對應 HTML 路徑欄位會被更新。\n\n## 5. 工程 Runbooks\n\n細節操作文件放在 `docs/engineering/`：\n\n- Runtime bridge 與 command/event contract：[runtime-bridge.md](../engineering/runtime-bridge.md)\n- Storage、schema 與 migration 規則：[storage-and-schema.md](../engineering/storage-and-schema.md)\n- 規格攝取行為：[ingestion-pipeline.md](../engineering/ingestion-pipeline.md)\n- Secret handling 與 API 邊界：[security-and-secrets.md](../engineering/security-and-secrets.md)\n- 驗證與 release checks：[verification-runbook.md](../engineering/verification-runbook.md)\n",
+      "contentHash": "3f59ebc8be388ab2",
       "readingMinutes": 5,
       "classification": "internal",
       "classificationSource": "policy",
@@ -1321,7 +1324,44 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.307Z"
+      "updatedAt": "2027-01-02T07:51:32.873Z"
+    },
+    {
+      "id": "architecture/decisions/adr-018-adapter-inventory",
+      "slug": "architecture/decisions/adr-018-adapter-inventory",
+      "route": "/documentation/architecture/decisions/adr-018-adapter-inventory",
+      "sourcePath": "docs/architecture/decisions/ADR-018-adapter-inventory.md",
+      "folderSlug": "architecture/decisions",
+      "folderPath": "docs/architecture/decisions",
+      "title": "ADR-018 adapter inventory",
+      "summary": "- Status: Inventory only. This file is not an ADR and is not Accepted. - Date: 2027-01-02 - Related decision: [ADR-018](./ADR-018-hexagonal-ports-and-adapters.md) - Scope: current adapter...",
+      "content": "# ADR-018 adapter inventory\n\n- Status: Inventory only. This file is not an ADR and is not Accepted.\n- Date: 2027-01-02\n- Related decision: [ADR-018](./ADR-018-hexagonal-ports-and-adapters.md)\n- Scope: current adapters, plugin kinds, and runtime entries mapped to the first Ports named by ADR-018\n- Out of scope: Port interfaces, code moves, `schemaVersion` bumps, plugin marketplace design\n\nADR-018 says the existing `RuntimeAdapter`, built-in IDE, CLI, and app entries, and the plugin catalog are adapter implementations. They are not the architecture boundary. This inventory records where those implementations live today.\n\n## First Port to introduce\n\n**`DispatchPort`**.\n\nWorking dispatch already has three driven adapter classes (`LocalIDEAdapter`, `AgentAdapter`, `LocalAppAdapter`) and several driving entries (dispatch modals, chat, cron, standards gates, workflow packages). The UI and some callers still assemble vendor commands, MCP flags, and process spawn themselves. ADR-018 requires Ports around existing adapters first, then use cases inward, and requires working dispatch paths to stay until the Port path is verified.\n\n`PluginRegistryPort` should follow immediately after `DispatchPort`. Built-in dispatch targets already include the IDEs (including `Zed`), `claude-code`, `codex`, `openai-cli`, `xmux`, `gemini`, `aider`, `opencode`, `copilot`, `muse`, `grok`, and the desktop apps. Catalog CLI plugins are merged into dispatch only when the plugin id is `hermes-agent` or `openclaw` and that plugin is enabled. `claude-code` and `codex` are already built-in adapters, so they do not need that catalog merge. That merge rule is today's `PLUGIN_AGENT_IDS` allowlist in `lib/adapters/registry.ts`; it is not a product rule that only two agents exist. Plugin kinds `mcp`, `skill`, `frontend`, and `provider` never become `RuntimeAdapter`s.\n\n## Current RuntimeAdapter implementations\n\n| Implementation | File | Config type | `targetKind` | Maps to |\n| --- | --- | --- | --- | --- |\n| `LocalIDEAdapter` | `lib/adapters/local-ide-adapter.ts` | `IDEAdapterConfig` | `ide` | `DispatchPort` |\n| `AgentAdapter` | `lib/adapters/agent-adapter.ts` | `AgentAdapterConfig` | `agent-cli` | `DispatchPort` |\n| `LocalAppAdapter` | `lib/adapters/local-app-adapter.ts` | `AgentAppAdapterConfig` | `agent-app` | `DispatchPort` |\n| Registry | `lib/adapters/registry.ts` | merges built-ins, project config, and two plugin CLIs | mixed | `PluginRegistryPort` + `DispatchPort` |\n| Command preflight | `lib/adapters/availability.ts` | host CLI inventory | n/a | `DispatchPort` (capability check) |\n\nAll three `RuntimeAdapter.execute` methods return a dry-run `command` / `args` pair. They do not spawn the process. Spawn happens later through `spawnAgent` in `lib/bridge/index.ts`.\n\n### Built-in dispatch targets in `lib/adapters/registry.ts`\n\n| Id | Kind | Command | Maps to |\n| --- | --- | --- | --- |\n| `Trae` | ide | `trae` | `DispatchPort` |\n| `Cursor` | ide | `cursor` | `DispatchPort` |\n| `VSCode` | ide | `code` | `DispatchPort` |\n| `Antigravity` | ide | `antigravity` | `DispatchPort` |\n| `Kiro` | ide | `kiro` | `DispatchPort` |\n| `Zed` | ide | `zed` | `DispatchPort` |\n| `codex` | agent-cli | `codex` | `DispatchPort` |\n| `claude-code` | agent-cli | `claude` | `DispatchPort` |\n| `openai-cli` | agent-cli | `openai` | `DispatchPort` |\n| `xmux` (alias `cmux`) | agent-cli | `cmux` | `DispatchPort` |\n| `gemini` | agent-cli | `gemini` | `DispatchPort` |\n| `aider` | agent-cli | `aider` | `DispatchPort` |\n| `opencode` | agent-cli | `opencode` | `DispatchPort` |\n| `copilot` | agent-cli | `copilot` | `DispatchPort` |\n| `muse` | agent-cli | `muse` | `DispatchPort` |\n| `grok` | agent-cli | `grok` | `DispatchPort` |\n| `codex-app` | agent-app | `open -a Codex` | `DispatchPort` |\n| `anthropic-app` | agent-app | `open -a Claude` | `DispatchPort` |\n| `hermes-agent` | plugin CLI, only if enabled | `.project-manager/bin/hermes` | `DispatchPort` via catalog merge |\n| `openclaw` | plugin CLI, only if enabled | `.project-manager/bin/openclaw` | `DispatchPort` via catalog merge |\n\nProject config `adapters.ides`, `adapters.agents`, and `adapters.apps` can override commands and add extra ids. That config is still a second registry beside the plugin catalog.\n\n## Plugin kinds\n\nCatalog types live in `lib/types/plugins.ts`. Persistence lives in `lib/storage/plugins.ts` (`schemaVersion: 2`).\n\n| Plugin kind | Current default / storage | Runtime today | Maps to |\n| --- | --- | --- | --- |\n| `cli` | `claude-code`, `codex`, `hermes-agent`, `openclaw` | Built-in dispatch already includes `claude-code` and `codex`, so those catalog CLIs do not need a catalog merge. Catalog CLI plugins are injected into `listAdapters` only when the id is `hermes-agent` or `openclaw` and the plugin is enabled. That is today's `PLUGIN_AGENT_IDS` allowlist, not a two-agent product limit. | `PluginRegistryPort`; enabled dispatch CLIs also `DispatchPort` |\n| `editor` | `cursor`, `vscode`, `trae`, `antigravity` | Catalog editors are not the dispatch IDE list. Dispatch IDEs come from `BUILT_IN_IDES` plus project config. | `PluginRegistryPort`; dispatch use is `DispatchPort` |\n| `mcp` | `mcp-exa`, `mcp-context7`, `mcp-grep-app` | Plugins Hub can spawn via Rust `mcp_spawn`. Dispatch injects enabled stdio servers through `collectEnabledMcpServers` and vendor flags. | `PluginRegistryPort`; dispatch injection is `DispatchPort`; `env` secrets belong on `SecretPort` |\n| `skill` | type exists; no default catalog rows | Integrations Hub mapper only | `PluginRegistryPort` |\n| `frontend` | type exists; default list is empty | Static vendor / iframe tier in file-naming standards | `PluginRegistryPort` |\n| `provider` | type exists; default list is empty because Keys view owns providers | Keys / LLM router, not the Plugins hub | `PluginRegistryPort` for catalog identity; secrets `SecretPort` |\n\n`lib/storage/plugin-catalog-mirror.ts` writes a redacted `.project-manager/plugins.json` mirror. That is catalog persistence, so it belongs behind `PluginRegistryPort`.\n\n## Runtime entries\n\n| Entry | File | What it does today | Maps to |\n| --- | --- | --- | --- |\n| Task dispatch | `components/table/TaskDispatchModal.tsx` | Builds prompt in TS (ADR-003), calls `createRuntimeAdapterFromConfig`, then `spawnAgent`. Also injects MCP and ADR-017 file-access flags. | Driving adapter for `DispatchPort` |\n| Batch dispatch | `components/table/BatchDispatchModal.tsx` | Substitutes `argsTemplate` itself and calls `spawnAgent`. Does not use `RuntimeAdapter`. | Driving adapter for `DispatchPort` |\n| Chat agent dispatch | `lib/chat/chatAgent.ts` | Picks the first `agent-cli` adapter, executes dry-run, then `spawnAgent`. | Driving adapter for `DispatchPort` |\n| Browser dry-run API | `app/api/bridge/execute/route.ts` | Dev-only `createRuntimeAdapter` path. | Driving adapter for `DispatchPort` |\n| Main client adapter list | `app/ui/MainClient.tsx` | `listAdapters(config)` for dashboard dispatch UI. | Driving adapter; listing belongs to `PluginRegistryPort` |\n| Cron | `app/ui/MainClient.tsx` and cron views | `spawnAgent` with a raw command. | Driving adapter; should go through `DispatchPort` if the command is an external runtime |\n| Standards gates | `lib/companyStandards/spawnStandardsGate.ts` | `spawnAgent` for local check commands. | Driving adapter; local process launch, later `DispatchPort` |\n| Workflow execution package | `lib/project-workflows/projectWorkflowExecutionPackageStore.ts` | `spawnAgent` for packaged runs. | Driving adapter for `DispatchPort` |\n| Prompt task client | `app/project-progress-dashboard/task/PromptTaskClient.tsx` | `spawnAgent` from a progress-dashboard task. | Driving adapter for `DispatchPort` |\n| MCP process host | Rust `mcp_spawn` / `mcp_kill` / `mcp_status_all` | Starts catalog MCP servers. | Driven adapter behind `PluginRegistryPort` or a later MCP-specific Port; not one of the six named Ports today |\n| Command availability | `lib/adapters/availability.ts` | Tauri `check_command_exists` plus system CLI exposure in localStorage. Also calls `invoke()` directly, which is a bridge-discipline leak. | `DispatchPort` preflight |\n| Ingestion UI | `app/ui/views/IngestionView.tsx` | Markdown via `parseMarkdown`; DOCX/XLSX via Anthropic in Tauri; mock drafts otherwise. | Driving adapter for `IngestionPort` |\n| Markdown parser | `lib/ingestion/parseMarkdown.ts` | Local converter to Feature drafts. | Driven adapter for `IngestionPort` |\n| Project scanner | `lib/scanner/runProjectScan.ts` | AI scan through `callAnthropic` / `callGemini` / `callOpenAICompatible`. | Ingestion-adjacent; provider calls also need `SecretPort` |\n| Keys and provider secrets | `lib/keys/*`, `lib/storage/plugins.ts` `getProviderApiKey` | Renderer asks the bridge for secrets; browser mode falls back to localStorage. | `SecretPort` |\n| GitHub token | `lib/bridge/index.ts` `getGithubToken` / `setGithubToken` | Keychain-backed PAT. | `SecretPort` |\n| Anthropic / other LLM calls | `call_anthropic` and sibling Rust commands | ADR-004 path. | Outbound provider adapter; secrets through `SecretPort`. No named LLM Port in the first six. |\n| Sessions view / bridge | `list_sessions`, `read_session`, `save_session` | Files under `.project-manager/sessions/`. | `SessionPort` |\n| Workflow session scope | `lib/agent-workflows/sessionScope.ts` | Builds isolated session keys; does not persist through a Port. | `SessionPort` |\n| GitHub repo / issues / poll | `fetchGithubRepo`, `fetchGithubIssues`, `startGithubPoll` | UI in `ProjectsView` and `MainClient` calls the bridge directly. | `SourceSyncPort` |\n| Local project scan | `scan_projects`, `list_project_files` | Folder source, not GitHub. | Closest named Port is `SourceSyncPort`; folder scan may need a later filesystem Port |\n| Integrations Hub | `lib/integrations/*` | Inventory of plugins, CLIs, skills, MCP, channels, agent runtimes. | Read model over `PluginRegistryPort`; not a Port itself |\n\n## Mapping summary by Port\n\n| Port | Current implementations | Gap |\n| --- | --- | --- |\n| `DispatchPort` | `LocalIDEAdapter`, `AgentAdapter`, `LocalAppAdapter`, registry execution helpers, `spawnAgent`, dispatch/chat/cron/gate callers | No Port. UI still owns spawn, MCP flags, and some arg assembly. `ExecutionResult` returns vendor `command` / `args`. Errors are free-text messages, not ADR-018 error codes. |\n| `PluginRegistryPort` | `lib/storage/plugins.ts`, `lib/types/plugins.ts`, plugin catalog mirror, Integrations Hub mappers, `listAdapters` | Catalog and adapter registry are separate sources of truth. Most plugin kinds never become dispatch adapters. |\n| `IngestionPort` | `parseMarkdown`, `IngestionView` AI/mock paths, scanner AI mapping | No Port. IngestionView talks to Anthropic by name. Binary import falls back to mock drafts. |\n| `SecretPort` | `getSecret` / `setSecret`, Keys stores, GitHub PAT helpers, plugin API key helpers | No Port. Callers request raw secret values. MCP plugin `env` can hold keys. Browser mode uses localStorage. |\n| `SessionPort` | session bridge commands, Sessions view, workflow session-scope helpers | No Port. Chat sessions, dispatch transcripts, and workflow node sessions are not one contract. |\n| `SourceSyncPort` | GitHub fetch/poll/issues bridge commands and UI callers | No Port. UI owns GitHub token use and poll lifecycle. Snapshot vs live sync is documented, not Port-shaped. |\n\n## Vendor leakage into core or UI\n\n1. **Dispatch UI knows vendor commands.** `TaskDispatchModal` and `BatchDispatchModal` receive `command` / `args` and call `spawnAgent`. Batch dispatch rebuilds CLI args from `argsTemplate` without `RuntimeAdapter`.\n2. **MCP injection is vendor-flag keyed.** `MCP_INJECTABLE_COMMANDS` in `lib/bridge/index.ts` hard-codes `claude` and `aider` `--mcp-config` flags. Dispatch UI calls `collectEnabledMcpServers` and `augmentArgsWithMcp`.\n3. **ADR-017 file-access flags are also command-keyed** in the same dispatch path (`augmentArgsWithFileAccessPolicy`).\n4. **Plugin catalog merge is id-allowlisted.** Today's `PLUGIN_AGENT_IDS` allowlist merges a catalog CLI into dispatch only when the id is `hermes-agent` or `openclaw` and the plugin is enabled. Built-in dispatch targets already include the IDEs (including `Zed`), `claude-code`, `codex`, `openai-cli`, `xmux`, `gemini`, `aider`, `opencode`, `copilot`, `muse`, `grok`, and the desktop apps. This allowlist is current registry behavior, not a product rule that only two agents exist.\n5. **Built-in adapter tables hard-code vendor binaries** in core registry code: `cursor`, `code`, `zed`, `claude`, `codex`, `gemini`, `aider`, `opencode`, `copilot`, `muse`, `grok`, `open -a Codex`, and the rest.\n6. **Ingestion UI names Anthropic.** `IngestionView` loads the Anthropic key and calls an AI parse path for DOCX/XLSX.\n7. **GitHub sync is a UI-to-bridge vendor path.** `ProjectsView` and `MainClient` import GitHub bridge functions directly.\n8. **Secrets cross into renderer helpers.** Keys and plugin storage request secret values, then pass them into provider calls. ADR-004 still holds for the Anthropic key on the Rust proxy path; the missing piece is a Port that returns handles or mediated calls instead of raw values to every caller.\n9. **`availability.ts` imports `@tauri-apps/api/core` and calls `invoke()`**, bypassing `lib/bridge/index.ts`.\n10. **`AgentAdapter` user messages are vendor-facing dry-run strings**, and success is reported before any process starts.\n11. **Cron, standards gates, and workflow packages spawn raw commands**, so a new CLI can be launched without an adapter.\n12. **Integrations Hub and file-naming Three-Tier Plugin standards** still describe vendor directories and CLI sidecars as the integration model. ADR-018 does not retire those storage rules, but new apps must still enter through a Port.\n\n## Other gaps\n\n- No Port interfaces, JSON Schemas, `contract_version`, offline doubles, or import-boundary tests exist.\n- ADR-018 error codes (`unavailable`, `rate_limited`, `auth_error`, `no_coverage`, `adapter_error`) are not used by current adapters.\n- `openai-cli` is a built-in dispatch target with no matching default catalog CLI.\n- Catalog editor ids (`cursor`, `vscode`) do not match dispatch IDE ids (`Cursor`, `VSCode`).\n- `Kiro` is a built-in dispatch IDE with no default catalog editor.\n- MCP `sse` / `shttp` plugins are catalogued but `collectEnabledMcpServers` only emits enabled stdio servers with a command.\n- Default MCP `mcp-exa` stores `EXA_API_KEY: ''` in catalog `env`.\n- LLM providers (`callAnthropic`, `callGemini`, `callOpenAICompatible`) are external integrations with no named Port in the first six.\n- Local filesystem config, project scan, and file watch are external I/O with no named Port in the first six.\n- Channels, mobile remote, and Supabase backend profiles are later integration surfaces; they are outside this first-Port inventory except as future adapters.\n- `schemaVersion` in `AGENTS.md` still says `6` while code comments say current config is `11`. That drift is unrelated to this inventory and was left unchanged.\n\n## Recommended next implementation slice\n\n1. Keep current dispatch working.\n2. Introduce `DispatchPort` around the existing three `RuntimeAdapter` classes and `spawnAgent`.\n3. Make dispatch UI, chat, batch dispatch, and other spawn callers driving adapters that call a use case, not vendor commands.\n4. Introduce `PluginRegistryPort` so catalog listing and adapter listing share one driven adapter.\n5. Add import-boundary tests before moving ingestion, secrets, sessions, or GitHub sync.\n\nThis inventory does not authorize those code changes. Owner review comes first.\n",
+      "contentHash": "7da87821cfeeb73c",
+      "readingMinutes": 10,
+      "classification": "internal",
+      "classificationSource": "policy",
+      "classificationConfidence": 0.92,
+      "classificationReason": "Architecture decisions usually contain internal tradeoffs and implementation constraints.",
+      "matchedPolicyRule": "CLS-INTERNAL-ARCHITECTURE",
+      "publish": false,
+      "reviewStatus": "ai-classified",
+      "needsReview": true,
+      "visibility": "internal",
+      "audience": [
+        "engineers",
+        "technical-reviewers"
+      ],
+      "tags": [
+        "architecture",
+        "adr",
+        "table"
+      ],
+      "warnings": [
+        "Mentions secrets, tokens, or credentials",
+        "Mentions local key storage",
+        "Mentions execution or command policy"
+      ],
+      "updatedAt": "2027-01-02T08:18:32.003Z"
     },
     {
       "id": "architecture/decisions/adr-018-hexagonal-ports-and-adapters",
@@ -1355,7 +1395,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2027-01-02T00:35:15.087Z"
+      "updatedAt": "2027-01-02T07:49:45.353Z"
     },
     {
       "id": "architecture/readme",
@@ -1365,9 +1405,9 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "folderSlug": "architecture",
       "folderPath": "docs/architecture",
       "title": "Architecture Decision Records (ADR)",
-      "summary": "This directory contains all Architecture Decision Records (ADRs) for the Project Manager project. ADRs document important technical decisions, the context that led to them, and the reason...",
-      "content": "# Architecture Decision Records (ADR)\n\n> **Created Date**: 2026-05-12\n> **Created By**: GitHub Copilot\n> **Last Modified**: 2026-06-21\n> **Modified By**: Codex\n> **Version**: 1.5\n> **Document Type**: Architecture / ADR Index\n\n---\n\n## Overview\n\nThis directory contains all Architecture Decision Records (ADRs) for the Project Manager project.\n\nADRs document important technical decisions, the context that led to them, and the reasoning behind the choice. They serve as a historical record of how the project's architecture has evolved.\n\n**此目錄包含 Project Manager 專案的所有架構決策記錄（ADR）。**\n\nADR 記錄重要的技術決策、背景和決策理由，作為專案架構演進的歷史紀錄。\n\n---\n\n## ADRs Index\n\n| # | Title | Status | Date | Summary |\n|---|-------|--------|------|---------|\n| [001](./ADR-001-tauri-selection.md) | Tauri Selection | Accepted | 2026-05-12 | Choose Tauri v2 + Next.js over Electron for desktop shell |\n| [002](./ADR-002-schema-versioning.md) | Schema Versioning | Accepted | 2026-05-12 | Implement versioning strategy for `.project-manager.json` |\n| [003](./ADR-003-prompt-assembly.md) | Prompt Assembly | Accepted | 2026-05-12 | Keep prompt template logic in TypeScript frontend |\n| [004](./ADR-004-api-call-security.md) | API Call Security | Accepted | 2026-05-12 | Route all API calls through Rust bridge for security |\n| [005](./ADR-005-beta-testing.md) | Beta Testing Strategy | Accepted | 2026-05-12 | Use AI personas for MVP testing instead of real users |\n| [006](./ADR-006-schema-v2-sync-fields.md) | Schema v2 Sync Fields | Accepted | 2026-05-12 | Add stable identity and audit fields for future sync |\n| [007](./ADR-007-schema-v3-project-progress-fields.md) | Schema v3 Project-Progress Phase Fields | Accepted | 2026-05-17 | Add lifecycle phase fields for the project-progress dashboard |\n| [008](./ADR-008-dashboard-folder-consolidation.md) | Dashboard Folder Consolidation | Accepted | 2026-05-19 | Use `.project-manager/` as the canonical dashboard artifact folder |\n| [009](./ADR-009-schema-v5-feature-readme-path.md) | Schema v5 Feature README Path | Accepted | 2026-05-19 | Split README file pointers from human-authored notes |\n| [010](./ADR-010-documentation-site-static-sync.md) | Documentation Site Static Sync | Accepted | 2026-05-23 | Generate `/documentation` routes from the repo `docs/` tree before static export |\n| [011](./ADR-011-schema-v6-located-section.md) | Schema v6 Located Section Rename | Accepted | 2026-05-24 | Rename `locatedPage` to `locatedSection` with backward-compatible migration |\n| [012](./ADR-012-schema-v8-engineer-cron.md) | Schema v8 Engineer Cron Dispatch | Accepted | 2026-05-24 | Add scheduled engineer dispatch action type and cron observability fields |\n| [013](./ADR-013-agent-workflow-dag-control-plane.md) | Agent Workflow DAG Control Plane | Accepted | 2026-05-28 | Define multi-agent workflow DAG templates, runtime adapter boundary, and per-agent session isolation |\n| [015](./ADR-015-mobile-voice-remote-control.md) | Mobile Voice Remote Control | Proposed | 2026-06-04 | Treat the mobile app as a desktop-owned voice remote control with canonical intents, guarded execution, and channel-first validation |\n| [016](./ADR-016-supabase-cloud-control-plane-and-developer-runner.md) | Supabase-compatible Control Plane and Developer Runner | Proposed | 2026-06-04 | Support local-files, local Docker Supabase, self-hosted Supabase, and Supabase Cloud profiles while keeping Rust/Tauri as the local Developer Runner |\n| [018](./decisions/ADR-018-hexagonal-ports-and-adapters.md) | Hexagonal Ports and Adapters | Accepted | 2027-01-02 | Rebuild Project Manager as a hexagonal system so third-party apps integrate through versioned Ports |\n\n## Architecture Sources\n\n| Document | Purpose |\n|---|---|\n| [architecture-overview.md](./architecture-overview.md) | System data flow, runtime modes, and current implementation map |\n\n---\n\n## How to Add a New ADR\n\n1. Create a new file: `ADR-###-kebab-case-title.md`\n2. Copy the template below\n3. Fill in the sections\n4. Add entry to the table above\n5. Commit with message: `[Author] docs(architecture): add ADR-###`\n\n### ADR Template\n\n```markdown\n# ADR-###: Title of Decision\n\n> **Created Date**: YYYY-MM-DD\n> **Created By**: Author Name\n> **Last Modified**: YYYY-MM-DD\n> **Modified By**: Author Name\n> **Status**: Proposed | Accepted | Superseded\n> **Decision Maker**: Name\n\n## Background\n\nContext and problem statement.\n\n## Decision\n\nWhat decision was made and why.\n\n## Rationale\n\nWhy this decision was chosen over alternatives.\n\n## Evaluated Alternatives\n\nOther options that were considered.\n\n## Risks & Mitigation\n\nPotential risks and how to address them.\n\n## Consequences\n\nImpact on the project and team.\n\n## References\n\nRelated documents, links, and resources.\n```\n\n---\n\n## Status Legend\n\n- **Proposed**: Under discussion, not yet approved\n- **Accepted**: Approved and being implemented\n- **Superseded**: Replaced by a newer ADR\n- **Deprecated**: No longer valid or relevant\n\n---\n\n## 修改歷史\n\n| Date       | Version | Modified By    | Changes                    |\n| ---------- | ------- | -------------- | -------------------------- |\n| 2026-05-12 | 1.0     | GitHub Copilot | Initial ADR index creation |\n| 2026-05-15 | 1.1     | Codex          | Added ADR-006 to index |\n| 2026-05-19 | 1.2     | Codex          | Added ADR-007 through ADR-009 to index |\n| 2026-05-24 | 1.3     | Codex          | Added ADR-011 to index |\n| 2026-05-28 | 1.4     | Codex          | Added ADR-012 and ADR-013 to index |\n\n---\n\n> See also: [File Naming Standards](../file-naming-standards.md)\n",
-      "contentHash": "b4f2bc65bc5ac701",
+      "summary": "This directory is the ADR index for the Project Manager project. ADR-001 through ADR-017 remain here as `docs/architecture/ADR-*.md`. New ADRs, starting with ADR-018, live in [`docs/archi...",
+      "content": "# Architecture Decision Records (ADR)\n\n> **Created Date**: 2026-05-12\n> **Created By**: GitHub Copilot\n> **Last Modified**: 2027-01-02\n> **Modified By**: Grok\n> **Version**: 1.6\n> **Document Type**: Architecture / ADR Index\n\n---\n\n## Overview\n\nThis directory is the ADR index for the Project Manager project. ADR-001 through ADR-017 remain here as `docs/architecture/ADR-*.md`. New ADRs, starting with ADR-018, live in [`docs/architecture/decisions/`](./decisions/) and follow the company ADR template.\n\nADRs document important technical decisions, the context that led to them, and the reasoning behind the choice. They serve as a historical record of how the project's architecture has evolved.\n\n**此目錄是 Project Manager 專案的 ADR 索引。ADR-001 到 ADR-017 仍留在這裡，路徑為 `docs/architecture/ADR-*.md`。新的 ADR（從 ADR-018 起）放在 [`docs/architecture/decisions/`](./decisions/)，並使用公司 ADR 模板。**\n\nADR 記錄重要的技術決策、背景和決策理由，作為專案架構演進的歷史紀錄。\n\n---\n\n## ADRs Index\n\n| # | Title | Status | Date | Summary |\n|---|-------|--------|------|---------|\n| [001](./ADR-001-tauri-selection.md) | Tauri Selection | Accepted | 2026-05-12 | Choose Tauri v2 + Next.js over Electron for desktop shell |\n| [002](./ADR-002-schema-versioning.md) | Schema Versioning | Accepted | 2026-05-12 | Implement versioning strategy for `.project-manager.json` |\n| [003](./ADR-003-prompt-assembly.md) | Prompt Assembly | Accepted | 2026-05-12 | Keep prompt template logic in TypeScript frontend |\n| [004](./ADR-004-api-call-security.md) | API Call Security | Accepted | 2026-05-12 | Route all API calls through Rust bridge for security |\n| [005](./ADR-005-beta-testing.md) | Beta Testing Strategy | Accepted | 2026-05-12 | Use AI personas for MVP testing instead of real users |\n| [006](./ADR-006-schema-v2-sync-fields.md) | Schema v2 Sync Fields | Accepted | 2026-05-12 | Add stable identity and audit fields for future sync |\n| [007](./ADR-007-schema-v3-project-progress-fields.md) | Schema v3 Project-Progress Phase Fields | Accepted | 2026-05-17 | Add lifecycle phase fields for the project-progress dashboard |\n| [008](./ADR-008-dashboard-folder-consolidation.md) | Dashboard Folder Consolidation | Accepted | 2026-05-19 | Use `.project-manager/` as the canonical dashboard artifact folder |\n| [009](./ADR-009-schema-v5-feature-readme-path.md) | Schema v5 Feature README Path | Accepted | 2026-05-19 | Split README file pointers from human-authored notes |\n| [010](./ADR-010-documentation-site-static-sync.md) | Documentation Site Static Sync | Accepted | 2026-05-23 | Generate `/documentation` routes from the repo `docs/` tree before static export |\n| [011](./ADR-011-schema-v6-located-section.md) | Schema v6 Located Section Rename | Accepted | 2026-05-24 | Rename `locatedPage` to `locatedSection` with backward-compatible migration |\n| [012](./ADR-012-schema-v8-engineer-cron.md) | Schema v8 Engineer Cron Dispatch | Accepted | 2026-05-24 | Add scheduled engineer dispatch action type and cron observability fields |\n| [013](./ADR-013-agent-workflow-dag-control-plane.md) | Agent Workflow DAG Control Plane | Accepted | 2026-05-28 | Define multi-agent workflow DAG templates, runtime adapter boundary, and per-agent session isolation |\n| [015](./ADR-015-mobile-voice-remote-control.md) | Mobile Voice Remote Control | Proposed | 2026-06-04 | Treat the mobile app as a desktop-owned voice remote control with canonical intents, guarded execution, and channel-first validation |\n| [016](./ADR-016-supabase-cloud-control-plane-and-developer-runner.md) | Supabase-compatible Control Plane and Developer Runner | Proposed | 2026-06-04 | Support local-files, local Docker Supabase, self-hosted Supabase, and Supabase Cloud profiles while keeping Rust/Tauri as the local Developer Runner |\n| [018](./decisions/ADR-018-hexagonal-ports-and-adapters.md) | Hexagonal Ports and Adapters | Accepted | 2027-01-02 | Rebuild Project Manager as a hexagonal system so third-party apps integrate through versioned Ports |\n\n## Architecture Sources\n\n| Document | Purpose |\n|---|---|\n| [architecture-overview.md](./architecture-overview.md) | System data flow, runtime modes, and current implementation map |\n\n---\n\n## How to Add a New ADR\n\nNew ADRs follow the company ADR standard and template. Do not move ADR-001 through ADR-017.\n\n1. Create a new file: `docs/architecture/decisions/ADR-NNN-kebab-title.md`\n2. Copy the company template below (`company-governance/templates/adr/ADR-template.md`)\n3. Fill in the sections. Use `Proposed` until the decision is accepted.\n4. Add an entry to the index table above, linking to `./decisions/ADR-NNN-kebab-title.md`\n5. Do not edit the decision text of an Accepted ADR. To change a decision, write a new ADR that supersedes it.\n6. Commit with message: `[Author] docs(architecture): add ADR-NNN`\n\nCompany standard: `company-governance/standards/adr-standard.md`\n\n### ADR Template\n\n```markdown\n# ADR-NNN: <decision title>\n\n- Status: Proposed <!-- Proposed | Accepted | Superseded by ADR-XXX | Deprecated -->\n- Date: YYYY-MM-DD\n- Deciders: <names>\n\n## Context\n\nWhat problem are we solving? What constraints apply (technical, schedule, team, existing contracts)? Why decide now?\n\n## Decision\n\nWhat we decided to do. Use active, affirmative sentences: \"We will …\".\n\n## Consequences\n\nBenefits, costs, risks, and follow-up work. Record both positive and negative effects.\n\n## Alternatives considered\n\n- **Option A** — why it was not chosen.\n- **Option B** — why it was not chosen.\n\n## References\n\n- Links to related PRs, issues, documents, and standards.\n```\n\n---\n\n## Status Legend\n\n- **Proposed**: Under discussion, not yet approved\n- **Accepted**: Approved and being implemented\n- **Superseded**: Replaced by a newer ADR\n- **Deprecated**: No longer valid or relevant\n\n---\n\n## 修改歷史\n\n| Date       | Version | Modified By    | Changes                    |\n| ---------- | ------- | -------------- | -------------------------- |\n| 2026-05-12 | 1.0     | GitHub Copilot | Initial ADR index creation |\n| 2026-05-15 | 1.1     | Codex          | Added ADR-006 to index |\n| 2026-05-19 | 1.2     | Codex          | Added ADR-007 through ADR-009 to index |\n| 2026-05-24 | 1.3     | Codex          | Added ADR-011 to index |\n| 2026-05-28 | 1.4     | Codex          | Added ADR-012 and ADR-013 to index |\n| 2027-01-02 | 1.6     | Grok           | Point new ADRs at `docs/architecture/decisions/` and the company template; keep ADR-001 through ADR-017 in place |\n\n---\n\n> See also: [File Naming Standards](../file-naming-standards.md)\n",
+      "contentHash": "8dd1c1d689551258",
       "readingMinutes": 4,
       "classification": "internal",
       "classificationSource": "policy",
@@ -1387,7 +1427,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:35:15.627Z"
+      "updatedAt": "2027-01-02T07:51:37.982Z"
     },
     {
       "id": "archive/archived-20260512-05-adr-tauri",
@@ -1424,7 +1464,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.308Z"
+      "updatedAt": "2027-01-02T07:49:45.353Z"
     },
     {
       "id": "deployment/readme",
@@ -1455,7 +1495,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "deployment"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.308Z"
+      "updatedAt": "2027-01-02T07:49:45.353Z"
     },
     {
       "id": "design/shared-ai-desktop-style",
@@ -1492,7 +1532,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.308Z"
+      "updatedAt": "2027-01-02T07:49:45.353Z"
     },
     {
       "id": "engineering/ai-sdks-store",
@@ -1527,7 +1567,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2027-01-02T00:32:58.309Z"
+      "updatedAt": "2027-01-02T07:49:45.354Z"
     },
     {
       "id": "engineering/document-classification-standard",
@@ -1561,7 +1601,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2027-01-02T00:32:58.309Z"
+      "updatedAt": "2027-01-02T07:49:45.354Z"
     },
     {
       "id": "engineering/documentation-site-sync",
@@ -1592,7 +1632,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "engineering"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.309Z"
+      "updatedAt": "2027-01-02T07:49:45.355Z"
     },
     {
       "id": "engineering/domain-glossary",
@@ -1628,7 +1668,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.309Z"
+      "updatedAt": "2027-01-02T07:49:45.355Z"
     },
     {
       "id": "engineering/external-ssd-internalization-report",
@@ -1660,7 +1700,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.309Z"
+      "updatedAt": "2027-01-02T07:49:45.355Z"
     },
     {
       "id": "engineering/hermes-agent-plugin",
@@ -1692,7 +1732,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.310Z"
+      "updatedAt": "2027-01-02T07:49:45.355Z"
     },
     {
       "id": "engineering/ingestion-pipeline",
@@ -1724,7 +1764,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.310Z"
+      "updatedAt": "2027-01-02T07:49:45.356Z"
     },
     {
       "id": "engineering/legacy-surface-guard",
@@ -1756,7 +1796,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.310Z"
+      "updatedAt": "2027-01-02T07:49:45.356Z"
     },
     {
       "id": "engineering/llm-vlm-arena-evaluation-spec-v1",
@@ -1790,7 +1830,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2027-01-02T00:32:58.310Z"
+      "updatedAt": "2027-01-02T07:49:45.356Z"
     },
     {
       "id": "engineering/multi-ai-config",
@@ -1822,7 +1862,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.310Z"
+      "updatedAt": "2027-01-02T07:49:45.356Z"
     },
     {
       "id": "engineering/ollama-docker-usage",
@@ -1854,7 +1894,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.311Z"
+      "updatedAt": "2027-01-02T07:49:45.357Z"
     },
     {
       "id": "engineering/openclaw-plugin",
@@ -1887,7 +1927,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2027-01-02T00:32:58.311Z"
+      "updatedAt": "2027-01-02T07:49:45.357Z"
     },
     {
       "id": "engineering/plugin-guide",
@@ -1922,7 +1962,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.311Z"
+      "updatedAt": "2027-01-02T07:49:45.357Z"
     },
     {
       "id": "engineering/pm-system-installer",
@@ -1956,7 +1996,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.311Z"
+      "updatedAt": "2027-01-02T07:49:45.357Z"
     },
     {
       "id": "engineering/readme",
@@ -1990,7 +2030,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2027-01-02T00:32:58.308Z"
+      "updatedAt": "2027-01-02T07:49:45.354Z"
     },
     {
       "id": "engineering/runtime-bridge",
@@ -2026,7 +2066,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.311Z"
+      "updatedAt": "2027-01-02T07:49:45.358Z"
     },
     {
       "id": "engineering/security-and-secrets",
@@ -2062,7 +2102,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.311Z"
+      "updatedAt": "2027-01-02T07:49:45.358Z"
     },
     {
       "id": "engineering/storage-and-schema",
@@ -2095,7 +2135,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.311Z"
+      "updatedAt": "2027-01-02T07:49:45.358Z"
     },
     {
       "id": "engineering/supabase-cloud-auth",
@@ -2130,7 +2170,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2027-01-02T00:32:58.312Z"
+      "updatedAt": "2027-01-02T07:49:45.358Z"
     },
     {
       "id": "engineering/supabase-db-design-standard",
@@ -2165,7 +2205,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2027-01-02T00:32:58.312Z"
+      "updatedAt": "2027-01-02T07:49:45.359Z"
     },
     {
       "id": "engineering/table-sheet-inventory",
@@ -2197,7 +2237,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.312Z"
+      "updatedAt": "2027-01-02T07:49:45.359Z"
     },
     {
       "id": "engineering/table-standards",
@@ -2231,7 +2271,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2027-01-02T00:32:58.313Z"
+      "updatedAt": "2027-01-02T07:49:45.359Z"
     },
     {
       "id": "engineering/technical-documentation-audit",
@@ -2265,7 +2305,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.313Z"
+      "updatedAt": "2027-01-02T07:49:45.360Z"
     },
     {
       "id": "engineering/ui-components-report",
@@ -2297,7 +2337,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.313Z"
+      "updatedAt": "2027-01-02T07:49:45.360Z"
     },
     {
       "id": "engineering/update-project-progress-dashboard-guide",
@@ -2330,7 +2370,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions local service ports"
       ],
-      "updatedAt": "2027-01-02T00:32:58.313Z"
+      "updatedAt": "2027-01-02T07:49:45.360Z"
     },
     {
       "id": "engineering/verification-runbook",
@@ -2365,7 +2405,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2027-01-02T00:32:58.313Z"
+      "updatedAt": "2027-01-02T07:49:45.360Z"
     },
     {
       "id": "file-naming-standards",
@@ -2376,8 +2416,8 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "folderPath": "docs",
       "title": "Project Manager File Naming and Archiving Standards",
       "summary": "1. Use English-only filenames and directory names for source code, docs, scripts, and config. 2. Use kebab-case for Markdown docs unless a framework convention or ADR pattern requires ano...",
-      "content": "# Project Manager File Naming and Archiving Standards\n\n> **Created Date**: 2026-05-12\n> **Created By**: GitHub Copilot\n> **Last Modified**: 2026-05-26\n> **Modified By**: Codex\n> **Version**: 1.9\n> **Document Type**: Technical Documentation\n> **Alignment Scope**: Company AI App Standards, Project Manager, SayDo\n\n---\n\n## English Version\n\n## 1. Core Principles\n\n1. Use English-only filenames and directory names for source code, docs, scripts, and config.\n2. Use kebab-case for Markdown docs unless a framework convention or ADR pattern requires another shape.\n3. Keep docs in role-based folders so engineers know where a new document belongs before writing it.\n4. Preserve meaningful history by archiving deprecated docs instead of deleting them.\n5. Use repo-local ADRs for intentional deviations from company standards.\n6. Keep Project Manager and SayDo aligned: the same document role should use the same folder and filename pattern in both repos.\n\n## 2. Source File Naming\n\n| Type | Rule | Example |\n| --- | --- | --- |\n| React component | PascalCase | `TaskDispatchModal.tsx` |\n| TypeScript utility | camelCase | `promptBuilder.ts` |\n| Hook | camelCase with `use` prefix | `useAgentStatus.ts` |\n| Rust module | snake_case | `process_manager.rs` |\n| Shell script | kebab-case or snake_case, keep extension | `docs-governance-check.sh` |\n| Config | kebab-case or ecosystem convention | `next.config.mjs` |\n\n## 3. Documentation Naming\n\n| Document Type | Folder | Filename Rule | Example | Visibility |\n| --- | --- | --- | --- | --- |\n| User-facing guide or tutorial | `docs/guides/` | English kebab-case | `getting-started.md` | **public** |\n| Product strategy, PRD, comparison, feature plan | `docs/product/` | English kebab-case | `competitive-analysis.md` | **internal** |\n| Engineering spec or runbook | `docs/engineering/` | English kebab-case | `runtime-bridge.md` | internal |\n| UI/design guidance | `docs/design/` | English kebab-case | `shared-ai-desktop-style.md` | public |\n| Architecture decision | `docs/architecture/` | `ADR-###-kebab-case.md` | `ADR-006-schema-v2-sync-fields.md` | internal |\n| Project progress or handoff report | `docs/project-process/` | `YYYY-MM-DD-kebab-case.md` | `2026-05-15-technical-documentation-update.md` | internal |\n| Deprecated document | `docs/archive/` | `archived-YYYYMMDD-kebab-case.md` | `archived-20260512-adr-tauri.md` | internal |\n\n## 4. Project Manager Feature Artifact Naming\n\nFeature-owned Project Manager artifacts live under `.project-manager/features/<feature-id>/`.\n\n| Artifact | Filename | Config Field | Purpose |\n| --- | --- | --- | --- |\n| Feature overview | `README.md` | `feature.readmePath` | Human overview shown/opened from the dashboard. |\n| Feature spec | `feature-spec.md` | `feature.paths.spec` | Detailed implementation/product spec. |\n| TDD spec | `tdd-spec.md` | `feature.paths.tdd` | Test-first acceptance and regression plan. |\n| Debug retrospective | `debug-retro.md` | `feature.paths.debugRetro` | Standardized reproduction, root cause, fix, verification, and lessons from expensive debugging sessions. |\n| Test scenario map | `test-scenarios.md` | `feature.paths.testScenarios` | Real user paths translated into unit, integration, and E2E coverage candidates. |\n| Development log | `dev-log.md` | `feature.paths.developmentLogSummaryFolder` points to the folder | Feature-local work history. |\n\nRules:\n\n1. `feature.notes` is short text only; never store a file path there.\n2. `feature.readmePath` is the canonical README pointer.\n3. `feature.paths.spec` is for an actual spec file, not the README.\n4. Feature IDs use stable uppercase IDs such as `F01`, `F02`, `F11`; do not rename the folder to match a changing feature title.\n5. Dashboard tables display fixed document labels (`README.md`, `feature-spec.md`, `tdd-spec.md`, `debug-retro.md`, `test-scenarios.md`, `dev-log.md`) instead of raw paths; the full path belongs in the link tooltip/title only.\n6. Dashboard Markdown document links open in the right-side document panel. They must not rely on the OS default Markdown application.\n\n## 5. Folder Conventions\n\nProject Manager and SayDo use the same folder meanings:\n\n```text\ndocs/\n├── architecture/       # ADR index and ADR-### records                (internal)\n├── archive/            # Deprecated docs only                          (internal)\n├── design/             # UI/design system and design briefs            (public)\n├── engineering/        # Engineering specs, command contracts, runbooks (internal)\n├── guides/             # User-facing app guides and tutorials          (public)\n├── product/            # Product strategy, PRDs, comparisons — INTERNAL (internal)\n└── project-process/    # Progress reports, handoffs, daily/weekly logs (internal)\n```\n\nNo product, engineering, design, or architecture overview documents should live in the repo root or `docs/` root. Root-level `docs/*.md` files are reserved for repository-wide governance documents only, such as this file.\n\n## 6. Documentation Layout\n\nRoot technical docs under `docs/` should use bilingual block layout:\n\n```markdown\n# Title\n\n> metadata ...\n\n## English Version\n\n### 1. ...\n\n## 中文版本\n\n### 1. ...\n```\n\nSubfolder docs may be English-only when they are implementation contracts, but filenames remain English.\n\n## 7. Archiving Policy\n\nArchive instead of deleting when a document has historical or decision value.\n\nUse this process:\n\n1. Move the old file to `docs/archive/`.\n2. Rename it to `archived-YYYYMMDD-kebab-case.md`.\n3. Add a short note at the top explaining why it was archived and what replaces it.\n4. Update all indexes and incoming links.\n5. If the document was replaced by a new architecture decision, link to the ADR.\n\nUse deletion only for generated output, empty placeholders, accidental duplicates, or files with no project value.\n\n## 8. Root Directory Rules\n\nAllowed root Markdown files:\n\n| File | Purpose |\n| --- | --- |\n| `README.md` | Project entry point |\n| `AGENTS.md` | AI engineer instructions |\n| `CLAUDE.md` | Claude/Codex engineer hints |\n| `GEMINI.md` | Gemini developer instructions |\n| `DESIGN.md` | UI implementation guide |\n\nAvoid adding new root docs. Put new material in the role-based `docs/` folder.\n\n## 9. Quality Gates\n\nRun before merging docs changes:\n\n```bash\nnpm run docs:check\nnpm run standards:check\n```\n\nThe Project Manager docs checker validates:\n\n- filename safety\n- repo-local docs layout and bilingual section order where applicable\n- English block before Chinese block\n- mixed-language heading patterns\n\n## 11. Three-Tier Plugin and Vendor Standards\n\nAll external integrations and plugins must strictly follow our Three-Tier Plugin Architecture to safeguard performance, safety, and upgradeability. Do not place packages arbitrary inside the workspace.\n\n| Integration Tier | Allowed Directory | Execution Mode | Example |\n| --- | --- | --- | --- |\n| **Tier 1**: Static UI Plugins | `/public/vendor/<plugin-name>/` | Sandboxed `<iframe>` or async script tags | `/public/vendor/mermaid/` |\n| **Tier 2**: Native Binaries / CLIs | `/.project-manager/bin/` | Spawns sidecars/child processes via Tauri's Rust core | `openclaw`, `hermes` |\n| **Tier 3**: TypeScript Adapters | `/lib/adapters/` | ES Module `import` compiled at build time | `local-ide-adapter.ts` |\n\n## 10. Change History\n\n| Date | Version | Modified By | Changes |\n| --- | --- | --- | --- |\n| 2026-05-26 | 1.9 | Codex | Added debug-retro.md and test-scenarios.md as standard feature artifacts |\n| 2026-05-21 | 1.8 | Gemini Agent | Added GEMINI.md to root directory rules |\n| 2026-05-21 | 1.7 | AI Agent | Added Three-Tier Plugin and Vendor standards |\n| 2026-05-19 | 1.6 | Codex | Added Project Manager feature artifact naming rules for README, spec, TDD spec, and dev log |\n| 2026-05-15 | 1.5 | Codex | Aligned Project Manager and SayDo folder roles, archive policy, and product-doc location rules |\n| 2026-05-15 | 1.4 | Codex | Added engineering, design, and project-process folders to repo convention map |\n| 2026-05-12 | 1.3 | GitHub Copilot | Added governance fix script workflow |\n| 2026-05-12 | 1.2 | GitHub Copilot | Refactored into separated bilingual blocks |\n| 2026-05-12 | 1.1 | GitHub Copilot | Added bilingual layout policy |\n| 2026-05-12 | 1.0 | GitHub Copilot | Initial version |\n\n---\n\n## 中文版本\n\n## 1. 核心原則\n\n1. Source code、docs、scripts、config 的檔案與資料夾名稱一律使用英文。\n2. Markdown 文件預設使用 kebab-case，除非框架慣例或 ADR 格式另有要求。\n3. 文件依角色放入固定資料夾，讓工程師在寫新文件前就知道該放哪裡。\n4. 有歷史或決策價值的舊文件要歸檔，不直接刪除。\n5. 若刻意偏離公司標準，使用 repo-local ADR 記錄。\n6. Project Manager 與 SayDo 對齊：同一種文件角色，在兩個 repo 使用同一套資料夾與檔名規則。\n\n## 2. Source File 命名\n\n| 類型 | 規則 | 範例 |\n| --- | --- | --- |\n| React component | PascalCase | `TaskDispatchModal.tsx` |\n| TypeScript utility | camelCase | `promptBuilder.ts` |\n| Hook | camelCase + `use` 前綴 | `useAgentStatus.ts` |\n| Rust module | snake_case | `process_manager.rs` |\n| Shell script | kebab-case 或 snake_case，保留副檔名 | `docs-governance-check.sh` |\n| Config | kebab-case 或生態系慣例 | `next.config.mjs` |\n\n## 3. 文件命名\n\n| 文件類型 | 資料夾 | 檔名規則 | 範例 | 可見性 |\n| --- | --- | --- | --- | --- |\n| 使用者導向指南、教學 | `docs/guides/` | 英文 kebab-case | `getting-started.md` | **public** |\n| 產品策略、PRD、比較報告、feature plan | `docs/product/` | 英文 kebab-case | `competitive-analysis.md` | **internal** |\n| 工程規格或 runbook | `docs/engineering/` | 英文 kebab-case | `runtime-bridge.md` | internal |\n| UI/design guidance | `docs/design/` | 英文 kebab-case | `shared-ai-desktop-style.md` | public |\n| Architecture decision | `docs/architecture/` | `ADR-###-kebab-case.md` | `ADR-006-schema-v2-sync-fields.md` | internal |\n| 專案進度或 handoff report | `docs/project-process/` | `YYYY-MM-DD-kebab-case.md` | `2026-05-15-technical-documentation-update.md` | internal |\n| 過時文件 | `docs/archive/` | `archived-YYYYMMDD-kebab-case.md` | `archived-20260512-adr-tauri.md` | internal |\n\n## 4. Project Manager Feature Artifact 命名\n\nProject Manager 管理的 feature artifacts 固定放在 `.project-manager/features/<feature-id>/`。\n\n| Artifact | 檔名 | Config 欄位 | 用途 |\n| --- | --- | --- | --- |\n| Feature overview | `README.md` | `feature.readmePath` | Dashboard 開啟的人讀 overview。 |\n| Feature spec | `feature-spec.md` | `feature.paths.spec` | 詳細實作或產品規格。 |\n| TDD spec | `tdd-spec.md` | `feature.paths.tdd` | Test-first acceptance 與 regression plan。 |\n| Debug retrospective | `debug-retro.md` | `feature.paths.debugRetro` | 高成本 debug 的復現、根因、修復、驗證與經驗沉澱。 |\n| Test scenario map | `test-scenarios.md` | `feature.paths.testScenarios` | 將真實使用者路徑轉成 unit、integration、E2E 覆蓋候選。 |\n| Development log | `dev-log.md` | `feature.paths.developmentLogSummaryFolder` 指向資料夾 | Feature-local 工作紀錄。 |\n\n規則：\n\n1. `feature.notes` 只放短文字，不可存檔案路徑。\n2. `feature.readmePath` 是 README 的唯一標準指標。\n3. `feature.paths.spec` 只放真正 spec，不放 README。\n4. Feature ID 使用穩定大寫 ID，例如 `F01`、`F02`、`F11`；不要因 feature title 變動就改資料夾名稱。\n5. Dashboard table 只顯示固定文件 label（`README.md`、`feature-spec.md`、`tdd-spec.md`、`debug-retro.md`、`test-scenarios.md`、`dev-log.md`），不顯示 raw path；完整路徑只放在 link tooltip/title。\n6. Dashboard Markdown 文件連結從右側文件面板開啟，不依賴作業系統預設 Markdown app。\n\n## 5. 資料夾慣例\n\nProject Manager 與 SayDo 使用相同資料夾語意：\n\n```text\ndocs/\n├── architecture/       # ADR index and ADR-### records                  (internal)\n├── archive/            # Deprecated docs only                            (internal)\n├── design/             # UI/design system and design briefs              (public)\n├── engineering/        # Engineering specs, command contracts, runbooks  (internal)\n├── guides/             # 使用者導向指南與教學                             (public)\n├── product/            # 產品策略、PRD、比較報告 — 僅限內部               (internal)\n└── project-process/    # Progress reports, handoffs, daily/weekly logs   (internal)\n```\n\n產品、工程、設計或 architecture overview 文件不應放在 repo root 或 `docs/` root。`docs/*.md` 根層只保留全 repo governance 文件，例如本文件。\n\n## 6. 文件版型\n\n全 repo governance 文件應使用雙語分層：\n\n```markdown\n# 標題\n\n> metadata ...\n\n## English Version\n\n### 1. ...\n\n## 中文版本\n\n### 1. ...\n```\n\n子資料夾內的實作 contract 可使用英文-only，但檔名仍要是英文。\n\n## 7. 歸檔規則\n\n有歷史或決策價值的文件應歸檔，不直接刪除。\n\n流程：\n\n1. 將舊文件移到 `docs/archive/`。\n2. 改名為 `archived-YYYYMMDD-kebab-case.md`。\n3. 在檔案開頭加簡短說明，指出為何歸檔與替代文件。\n4. 更新所有索引與 incoming links。\n5. 若該文件被新的 architecture decision 取代，連到對應 ADR。\n\n只有 generated output、空 placeholder、誤建重複檔、或沒有專案價值的檔案才直接刪除。\n\n## 8. 根目錄規則\n\n允許的根目錄 Markdown：\n\n| 檔案 | 用途 |\n| --- | --- |\n| `README.md` | 專案入口 |\n| `AGENTS.md` | AI engineer instructions |\n| `CLAUDE.md` | Claude/Codex engineer hints |\n| `GEMINI.md` | Gemini developer instructions |\n| `DESIGN.md` | UI implementation guide |\n\n避免新增根目錄文件。新內容應放到 role-based `docs/` 資料夾。\n\n## 9. 品質檢查\n\nDocs change 合併前執行：\n\n```bash\nnpm run docs:check\nnpm run standards:check\n```\n\nProject Manager docs checker 會檢查：\n\n- 檔名安全性\n- repo-local docs layout 與適用文件的雙語區塊順序\n- English block 是否在 Chinese block 前\n- 是否有混合語言 heading pattern\n\n## 11. 三維度外掛與第三方資源標準\n\n所有外部整合和外掛程式必須嚴格遵循我們制定的「三維度外掛架構」，以保障效能、安全隔離與升級防污染。嚴禁在工作區隨意放置安裝包或執行檔。\n\n| 整合維度 | 允許存放目錄 | 執行模式 | 範例 |\n| --- | --- | --- | --- |\n| **第一維度**：前端靜態外掛 | `/public/vendor/<plugin-name>/` | 安全沙盒 `<iframe>` 或動態 Script 標籤 | `/public/vendor/mermaid/` |\n| **第二維度**：本機執行檔 / CLIs | `/.project-manager/bin/` | 由 Tauri Rust 核心作為 Sidecar 背景呼叫與執行 | `openclaw`, `hermes` |\n| **第三維度**：TypeScript 適配器 | `/lib/adapters/` | ES 模組於主專案編譯期編譯整合並調用 | `local-ide-adapter.ts` |\n\n## 10. 修改歷史\n\n| 日期 | 版本 | 修改者 | 變更 |\n| --- | --- | --- | --- |\n| 2026-05-26 | 1.9 | Codex | 新增 debug-retro.md 與 test-scenarios.md 為標準 feature artifacts |\n| 2026-05-21 | 1.8 | Gemini Agent | 於根目錄規則新增 GEMINI.md 規範 |\n| 2026-05-21 | 1.7 | AI Agent | 新增三維度外掛與第三方資源規範 |\n| 2026-05-19 | 1.6 | Codex | 新增 Project Manager feature artifact 命名規則，固定 README、spec、TDD spec、dev log 欄位用途 |\n| 2026-05-15 | 1.5 | Codex | 對齊 Project Manager 與 SayDo 的資料夾角色、歸檔規則與產品文件位置 |\n| 2026-05-15 | 1.4 | Codex | 新增 engineering、design、project-process 目錄慣例 |\n| 2026-05-12 | 1.3 | GitHub Copilot | 新增 fix 腳本流程 |\n| 2026-05-12 | 1.2 | GitHub Copilot | 改為雙語分層版型 |\n| 2026-05-12 | 1.1 | GitHub Copilot | 新增雙語版型規範 |\n| 2026-05-12 | 1.0 | GitHub Copilot | 初版 |\n",
-      "contentHash": "ae1abba7e42ce87d",
+      "content": "# Project Manager File Naming and Archiving Standards\n\n> **Created Date**: 2026-05-12\n> **Created By**: GitHub Copilot\n> **Last Modified**: 2027-01-02\n> **Modified By**: Grok\n> **Version**: 1.10\n> **Document Type**: Technical Documentation\n> **Alignment Scope**: Company AI App Standards, Project Manager, SayDo\n\n---\n\n## English Version\n\n## 1. Core Principles\n\n1. Use English-only filenames and directory names for source code, docs, scripts, and config.\n2. Use kebab-case for Markdown docs unless a framework convention or ADR pattern requires another shape.\n3. Keep docs in role-based folders so engineers know where a new document belongs before writing it.\n4. Preserve meaningful history by archiving deprecated docs instead of deleting them.\n5. Use repo-local ADRs for intentional deviations from company standards.\n6. Keep Project Manager and SayDo aligned: the same document role should use the same folder and filename pattern in both repos.\n\n## 2. Source File Naming\n\n| Type | Rule | Example |\n| --- | --- | --- |\n| React component | PascalCase | `TaskDispatchModal.tsx` |\n| TypeScript utility | camelCase | `promptBuilder.ts` |\n| Hook | camelCase with `use` prefix | `useAgentStatus.ts` |\n| Rust module | snake_case | `process_manager.rs` |\n| Shell script | kebab-case or snake_case, keep extension | `docs-governance-check.sh` |\n| Config | kebab-case or ecosystem convention | `next.config.mjs` |\n\n## 3. Documentation Naming\n\n| Document Type | Folder | Filename Rule | Example | Visibility |\n| --- | --- | --- | --- | --- |\n| User-facing guide or tutorial | `docs/guides/` | English kebab-case | `getting-started.md` | **public** |\n| Product strategy, PRD, comparison, feature plan | `docs/product/` | English kebab-case | `competitive-analysis.md` | **internal** |\n| Engineering spec or runbook | `docs/engineering/` | English kebab-case | `runtime-bridge.md` | internal |\n| UI/design guidance | `docs/design/` | English kebab-case | `shared-ai-desktop-style.md` | public |\n| Architecture decision | `docs/architecture/` for ADR-001 through ADR-017; `docs/architecture/decisions/` for new ADRs | `ADR-###-kebab-case.md` | `ADR-006-schema-v2-sync-fields.md`, `ADR-018-hexagonal-ports-and-adapters.md` | internal |\n| Project progress or handoff report | `docs/project-process/` | `YYYY-MM-DD-kebab-case.md` | `2026-05-15-technical-documentation-update.md` | internal |\n| Deprecated document | `docs/archive/` | `archived-YYYYMMDD-kebab-case.md` | `archived-20260512-adr-tauri.md` | internal |\n\n## 4. Project Manager Feature Artifact Naming\n\nFeature-owned Project Manager artifacts live under `.project-manager/features/<feature-id>/`.\n\n| Artifact | Filename | Config Field | Purpose |\n| --- | --- | --- | --- |\n| Feature overview | `README.md` | `feature.readmePath` | Human overview shown/opened from the dashboard. |\n| Feature spec | `feature-spec.md` | `feature.paths.spec` | Detailed implementation/product spec. |\n| TDD spec | `tdd-spec.md` | `feature.paths.tdd` | Test-first acceptance and regression plan. |\n| Debug retrospective | `debug-retro.md` | `feature.paths.debugRetro` | Standardized reproduction, root cause, fix, verification, and lessons from expensive debugging sessions. |\n| Test scenario map | `test-scenarios.md` | `feature.paths.testScenarios` | Real user paths translated into unit, integration, and E2E coverage candidates. |\n| Development log | `dev-log.md` | `feature.paths.developmentLogSummaryFolder` points to the folder | Feature-local work history. |\n\nRules:\n\n1. `feature.notes` is short text only; never store a file path there.\n2. `feature.readmePath` is the canonical README pointer.\n3. `feature.paths.spec` is for an actual spec file, not the README.\n4. Feature IDs use stable uppercase IDs such as `F01`, `F02`, `F11`; do not rename the folder to match a changing feature title.\n5. Dashboard tables display fixed document labels (`README.md`, `feature-spec.md`, `tdd-spec.md`, `debug-retro.md`, `test-scenarios.md`, `dev-log.md`) instead of raw paths; the full path belongs in the link tooltip/title only.\n6. Dashboard Markdown document links open in the right-side document panel. They must not rely on the OS default Markdown application.\n\n## 5. Folder Conventions\n\nProject Manager and SayDo use the same folder meanings:\n\n```text\ndocs/\n├── architecture/       # ADR index, ADR-001 through ADR-017, overview (internal)\n│   └── decisions/      # New ADRs using the company template          (internal)\n├── archive/            # Deprecated docs only                          (internal)\n├── design/             # UI/design system and design briefs            (public)\n├── engineering/        # Engineering specs, command contracts, runbooks (internal)\n├── guides/             # User-facing app guides and tutorials          (public)\n├── product/            # Product strategy, PRDs, comparisons — INTERNAL (internal)\n└── project-process/    # Progress reports, handoffs, daily/weekly logs (internal)\n```\n\nNo product, engineering, design, or architecture overview documents should live in the repo root or `docs/` root. Root-level `docs/*.md` files are reserved for repository-wide governance documents only, such as this file.\n\n## 6. Documentation Layout\n\nRoot technical docs under `docs/` should use bilingual block layout:\n\n```markdown\n# Title\n\n> metadata ...\n\n## English Version\n\n### 1. ...\n\n## 中文版本\n\n### 1. ...\n```\n\nSubfolder docs may be English-only when they are implementation contracts, but filenames remain English.\n\n## 7. Archiving Policy\n\nArchive instead of deleting when a document has historical or decision value.\n\nUse this process:\n\n1. Move the old file to `docs/archive/`.\n2. Rename it to `archived-YYYYMMDD-kebab-case.md`.\n3. Add a short note at the top explaining why it was archived and what replaces it.\n4. Update all indexes and incoming links.\n5. If the document was replaced by a new architecture decision, link to the ADR.\n\nUse deletion only for generated output, empty placeholders, accidental duplicates, or files with no project value.\n\n## 8. Root Directory Rules\n\nAllowed root Markdown files:\n\n| File | Purpose |\n| --- | --- |\n| `README.md` | Project entry point |\n| `AGENTS.md` | AI engineer instructions |\n| `CLAUDE.md` | Claude/Codex engineer hints |\n| `GEMINI.md` | Gemini developer instructions |\n| `DESIGN.md` | UI implementation guide |\n\nAvoid adding new root docs. Put new material in the role-based `docs/` folder.\n\n## 9. Quality Gates\n\nRun before merging docs changes:\n\n```bash\nnpm run docs:check\nnpm run standards:check\n```\n\nThe Project Manager docs checker validates:\n\n- filename safety\n- repo-local docs layout and bilingual section order where applicable\n- English block before Chinese block\n- mixed-language heading patterns\n\n## 11. Three-Tier Plugin and Vendor Standards\n\nAll external integrations and plugins must strictly follow our Three-Tier Plugin Architecture to safeguard performance, safety, and upgradeability. Do not place packages arbitrary inside the workspace.\n\n| Integration Tier | Allowed Directory | Execution Mode | Example |\n| --- | --- | --- | --- |\n| **Tier 1**: Static UI Plugins | `/public/vendor/<plugin-name>/` | Sandboxed `<iframe>` or async script tags | `/public/vendor/mermaid/` |\n| **Tier 2**: Native Binaries / CLIs | `/.project-manager/bin/` | Spawns sidecars/child processes via Tauri's Rust core | `openclaw`, `hermes` |\n| **Tier 3**: TypeScript Adapters | `/lib/adapters/` | ES Module `import` compiled at build time | `local-ide-adapter.ts` |\n\n## 10. Change History\n\n| Date | Version | Modified By | Changes |\n| --- | --- | --- | --- |\n| 2027-01-02 | 1.10 | Grok | New ADRs live under `docs/architecture/decisions/`; ADR-001 through ADR-017 stay in `docs/architecture/` |\n| 2026-05-26 | 1.9 | Codex | Added debug-retro.md and test-scenarios.md as standard feature artifacts |\n| 2026-05-21 | 1.8 | Gemini Agent | Added GEMINI.md to root directory rules |\n| 2026-05-21 | 1.7 | AI Agent | Added Three-Tier Plugin and Vendor standards |\n| 2026-05-19 | 1.6 | Codex | Added Project Manager feature artifact naming rules for README, spec, TDD spec, and dev log |\n| 2026-05-15 | 1.5 | Codex | Aligned Project Manager and SayDo folder roles, archive policy, and product-doc location rules |\n| 2026-05-15 | 1.4 | Codex | Added engineering, design, and project-process folders to repo convention map |\n| 2026-05-12 | 1.3 | GitHub Copilot | Added governance fix script workflow |\n| 2026-05-12 | 1.2 | GitHub Copilot | Refactored into separated bilingual blocks |\n| 2026-05-12 | 1.1 | GitHub Copilot | Added bilingual layout policy |\n| 2026-05-12 | 1.0 | GitHub Copilot | Initial version |\n\n---\n\n## 中文版本\n\n## 1. 核心原則\n\n1. Source code、docs、scripts、config 的檔案與資料夾名稱一律使用英文。\n2. Markdown 文件預設使用 kebab-case，除非框架慣例或 ADR 格式另有要求。\n3. 文件依角色放入固定資料夾，讓工程師在寫新文件前就知道該放哪裡。\n4. 有歷史或決策價值的舊文件要歸檔，不直接刪除。\n5. 若刻意偏離公司標準，使用 repo-local ADR 記錄。\n6. Project Manager 與 SayDo 對齊：同一種文件角色，在兩個 repo 使用同一套資料夾與檔名規則。\n\n## 2. Source File 命名\n\n| 類型 | 規則 | 範例 |\n| --- | --- | --- |\n| React component | PascalCase | `TaskDispatchModal.tsx` |\n| TypeScript utility | camelCase | `promptBuilder.ts` |\n| Hook | camelCase + `use` 前綴 | `useAgentStatus.ts` |\n| Rust module | snake_case | `process_manager.rs` |\n| Shell script | kebab-case 或 snake_case，保留副檔名 | `docs-governance-check.sh` |\n| Config | kebab-case 或生態系慣例 | `next.config.mjs` |\n\n## 3. 文件命名\n\n| 文件類型 | 資料夾 | 檔名規則 | 範例 | 可見性 |\n| --- | --- | --- | --- | --- |\n| 使用者導向指南、教學 | `docs/guides/` | 英文 kebab-case | `getting-started.md` | **public** |\n| 產品策略、PRD、比較報告、feature plan | `docs/product/` | 英文 kebab-case | `competitive-analysis.md` | **internal** |\n| 工程規格或 runbook | `docs/engineering/` | 英文 kebab-case | `runtime-bridge.md` | internal |\n| UI/design guidance | `docs/design/` | 英文 kebab-case | `shared-ai-desktop-style.md` | public |\n| Architecture decision | ADR-001 到 ADR-017 放在 `docs/architecture/`；新 ADR 放在 `docs/architecture/decisions/` | `ADR-###-kebab-case.md` | `ADR-006-schema-v2-sync-fields.md`、`ADR-018-hexagonal-ports-and-adapters.md` | internal |\n| 專案進度或 handoff report | `docs/project-process/` | `YYYY-MM-DD-kebab-case.md` | `2026-05-15-technical-documentation-update.md` | internal |\n| 過時文件 | `docs/archive/` | `archived-YYYYMMDD-kebab-case.md` | `archived-20260512-adr-tauri.md` | internal |\n\n## 4. Project Manager Feature Artifact 命名\n\nProject Manager 管理的 feature artifacts 固定放在 `.project-manager/features/<feature-id>/`。\n\n| Artifact | 檔名 | Config 欄位 | 用途 |\n| --- | --- | --- | --- |\n| Feature overview | `README.md` | `feature.readmePath` | Dashboard 開啟的人讀 overview。 |\n| Feature spec | `feature-spec.md` | `feature.paths.spec` | 詳細實作或產品規格。 |\n| TDD spec | `tdd-spec.md` | `feature.paths.tdd` | Test-first acceptance 與 regression plan。 |\n| Debug retrospective | `debug-retro.md` | `feature.paths.debugRetro` | 高成本 debug 的復現、根因、修復、驗證與經驗沉澱。 |\n| Test scenario map | `test-scenarios.md` | `feature.paths.testScenarios` | 將真實使用者路徑轉成 unit、integration、E2E 覆蓋候選。 |\n| Development log | `dev-log.md` | `feature.paths.developmentLogSummaryFolder` 指向資料夾 | Feature-local 工作紀錄。 |\n\n規則：\n\n1. `feature.notes` 只放短文字，不可存檔案路徑。\n2. `feature.readmePath` 是 README 的唯一標準指標。\n3. `feature.paths.spec` 只放真正 spec，不放 README。\n4. Feature ID 使用穩定大寫 ID，例如 `F01`、`F02`、`F11`；不要因 feature title 變動就改資料夾名稱。\n5. Dashboard table 只顯示固定文件 label（`README.md`、`feature-spec.md`、`tdd-spec.md`、`debug-retro.md`、`test-scenarios.md`、`dev-log.md`），不顯示 raw path；完整路徑只放在 link tooltip/title。\n6. Dashboard Markdown 文件連結從右側文件面板開啟，不依賴作業系統預設 Markdown app。\n\n## 5. 資料夾慣例\n\nProject Manager 與 SayDo 使用相同資料夾語意：\n\n```text\ndocs/\n├── architecture/       # ADR 索引、ADR-001 到 ADR-017、overview           (internal)\n│   └── decisions/      # 使用公司模板的新 ADR                            (internal)\n├── archive/            # Deprecated docs only                            (internal)\n├── design/             # UI/design system and design briefs              (public)\n├── engineering/        # Engineering specs, command contracts, runbooks  (internal)\n├── guides/             # 使用者導向指南與教學                             (public)\n├── product/            # 產品策略、PRD、比較報告 — 僅限內部               (internal)\n└── project-process/    # Progress reports, handoffs, daily/weekly logs   (internal)\n```\n\n產品、工程、設計或 architecture overview 文件不應放在 repo root 或 `docs/` root。`docs/*.md` 根層只保留全 repo governance 文件，例如本文件。\n\n## 6. 文件版型\n\n全 repo governance 文件應使用雙語分層：\n\n```markdown\n# 標題\n\n> metadata ...\n\n## English Version\n\n### 1. ...\n\n## 中文版本\n\n### 1. ...\n```\n\n子資料夾內的實作 contract 可使用英文-only，但檔名仍要是英文。\n\n## 7. 歸檔規則\n\n有歷史或決策價值的文件應歸檔，不直接刪除。\n\n流程：\n\n1. 將舊文件移到 `docs/archive/`。\n2. 改名為 `archived-YYYYMMDD-kebab-case.md`。\n3. 在檔案開頭加簡短說明，指出為何歸檔與替代文件。\n4. 更新所有索引與 incoming links。\n5. 若該文件被新的 architecture decision 取代，連到對應 ADR。\n\n只有 generated output、空 placeholder、誤建重複檔、或沒有專案價值的檔案才直接刪除。\n\n## 8. 根目錄規則\n\n允許的根目錄 Markdown：\n\n| 檔案 | 用途 |\n| --- | --- |\n| `README.md` | 專案入口 |\n| `AGENTS.md` | AI engineer instructions |\n| `CLAUDE.md` | Claude/Codex engineer hints |\n| `GEMINI.md` | Gemini developer instructions |\n| `DESIGN.md` | UI implementation guide |\n\n避免新增根目錄文件。新內容應放到 role-based `docs/` 資料夾。\n\n## 9. 品質檢查\n\nDocs change 合併前執行：\n\n```bash\nnpm run docs:check\nnpm run standards:check\n```\n\nProject Manager docs checker 會檢查：\n\n- 檔名安全性\n- repo-local docs layout 與適用文件的雙語區塊順序\n- English block 是否在 Chinese block 前\n- 是否有混合語言 heading pattern\n\n## 11. 三維度外掛與第三方資源標準\n\n所有外部整合和外掛程式必須嚴格遵循我們制定的「三維度外掛架構」，以保障效能、安全隔離與升級防污染。嚴禁在工作區隨意放置安裝包或執行檔。\n\n| 整合維度 | 允許存放目錄 | 執行模式 | 範例 |\n| --- | --- | --- | --- |\n| **第一維度**：前端靜態外掛 | `/public/vendor/<plugin-name>/` | 安全沙盒 `<iframe>` 或動態 Script 標籤 | `/public/vendor/mermaid/` |\n| **第二維度**：本機執行檔 / CLIs | `/.project-manager/bin/` | 由 Tauri Rust 核心作為 Sidecar 背景呼叫與執行 | `openclaw`, `hermes` |\n| **第三維度**：TypeScript 適配器 | `/lib/adapters/` | ES 模組於主專案編譯期編譯整合並調用 | `local-ide-adapter.ts` |\n\n## 10. 修改歷史\n\n| 日期 | 版本 | 修改者 | 變更 |\n| --- | --- | --- | --- |\n| 2027-01-02 | 1.10 | Grok | 新 ADR 放在 `docs/architecture/decisions/`；ADR-001 到 ADR-017 仍留在 `docs/architecture/` |\n| 2026-05-26 | 1.9 | Codex | 新增 debug-retro.md 與 test-scenarios.md 為標準 feature artifacts |\n| 2026-05-21 | 1.8 | Gemini Agent | 於根目錄規則新增 GEMINI.md 規範 |\n| 2026-05-21 | 1.7 | AI Agent | 新增三維度外掛與第三方資源規範 |\n| 2026-05-19 | 1.6 | Codex | 新增 Project Manager feature artifact 命名規則，固定 README、spec、TDD spec、dev log 欄位用途 |\n| 2026-05-15 | 1.5 | Codex | 對齊 Project Manager 與 SayDo 的資料夾角色、歸檔規則與產品文件位置 |\n| 2026-05-15 | 1.4 | Codex | 新增 engineering、design、project-process 目錄慣例 |\n| 2026-05-12 | 1.3 | GitHub Copilot | 新增 fix 腳本流程 |\n| 2026-05-12 | 1.2 | GitHub Copilot | 改為雙語分層版型 |\n| 2026-05-12 | 1.1 | GitHub Copilot | 新增雙語版型規範 |\n| 2026-05-12 | 1.0 | GitHub Copilot | 初版 |\n",
+      "contentHash": "6ed39cacd87b05b5",
       "readingMinutes": 10,
       "classification": "internal",
       "classificationSource": "policy",
@@ -2399,7 +2439,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "No classification frontmatter and folder is not covered by the classification standard",
         "Folder is not covered by the classification standard"
       ],
-      "updatedAt": "2027-01-02T00:32:58.314Z"
+      "updatedAt": "2027-01-02T07:51:40.453Z"
     },
     {
       "id": "guides/features/agent-workflows",
@@ -2431,7 +2471,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.314Z"
+      "updatedAt": "2027-01-02T07:49:45.361Z"
     },
     {
       "id": "guides/features/ai-assistants-control-console",
@@ -2467,7 +2507,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.314Z"
+      "updatedAt": "2027-01-02T07:49:45.361Z"
     },
     {
       "id": "guides/features/channels",
@@ -2503,7 +2543,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2027-01-02T00:32:58.314Z"
+      "updatedAt": "2027-01-02T07:49:45.362Z"
     },
     {
       "id": "guides/features/chat",
@@ -2540,7 +2580,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions environment files",
         "Mentions local key storage"
       ],
-      "updatedAt": "2027-01-02T00:32:58.314Z"
+      "updatedAt": "2027-01-02T07:49:45.362Z"
     },
     {
       "id": "guides/features/company-standards",
@@ -2551,9 +2591,9 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "folderPath": "docs/guides/features",
       "title": "Company Standards",
       "summary": "The **Company Standards** view is the in-app governance hub for the company-wide engineering rules that every AI app in the family is expected to share — common foundations, component con...",
-      "content": "\n# Company Standards\n\nThe **Company Standards** view is the in-app governance hub for the company-wide engineering rules that every AI app in the family is expected to share — common foundations, component contracts, cross-app patterns, executable checks, and the app-local profiles that override them.\n\nOpen it from the sidebar or navigate to `/company-standards`.\n\n## At a glance\n\nThis view is a **dashboard, not an editor**. It explains:\n\n- The recommended layering for company-wide standards versus per-app profiles.\n- Which apps already consume the baseline and which still need a profile.\n- Which Project Manager standards gates are currently active.\n- Which packages should be extracted from the standards repo, and in what order.\n- Where the canonical source files live so you can open them in one click.\n\nEvery \"Open\" button on the page routes through the Tauri shell's `openPath`, which reveals the file in your OS file manager / editor. Nothing here mutates the standards repo from inside Project Manager, and the hub does not execute shell commands directly.\n\n## Anatomy of the page\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│ Company Standards Hub                            [Plugin optional]       │  ← hero (intent + adoption flow)\n│ Recommended layering for AI-family standards…                            │\n│   1. Company baseline → 2. App profile → 3. Repo override → 4. ADR …     │\n├──────────────────────────────────────────────────────────────────────────┤\n│ [Baseline v0.2] [Governed Apps 4] [PM Profile Active] [Runtime Optional] │  ← four metric cards\n├──────────────────────────────────────────────────────────────────────────┤\n│ Current Project Gates                                                     │\n│   i18n:check      standards:check      docs:check      color advisory     │  ← executable gate map\n├──────────────────────────────────────────────────────────────────────────┤\n│ Recommended Information Architecture                                     │\n│   [ Foundations | Components | Patterns | App Profiles | Governance ]    │  ← 5 standard layers\n├──────────────────────────────────────────────────────────────────────────┤\n│ App Family Profiles               │  Package Extraction Order            │\n│   PM Project Manager   [Wired]    │   manifest        [Now]              │\n│   SD SayDo             [Needed]   │   tokens          [Next]             │\n│   RE Realestate Mgmt   [Needed]   │   standards-checks [Next]            │\n│   CS Company Standards [Reference]│   ui-primitives   [Later]            │\n├──────────────────────────────────────────────────────────────────────────┤\n│ Implementation Stance     │  Canonical Resources (9 file/folder links)   │\n└──────────────────────────────────────────────────────────────────────────┘\n```\n\n## What each section means\n\n### Header + adoption model\n\nA short statement of the design principle: shared standards live above app-specific design guides. The right column lists the five-step adoption sequence in order — **Company baseline → App profile → Repo-local override → ADR for deviations → Executable checks**. The labelled steps are the same ones Project Manager itself follows, so you can read the page as a worked example.\n\n### Metric cards\n\nFour at-a-glance numbers across the top:\n\n| Metric | Today's value | What it tells you |\n|---|---|---|\n| **Baseline** | `v0.2` | The current version of the company AI-app rule set. |\n| **Governed Apps** | `4` | Apps currently in scope (PM, SayDo, Realestate, Standards). |\n| **PM Profile** | `Active` | Whether Project Manager has a repo-local override layer wired in. |\n| **Runtime** | `Optional` | The Standards app can be consumed at runtime via a plugin or just as static docs — both are supported. |\n\n### Current Project Gates\n\nThis section lists the checks Project Manager expects engineers to run before shipping standards-sensitive work. In the **Tauri desktop app**, each blocking gate card exposes **Run**; the section header exposes **Run blocking gates** (serial: i18n → standards → docs, stop on first failure). Output streams to **Logs** via the existing `spawnAgent` pipeline. **Browser dev mode** (`npm run dev`) shows the same commands but disables Run — copy the command to a terminal instead.\n\nProject Manager now separates daily verification from governance reporting:\n\n- `npm run verify:quick` is the local changed-file gate for development and\n  pre-commit feedback.\n- `npm run verify:baseline` remains the PR/main landing gate.\n- Company Standards recurring scans are the right place for cross-app standards\n  drift, color-token advisories, file naming trends, and app profile adoption\n  reports.\n\nScheduled governance does not replace per-diff correctness checks such as\ntypecheck, tests, Rust checks, static-export hygiene, schema/bridge review, or\nmanual UI smoke.\n\nRegistry and policy: [`standardsGates.ts`](../../../lib/companyStandards/standardsGates.ts), [`executionPolicy.ts`](../../../lib/companyStandards/executionPolicy.ts), [`spawnStandardsGate.ts`](../../../lib/companyStandards/spawnStandardsGate.ts). Features **F43** (gate UI) and **F44** (execution policy stack — no CLI bypass). See [Execution Policy](./execution-policy.md).\n\n| Gate | Command | Scope | Status |\n|---|---|---|---|\n| Quick changed-file verification | `npm run verify:quick` | Project Manager local diff | Local fast gate |\n| UI i18n hardcoded-copy gate | `npm run i18n:check` | Project Manager local | Active blocker |\n| Composite standards gate | `npm run standards:check` | PM plus company baseline | Active blocker |\n| Documentation governance | `npm run docs:check` | Repo documentation | Active blocker |\n| Color-token drift | `company-standards.sh check .` | Company baseline advisory | P2 advisory (copy-only in hub v1) |\n\nThe `i18n:check` npm script runs `scripts/check-ui-i18n.mjs` (Keys Arena UI hardcoded CJK). `standards:check` runs `i18n:check` first, then delegates to the company standards checker when the standards repo path is available on the machine. If this rule proves stable across apps, it should move upstream into `@company-ai/standards-checks` or the company `company-standards.sh` implementation.\n\n### Recommended Information Architecture (5 layers)\n\nThe five layers that the company baseline expects every governed app to acknowledge:\n\n| Layer | Owner | What lives there |\n|---|---|---|\n| **Foundations** | Company baseline | Color tokens, typography, spacing, accessibility rules, desktop shell, status semantics. |\n| **Components** | Company baseline first | Reusable UI contracts (table contract, resource links, modal risk copy, empty states) before code extraction. |\n| **Patterns** | Cross-app UX | Repeatable workflows: agent execution, plugin contracts, secrets UX, evidence-first review. |\n| **App Profiles** | Each app repo | Product-specific personality and stricter overrides (e.g. Project Manager's table-first density). |\n| **Governance** | Executable standards | `i18n:check`, `standards:check`, `docs:check`, P0/P1/P2 levels, ADR deviation flow. |\n\nEach layer renders as a card with example tags so you can see, at a glance, what is \"shared\" versus \"owned by the app\".\n\n### App Family Profiles\n\nA row per app showing what it inherits from the company baseline and where it overrides. Status badges:\n\n| Badge | Meaning |\n|---|---|\n| **Wired** (green) | Repo-local profile is checked in and consumed. |\n| **Needs profile** (amber) | The app is in scope but no profile has been authored yet. |\n| **Reference** (blue) | The Standards app itself — it dogfoods every rule it publishes. |\n\nToday: Project Manager is **Wired**, the Standards app is **Reference**, and SayDo and Realestate Management both need profiles.\n\n### Package Extraction Order\n\nA staged roadmap for what to extract from the standards repo into shared packages. Stages run **Now → Next → Later** so you don't extract UI primitives before the contracts settle:\n\n| Stage | Package | Why this stage |\n|---|---|---|\n| **Now** | `@company-ai/standards-manifest` | Machine-readable index of foundations, components, patterns, profiles, checks, and resource paths. Cheapest extraction; biggest leverage. |\n| **Next** | `@company-ai/tokens` | Shared CSS variables / Tailwind preset once token names settle across PM and SayDo. |\n| **Next** | `@company-ai/standards-checks` | Reusable checker behind `standards:check`, `standards:doctor`, `standards:report`, UI i18n, and hardcoded-copy gates. |\n| **Later** | `@company-ai/ui-primitives` | Only after two or more apps converge on the same framework-level component contracts (PM is Next + Tailwind + lucide; Standards is Vite + Mantine + Tabler — extraction would be premature today). |\n\n### Implementation Stance\n\nA short, scannable position statement: **redesign the standards before extracting components**. The card calls out the current toolchain split (PM = Next/Tailwind/lucide vs Standards = Vite/Mantine/Tabler) and explains why a shared UI package is intentionally on the Later lane.\n\n### Canonical Resources\n\nA grid of 9 quick-open buttons that route through `openPath`. Each button shows label, description, and the absolute path on this machine (currently rooted at `<company-standards-root>` and `<project-manager-root>`):\n\n| Resource | What it is |\n|---|---|\n| **Standards Repo** | Folder root of the company standards source. |\n| **Company UI Baseline** | The shared design rules and token table. |\n| **Multi-App Integration** | Plugin contracts, runtime isolation, and cross-app reliability rules. |\n| **PM Plugin Contract** | How Project Manager consumes standards profiles and checks. |\n| **Table Governance** | The company table baseline for dense operational data. |\n| **PM Table Profile** | Project Manager-specific table behaviour and implementation references. |\n| **PM Design Guide** | Repo-local product personality, shell, layout, and UX rules. |\n| **Multilingual Interface Architecture** | Company baseline for locale IDs, translation resources, language switching, formatting, fallback, review, and i18n checks. |\n| **Shared AI Desktop Style** | Current family-level visual language that should move upstream over time. |\n\nButtons reveal the file (or folder) in your OS file manager. The hub doesn't render the docs inline — it surfaces the decision layer first, with raw paths as secondary information.\n\n## What the view does NOT do\n\n| Not in scope | Where to go instead |\n|---|---|\n| Editing standards content | Open the file from the resource grid and edit it directly. |\n| Per-project overrides | `.project-manager/config.json` at the project root. |\n| Running arbitrary shell commands from the hub | Only registry gates via **Run** in Tauri; advisory gates remain copy-only until a npm script exists. |\n| ADR creation | `docs/architecture/ADR-*.md` in this repo; the hub only links to the decision flow, it doesn't write ADRs. |\n| Live plugin status | [Integrations Hub](./integrations-hub.md) — the standards plugin is optional and surfaces there if wired. |\n\n## Follow-up integration ideas\n\n| Follow-up | Why it matters |\n|---|---|\n| Live `standards:check` summary (structured) | F43 adds pass/fail per gate from exit codes; Phase 2 adds P0/P1/P2 parsed findings via `standards.check.run` plugin. |\n| Per-app profile editor | Inline form to draft / update a profile without leaving the dashboard. |\n| Diff against baseline | Show which baseline rules an app silently overrides — surface ADR-worthy deviations. |\n| Bundled resource viewer | Render the linked docs inside Project Manager (with the Documentation view's classification gate). |\n| Plugin runtime panel | When the standards plugin is installed, show its health beside the metric cards. |\n\n## Published standards pages\n\n| Page | Purpose |\n|---|---|\n| [Standards Index](../standards/index.md) | Public index of reusable company standards and their canonical source paths. |\n| [Multilingual Interface Architecture](../standards/multilingual-interface-architecture.md) | Mandatory i18n architecture standard for new and multilingual apps. |\n| [Standards Update Governance](../standards/standards-update-governance.md) | Quarterly update, push notification, and kickoff training process. |\n| [Industry Localization Practices](../standards/industry-localization-practices.md) | External practice comparison and company adaptation rationale. |\n\n## References\n\n- Page entry: [`app/company-standards/page.tsx`](https://github.com/jason660519/Project-Manager/tree/main/app/company-standards/page.tsx)\n- Main view: [`app/ui/views/CompanyStandardsView.tsx`](https://github.com/jason660519/Project-Manager/tree/main/app/ui/views/CompanyStandardsView.tsx)\n- File-open bridge: [`lib/bridge/index.ts`](https://github.com/jason660519/Project-Manager/tree/main/lib/bridge/index.ts) (`openPath`)\n- Plugin contract doc (linked from the hub): [`docs/integrations/company-standards-plugin-contract.md`](https://github.com/jason660519/Project-Manager/tree/main/docs/integrations/company-standards-plugin-contract.md)\n- Repo-local design guides also linked: [`DESIGN.md`](https://github.com/jason660519/Project-Manager/tree/main/DESIGN.md), [`docs/design/shared-ai-desktop-style.md`](https://github.com/jason660519/Project-Manager/tree/main/docs/design/shared-ai-desktop-style.md)\n",
-      "contentHash": "4560e0a770bd3c18",
-      "readingMinutes": 8,
+      "content": "\n# Company Standards\n\nThe **Company Standards** view is the in-app governance hub for the company-wide engineering rules that every AI app in the family is expected to share — common foundations, component contracts, cross-app patterns, executable checks, and the app-local profiles that override them.\n\nOpen it from the sidebar or navigate to `/company-standards`.\n\n## At a glance\n\nThis view is a **dashboard, not an editor**. It explains:\n\n- The recommended layering for company-wide standards versus per-app profiles.\n- Which apps already consume the baseline and which still need a profile.\n- Which Project Manager standards gates are currently active.\n- Which packages should be extracted from the standards repo, and in what order.\n- Where the canonical source files live so you can open them in one click.\n\nEvery \"Open\" button on the page routes through the Tauri shell's `openPath`, which reveals the file in your OS file manager / editor. Nothing here mutates the standards repo from inside Project Manager, and the hub does not execute shell commands directly.\n\n## Anatomy of the page\n\n```\n┌──────────────────────────────────────────────────────────────────────────┐\n│ Company Standards Hub                            [Plugin optional]       │  ← hero (intent + adoption flow)\n│ Recommended layering for AI-family standards…                            │\n│   1. Company baseline → 2. App profile → 3. Repo override → 4. ADR …     │\n├──────────────────────────────────────────────────────────────────────────┤\n│ [Baseline v0.2] [Governed Apps 4] [PM Profile Active] [Runtime Optional] │  ← four metric cards\n├──────────────────────────────────────────────────────────────────────────┤\n│ Current Project Gates                                                     │\n│   i18n:check      standards:check      docs:check      color advisory     │  ← executable gate map\n├──────────────────────────────────────────────────────────────────────────┤\n│ Recommended Information Architecture                                     │\n│   [ Foundations | Components | Patterns | App Profiles | Governance ]    │  ← 5 standard layers\n├──────────────────────────────────────────────────────────────────────────┤\n│ App Family Profiles               │  Package Extraction Order            │\n│   PM Project Manager   [Wired]    │   manifest        [Now]              │\n│   SD SayDo             [Needed]   │   tokens          [Next]             │\n│   RE Realestate Mgmt   [Needed]   │   standards-checks [Next]            │\n│   CS Company Standards [Reference]│   ui-primitives   [Later]            │\n├──────────────────────────────────────────────────────────────────────────┤\n│ Implementation Stance     │  Canonical Resources (9 file/folder links)   │\n└──────────────────────────────────────────────────────────────────────────┘\n```\n\n## What each section means\n\n### Header + adoption model\n\nA short statement of the design principle: shared standards live above app-specific design guides. The right column lists the five-step adoption sequence in order — **Company baseline → App profile → Repo-local override → ADR for deviations → Executable checks**. The labelled steps are the same ones Project Manager itself follows, so you can read the page as a worked example.\n\n### Metric cards\n\nFour at-a-glance numbers across the top:\n\n| Metric | Today's value | What it tells you |\n|---|---|---|\n| **Baseline** | `v0.2` | The current version of the company AI-app rule set. |\n| **Governed Apps** | `4` | Apps currently in scope (PM, SayDo, Realestate, Standards). |\n| **PM Profile** | `Active` | Whether Project Manager has a repo-local override layer wired in. |\n| **Runtime** | `Optional` | The Standards app can be consumed at runtime via a plugin or just as static docs — both are supported. |\n\n### Current Project Gates\n\nThis section lists the checks Project Manager expects engineers to run before shipping standards-sensitive work. In the **Tauri desktop app**, each blocking gate card exposes **Run**; the section header exposes **Run blocking gates** (serial: i18n → standards → docs, stop on first failure). Output streams to **Logs** via the existing `spawnAgent` pipeline. **Browser dev mode** (`npm run dev`) shows the same commands but disables Run — copy the command to a terminal instead.\n\nProject Manager now separates daily verification from governance reporting:\n\n- `npm run verify:quick` is the local changed-file gate for development and\n  pre-commit feedback.\n- `npm run verify:baseline` remains the PR/main landing gate.\n- Company Standards recurring scans are the right place for cross-app standards\n  drift, color-token advisories, file naming trends, and app profile adoption\n  reports.\n\nScheduled governance does not replace per-diff correctness checks such as\ntypecheck, tests, Rust checks, static-export hygiene, schema/bridge review, or\nmanual UI smoke.\n\nRegistry and policy: [`standardsGates.ts`](../../../lib/companyStandards/standardsGates.ts), [`executionPolicy.ts`](../../../lib/companyStandards/executionPolicy.ts), [`spawnStandardsGate.ts`](../../../lib/companyStandards/spawnStandardsGate.ts). Features **F43** (gate UI) and **F44** (execution policy stack — no CLI bypass). See [Execution Policy](./execution-policy.md).\n\n| Gate | Command | Scope | Status |\n|---|---|---|---|\n| Quick changed-file verification | `npm run verify:quick` | Project Manager local diff | Local fast gate |\n| UI i18n hardcoded-copy gate | `npm run i18n:check` | Project Manager local | Active blocker |\n| Composite standards gate | `npm run standards:check` | PM plus company baseline | Active blocker |\n| Documentation governance | `npm run docs:check` | Repo documentation | Active blocker |\n| Color-token drift | `company-standards.sh check .` | Company baseline advisory | P2 advisory (copy-only in hub v1) |\n\nThe `i18n:check` npm script runs `scripts/check-ui-i18n.mjs` (Keys Arena UI hardcoded CJK). `standards:check` runs `i18n:check` first, then delegates to the company standards checker when the standards repo path is available on the machine. If this rule proves stable across apps, it should move upstream into `@company-ai/standards-checks` or the company `company-standards.sh` implementation.\n\n### Recommended Information Architecture (5 layers)\n\nThe five layers that the company baseline expects every governed app to acknowledge:\n\n| Layer | Owner | What lives there |\n|---|---|---|\n| **Foundations** | Company baseline | Color tokens, typography, spacing, accessibility rules, desktop shell, status semantics. |\n| **Components** | Company baseline first | Reusable UI contracts (table contract, resource links, modal risk copy, empty states) before code extraction. |\n| **Patterns** | Cross-app UX | Repeatable workflows: agent execution, plugin contracts, secrets UX, evidence-first review. |\n| **App Profiles** | Each app repo | Product-specific personality and stricter overrides (e.g. Project Manager's table-first density). |\n| **Governance** | Executable standards | `i18n:check`, `standards:check`, `docs:check`, P0/P1/P2 levels, ADR deviation flow. |\n\nEach layer renders as a card with example tags so you can see, at a glance, what is \"shared\" versus \"owned by the app\".\n\n### App Family Profiles\n\nA row per app showing what it inherits from the company baseline and where it overrides. Status badges:\n\n| Badge | Meaning |\n|---|---|\n| **Wired** (green) | Repo-local profile is checked in and consumed. |\n| **Needs profile** (amber) | The app is in scope but no profile has been authored yet. |\n| **Reference** (blue) | The Standards app itself — it dogfoods every rule it publishes. |\n\nToday: Project Manager is **Wired**, the Standards app is **Reference**, and SayDo and Realestate Management both need profiles.\n\n### Package Extraction Order\n\nA staged roadmap for what to extract from the standards repo into shared packages. Stages run **Now → Next → Later** so you don't extract UI primitives before the contracts settle:\n\n| Stage | Package | Why this stage |\n|---|---|---|\n| **Now** | `@company-ai/standards-manifest` | Machine-readable index of foundations, components, patterns, profiles, checks, and resource paths. Cheapest extraction; biggest leverage. |\n| **Next** | `@company-ai/tokens` | Shared CSS variables / Tailwind preset once token names settle across PM and SayDo. |\n| **Next** | `@company-ai/standards-checks` | Reusable checker behind `standards:check`, `standards:doctor`, `standards:report`, UI i18n, and hardcoded-copy gates. |\n| **Later** | `@company-ai/ui-primitives` | Only after two or more apps converge on the same framework-level component contracts (PM is Next + Tailwind + lucide; Standards is Vite + Mantine + Tabler — extraction would be premature today). |\n\n### Implementation Stance\n\nA short, scannable position statement: **redesign the standards before extracting components**. The card calls out the current toolchain split (PM = Next/Tailwind/lucide vs Standards = Vite/Mantine/Tabler) and explains why a shared UI package is intentionally on the Later lane.\n\n### Canonical Resources\n\nA grid of 9 quick-open buttons that route through `openPath`. Each button shows label, description, and the absolute path on this machine (currently rooted at `<company-standards-root>` and `<project-manager-root>`):\n\n| Resource | What it is |\n|---|---|\n| **Standards Repo** | Folder root of the company standards source. |\n| **Company UI Baseline** | The shared design rules and token table. |\n| **Multi-App Integration** | Plugin contracts, runtime isolation, and cross-app reliability rules. |\n| **PM Plugin Contract** | How Project Manager consumes standards profiles and checks. |\n| **Table Governance** | The company table baseline for dense operational data. |\n| **PM Table Profile** | Project Manager-specific table behaviour and implementation references. |\n| **PM Design Guide** | Repo-local product personality, shell, layout, and UX rules. |\n| **Multilingual Interface Architecture** | Company baseline for locale IDs, translation resources, language switching, formatting, fallback, review, and i18n checks. |\n| **Shared AI Desktop Style** | Current family-level visual language that should move upstream over time. |\n\nButtons reveal the file (or folder) in your OS file manager. The hub doesn't render the docs inline — it surfaces the decision layer first, with raw paths as secondary information.\n\n## What the view does NOT do\n\n| Not in scope | Where to go instead |\n|---|---|\n| Editing standards content | Open the file from the resource grid and edit it directly. |\n| Per-project overrides | `.project-manager/config.json` at the project root. |\n| Running arbitrary shell commands from the hub | Only registry gates via **Run** in Tauri; advisory gates remain copy-only until a npm script exists. |\n| ADR creation | ADR-001 through ADR-017 remain at `docs/architecture/ADR-*.md`. New ADRs, including ADR-018, live at `docs/architecture/decisions/ADR-*.md`. The hub only links to the decision flow; it does not write ADRs. |\n| Live plugin status | [Integrations Hub](./integrations-hub.md) — the standards plugin is optional and surfaces there if wired. |\n\n## Follow-up integration ideas\n\n| Follow-up | Why it matters |\n|---|---|\n| Live `standards:check` summary (structured) | F43 adds pass/fail per gate from exit codes; Phase 2 adds P0/P1/P2 parsed findings via `standards.check.run` plugin. |\n| Per-app profile editor | Inline form to draft / update a profile without leaving the dashboard. |\n| Diff against baseline | Show which baseline rules an app silently overrides — surface ADR-worthy deviations. |\n| Bundled resource viewer | Render the linked docs inside Project Manager (with the Documentation view's classification gate). |\n| Plugin runtime panel | When the standards plugin is installed, show its health beside the metric cards. |\n\n## Published standards pages\n\n| Page | Purpose |\n|---|---|\n| [Standards Index](../standards/index.md) | Public index of reusable company standards and their canonical source paths. |\n| [Multilingual Interface Architecture](../standards/multilingual-interface-architecture.md) | Mandatory i18n architecture standard for new and multilingual apps. |\n| [Standards Update Governance](../standards/standards-update-governance.md) | Quarterly update, push notification, and kickoff training process. |\n| [Industry Localization Practices](../standards/industry-localization-practices.md) | External practice comparison and company adaptation rationale. |\n\n## References\n\n- Page entry: [`app/company-standards/page.tsx`](https://github.com/jason660519/Project-Manager/tree/main/app/company-standards/page.tsx)\n- Main view: [`app/ui/views/CompanyStandardsView.tsx`](https://github.com/jason660519/Project-Manager/tree/main/app/ui/views/CompanyStandardsView.tsx)\n- File-open bridge: [`lib/bridge/index.ts`](https://github.com/jason660519/Project-Manager/tree/main/lib/bridge/index.ts) (`openPath`)\n- Plugin contract doc (linked from the hub): [`docs/integrations/company-standards-plugin-contract.md`](https://github.com/jason660519/Project-Manager/tree/main/docs/integrations/company-standards-plugin-contract.md)\n- Repo-local design guides also linked: [`DESIGN.md`](https://github.com/jason660519/Project-Manager/tree/main/DESIGN.md), [`docs/design/shared-ai-desktop-style.md`](https://github.com/jason660519/Project-Manager/tree/main/docs/design/shared-ai-desktop-style.md)\n",
+      "contentHash": "484e28d3a074f12b",
+      "readingMinutes": 9,
       "classification": "public",
       "classificationSource": "frontmatter",
       "classificationConfidence": 0.95,
@@ -2577,7 +2617,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions execution or command policy",
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2027-01-02T00:32:58.315Z"
+      "updatedAt": "2027-01-02T07:51:19.512Z"
     },
     {
       "id": "guides/features/cron-jobs",
@@ -2612,7 +2652,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.315Z"
+      "updatedAt": "2027-01-02T07:49:45.364Z"
     },
     {
       "id": "guides/features/dashboard",
@@ -2648,7 +2688,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.315Z"
+      "updatedAt": "2027-01-02T07:49:45.364Z"
     },
     {
       "id": "guides/features/dispatch",
@@ -2679,7 +2719,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.315Z"
+      "updatedAt": "2027-01-02T07:49:45.364Z"
     },
     {
       "id": "guides/features/documentation",
@@ -2710,7 +2750,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.315Z"
+      "updatedAt": "2027-01-02T07:49:45.364Z"
     },
     {
       "id": "guides/features/engineers",
@@ -2746,7 +2786,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2027-01-02T00:32:58.315Z"
+      "updatedAt": "2027-01-02T07:49:45.364Z"
     },
     {
       "id": "guides/features/execution-policy",
@@ -2780,7 +2820,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.316Z"
+      "updatedAt": "2027-01-02T07:49:45.365Z"
     },
     {
       "id": "guides/features/feature-management",
@@ -2815,7 +2855,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.316Z"
+      "updatedAt": "2027-01-02T07:49:45.365Z"
     },
     {
       "id": "guides/features/integrations-hub",
@@ -2850,7 +2890,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.316Z"
+      "updatedAt": "2027-01-02T07:49:45.365Z"
     },
     {
       "id": "guides/features/keys",
@@ -2886,7 +2926,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2027-01-02T00:32:58.316Z"
+      "updatedAt": "2027-01-02T07:49:45.365Z"
     },
     {
       "id": "guides/features/logs",
@@ -2921,7 +2961,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.316Z"
+      "updatedAt": "2027-01-02T07:49:45.365Z"
     },
     {
       "id": "guides/features/sessions",
@@ -2957,7 +2997,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2027-01-02T00:32:58.317Z"
+      "updatedAt": "2027-01-02T07:49:45.366Z"
     },
     {
       "id": "guides/features/settings",
@@ -2994,7 +3034,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.317Z"
+      "updatedAt": "2027-01-02T07:49:45.366Z"
     },
     {
       "id": "guides/features/workstation",
@@ -3026,7 +3066,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.317Z"
+      "updatedAt": "2027-01-02T07:49:45.366Z"
     },
     {
       "id": "guides/features/xmux",
@@ -3057,7 +3097,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.317Z"
+      "updatedAt": "2027-01-02T07:49:45.366Z"
     },
     {
       "id": "guides/getting-started",
@@ -3089,7 +3129,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.317Z"
+      "updatedAt": "2027-01-02T07:49:45.366Z"
     },
     {
       "id": "guides/index",
@@ -3120,7 +3160,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.340Z"
+      "updatedAt": "2027-01-02T07:49:45.392Z"
     },
     {
       "id": "guides/showcase",
@@ -3151,7 +3191,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.341Z"
+      "updatedAt": "2027-01-02T07:49:45.392Z"
     },
     {
       "id": "guides/solutions/coordinator-agent-framework",
@@ -3183,7 +3223,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.341Z"
+      "updatedAt": "2027-01-02T07:49:45.392Z"
     },
     {
       "id": "guides/solutions/fragmented-tools",
@@ -3217,7 +3257,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.341Z"
+      "updatedAt": "2027-01-02T07:49:45.392Z"
     },
     {
       "id": "guides/solutions/index",
@@ -3248,7 +3288,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.341Z"
+      "updatedAt": "2027-01-02T07:49:45.392Z"
     },
     {
       "id": "guides/solutions/live-agent-observability",
@@ -3280,7 +3320,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.341Z"
+      "updatedAt": "2027-01-02T07:49:45.393Z"
     },
     {
       "id": "guides/solutions/multi-project-multi-task",
@@ -3311,7 +3351,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.341Z"
+      "updatedAt": "2027-01-02T07:49:45.393Z"
     },
     {
       "id": "guides/solutions/prompt-context-automation",
@@ -3343,7 +3383,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.341Z"
+      "updatedAt": "2027-01-02T07:49:45.393Z"
     },
     {
       "id": "guides/solutions/realtime-voice-asr-tts",
@@ -3375,7 +3415,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.341Z"
+      "updatedAt": "2027-01-02T07:49:45.393Z"
     },
     {
       "id": "guides/standards/index",
@@ -3408,7 +3448,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.341Z"
+      "updatedAt": "2027-01-02T07:49:45.393Z"
     },
     {
       "id": "guides/standards/industry-localization-practices",
@@ -3440,7 +3480,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.341Z"
+      "updatedAt": "2027-01-02T07:49:45.393Z"
     },
     {
       "id": "guides/standards/multilingual-interface-architecture",
@@ -3473,7 +3513,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.342Z"
+      "updatedAt": "2027-01-02T07:49:45.393Z"
     },
     {
       "id": "guides/standards/standards-update-governance",
@@ -3506,7 +3546,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.342Z"
+      "updatedAt": "2027-01-02T07:49:45.393Z"
     },
     {
       "id": "integrations/company-standards-plugin-contract",
@@ -3542,7 +3582,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.342Z"
+      "updatedAt": "2027-01-02T07:49:45.394Z"
     },
     {
       "id": "integrations/readme",
@@ -3573,7 +3613,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "integrations"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.342Z"
+      "updatedAt": "2027-01-02T07:49:45.393Z"
     },
     {
       "id": "product/competitive-analysis",
@@ -3604,7 +3644,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "product"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.342Z"
+      "updatedAt": "2027-01-02T07:49:45.394Z"
     },
     {
       "id": "product/project-manager-prd",
@@ -3640,7 +3680,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.342Z"
+      "updatedAt": "2027-01-02T07:49:45.394Z"
     },
     {
       "id": "product/readme",
@@ -3671,7 +3711,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "product"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.342Z"
+      "updatedAt": "2027-01-02T07:49:45.394Z"
     },
     {
       "id": "product/target-audience",
@@ -3705,7 +3745,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2027-01-02T00:32:58.343Z"
+      "updatedAt": "2027-01-02T07:49:45.394Z"
     },
     {
       "id": "product/user-scenarios",
@@ -3741,7 +3781,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.343Z"
+      "updatedAt": "2027-01-02T07:49:45.394Z"
     },
     {
       "id": "project-process/2026-05-12-dev-storage-abstraction",
@@ -3777,7 +3817,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2027-01-02T00:32:58.344Z"
+      "updatedAt": "2027-01-02T07:49:45.395Z"
     },
     {
       "id": "project-process/2026-05-18-plugin-runtime-isolation",
@@ -3812,7 +3852,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2027-01-02T00:32:58.344Z"
+      "updatedAt": "2027-01-02T07:49:45.395Z"
     },
     {
       "id": "project-process/2026-05-19-execution-target-dispatch-update",
@@ -3846,7 +3886,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.344Z"
+      "updatedAt": "2027-01-02T07:49:45.395Z"
     },
     {
       "id": "project-process/2026-05-24-commercial-readiness-status",
@@ -3879,7 +3919,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2027-01-02T00:32:58.344Z"
+      "updatedAt": "2027-01-02T07:49:45.395Z"
     },
     {
       "id": "project-process/2026-05-25-commercial-readiness-update",
@@ -3913,7 +3953,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.344Z"
+      "updatedAt": "2027-01-02T07:49:45.395Z"
     },
     {
       "id": "project-process/2026-05-28-xmux-select-element-verification",
@@ -3945,7 +3985,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "runbook"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.344Z"
+      "updatedAt": "2027-01-02T07:49:45.396Z"
     },
     {
       "id": "project-process/2026-05-29-llm-arena-evaluation-validation-report",
@@ -3980,7 +4020,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local service ports"
       ],
-      "updatedAt": "2027-01-02T00:32:58.344Z"
+      "updatedAt": "2027-01-02T07:49:45.396Z"
     },
     {
       "id": "project-process/2026-05-29-llm-arena-reference-flow",
@@ -4016,7 +4056,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local service ports",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2027-01-02T00:32:58.344Z"
+      "updatedAt": "2027-01-02T07:49:45.396Z"
     },
     {
       "id": "project-process/2026-05-29-vlm-arena-image-persistence-report",
@@ -4048,7 +4088,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.344Z"
+      "updatedAt": "2027-01-02T07:49:45.396Z"
     },
     {
       "id": "project-process/2026-05-29-vlm-image-to-image-evaluation-report",
@@ -4083,7 +4123,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local service ports"
       ],
-      "updatedAt": "2027-01-02T00:32:58.344Z"
+      "updatedAt": "2027-01-02T07:49:45.396Z"
     },
     {
       "id": "project-process/commands/daily-report",
@@ -4117,7 +4157,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2027-01-02T00:32:58.345Z"
+      "updatedAt": "2027-01-02T07:49:45.396Z"
     },
     {
       "id": "project-process/commands/debug-retro",
@@ -4149,7 +4189,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.345Z"
+      "updatedAt": "2027-01-02T07:49:45.397Z"
     },
     {
       "id": "project-process/commands/feature-kickoff",
@@ -4181,7 +4221,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.345Z"
+      "updatedAt": "2027-01-02T07:49:45.397Z"
     },
     {
       "id": "project-process/commands/feature-resume",
@@ -4212,7 +4252,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "project-process"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.345Z"
+      "updatedAt": "2027-01-02T07:49:45.397Z"
     },
     {
       "id": "project-process/commands/update-progress",
@@ -4243,7 +4283,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "project-process"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.345Z"
+      "updatedAt": "2027-01-02T07:49:45.397Z"
     },
     {
       "id": "project-process/commands/verify-before-complete",
@@ -4274,7 +4314,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "project-process"
       ],
       "warnings": [],
-      "updatedAt": "2027-01-02T00:32:58.345Z"
+      "updatedAt": "2027-01-02T07:49:45.397Z"
     },
     {
       "id": "superpowers/plans/2026-06-22-progress-templates-delete-custom-sheet",
@@ -4307,7 +4347,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "No classification frontmatter and folder is not covered by the classification standard",
         "Folder is not covered by the classification standard"
       ],
-      "updatedAt": "2027-01-02T00:32:58.345Z"
+      "updatedAt": "2027-01-02T07:49:45.397Z"
     }
   ],
   "routes": [
@@ -4347,6 +4387,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
     "architecture/adr-016-supabase-cloud-control-plane-and-developer-runner",
     "architecture/adr-017-schema-v10-engineer-access-policies",
     "architecture/architecture-overview",
+    "architecture/decisions/adr-018-adapter-inventory",
     "architecture/decisions/adr-018-hexagonal-ports-and-adapters",
     "architecture/readme",
     "archive/archived-20260512-05-adr-tauri",

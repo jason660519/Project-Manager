@@ -26,6 +26,7 @@ const BUILT_IN_IDES: IDEAdapterConfig[] = [
   { id: 'VSCode', name: 'VS Code', type: 'ide', targetKind: 'ide', command: 'code' },
   { id: 'Antigravity', name: 'Antigravity IDE', type: 'ide', targetKind: 'ide', command: 'antigravity' },
   { id: 'Kiro', name: 'AWS Kiro', type: 'ide', targetKind: 'ide', command: 'kiro' },
+  { id: 'Zed', name: 'Zed', type: 'ide', targetKind: 'ide', command: 'zed' },
 ];
 
 const BUILT_IN_AGENT_CLIS: AgentAdapterConfig[] = [
@@ -60,6 +61,54 @@ const BUILT_IN_AGENT_CLIS: AgentAdapterConfig[] = [
     targetKind: 'agent-cli',
     command: 'cmux',
     argsTemplate: ['run', '--cwd', '{root}', '{prompt}'],
+  },
+  {
+    id: 'gemini',
+    name: 'Gemini CLI',
+    type: 'agent',
+    targetKind: 'agent-cli',
+    command: 'gemini',
+    argsTemplate: ['-p', '{prompt}'],
+  },
+  {
+    id: 'aider',
+    name: 'Aider CLI',
+    type: 'agent',
+    targetKind: 'agent-cli',
+    command: 'aider',
+    argsTemplate: ['--yes', '--message', '{prompt}'],
+  },
+  {
+    id: 'opencode',
+    name: 'OpenCode',
+    type: 'agent',
+    targetKind: 'agent-cli',
+    command: 'opencode',
+    argsTemplate: ['run', '{prompt}'],
+  },
+  {
+    id: 'copilot',
+    name: 'GitHub Copilot CLI',
+    type: 'agent',
+    targetKind: 'agent-cli',
+    command: 'copilot',
+    argsTemplate: ['-p', '{prompt}'],
+  },
+  {
+    id: 'muse',
+    name: 'Muse CLI',
+    type: 'agent',
+    targetKind: 'agent-cli',
+    command: 'muse',
+    argsTemplate: ['exec', '{prompt}'],
+  },
+  {
+    id: 'grok',
+    name: 'Grok CLI',
+    type: 'agent',
+    targetKind: 'agent-cli',
+    command: 'grok',
+    argsTemplate: ['-p', '{prompt}'],
   },
 ];
 

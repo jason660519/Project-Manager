@@ -162,7 +162,7 @@ Buttons reveal the file (or folder) in your OS file manager. The hub doesn't ren
 | Editing standards content | Open the file from the resource grid and edit it directly. |
 | Per-project overrides | `.project-manager/config.json` at the project root. |
 | Running arbitrary shell commands from the hub | Only registry gates via **Run** in Tauri; advisory gates remain copy-only until a npm script exists. |
-| ADR creation | `docs/architecture/ADR-*.md` in this repo; the hub only links to the decision flow, it doesn't write ADRs. |
+| ADR creation | ADR-001 through ADR-017 remain at `docs/architecture/ADR-*.md`. New ADRs, including ADR-018, live at `docs/architecture/decisions/ADR-*.md`. The hub only links to the decision flow; it does not write ADRs. |
 | Live plugin status | [Integrations Hub](./integrations-hub.md) — the standards plugin is optional and surfaces there if wired. |
 
 ## Follow-up integration ideas

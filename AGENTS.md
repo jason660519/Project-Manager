@@ -9,7 +9,9 @@
 > - **Cursor** → [`.cursor/rules/_agents-pointer.mdc`](./.cursor/rules/_agents-pointer.mdc)
 >
 > If a brand shell contradicts this file, **this file wins**. To intentionally
-> deviate, open an ADR under [`docs/architecture/`](./docs/architecture/).
+> deviate, open an ADR under [`docs/architecture/decisions/`](./docs/architecture/decisions/)
+> using the company ADR template. Existing ADR-001 through ADR-017 remain in
+> [`docs/architecture/`](./docs/architecture/).
 >
 > Full Tier-1/2/3 model and drift policy: [`docs/engineering/multi-ai-config.md`](./docs/engineering/multi-ai-config.md).
 
@@ -51,7 +53,9 @@ Full pipeline + data flow: [`docs/architecture/architecture-overview.md`](./docs
 | `lib/types/` | Canonical domain types |
 | `src-tauri/src/lib.rs` | All Tauri commands (FS, process, AI, keyring) |
 | `schema/project-manager.schema.json` | Canonical project schema |
-| `docs/architecture/ADR-*.md` | Closed architecture decisions |
+| `docs/architecture/ADR-*.md` | Closed architecture decisions ADR-001 through ADR-017 |
+| `docs/architecture/decisions/ADR-*.md` | New ADRs using the company template; ADR-018 lives here |
+| `docs/architecture/README.md` | ADR index, including ADR-018 |
 | `docs/engineering/` | Bridge, storage, ingestion, secrets ops docs — read `README.md` first |
 | `.project-manager/features/<ID>/` | Per-feature docs (README, feature-spec, tdd-spec, debug-retro, test-scenarios, dev-log, notes) |
 | `internal-resources/` | PM-owned snapshots / placeholders (no removable-volume paths) |
@@ -65,6 +69,7 @@ Full pipeline + data flow: [`docs/architecture/architecture-overview.md`](./docs
    - **ADR-002** — bump `schemaVersion` on any breaking config change
    - **ADR-003** — prompt assembly lives in TypeScript; Rust just executes
    - **ADR-004** — Anthropic key never reaches the renderer; proxy through `call_anthropic`
+   - **ADR-018** — hexagonal Ports and Adapters. Third-party apps, IDEs, agent CLIs, MCP servers, and other runtimes integrate through versioned Ports. Domain code, use cases, UI, and Tauri commands must not bind to a vendor. Read [`docs/architecture/decisions/ADR-018-hexagonal-ports-and-adapters.md`](./docs/architecture/decisions/ADR-018-hexagonal-ports-and-adapters.md) before changing adapters, plugins, dispatch, ingestion, secrets, sessions, or source sync.
 4. **Verification baseline.** Run **`npm run verify:baseline`** (single gate) before claiming
    done or shipping. Partial runs do not count.
 5. **No false completion.** Never mark a feature 100%, say "verification passed", or offer
@@ -115,7 +120,8 @@ cargo check --manifest-path src-tauri/Cargo.toml
 
 ## 8. Pointers (read before changing)
 
-- ADRs: [`docs/architecture/`](./docs/architecture/) — read before changing closed decisions.
+- ADRs: [`docs/architecture/README.md`](./docs/architecture/README.md) — read before changing closed decisions. ADR-001 through ADR-017 stay in [`docs/architecture/`](./docs/architecture/). New ADRs live in [`docs/architecture/decisions/`](./docs/architecture/decisions/).
+- ADR-018 hexagonal Ports and Adapters: [`docs/architecture/decisions/ADR-018-hexagonal-ports-and-adapters.md`](./docs/architecture/decisions/ADR-018-hexagonal-ports-and-adapters.md).
 - Engineering docs: [`docs/engineering/README.md`](./docs/engineering/README.md) — read before changing
   bridge, storage / schema, ingestion, or secrets.
 - File naming: [`docs/file-naming-standards.md`](./docs/file-naming-standards.md).
