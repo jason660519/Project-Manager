@@ -8,7 +8,6 @@ import {
   useState,
   type MouseEvent as ReactMouseEvent,
 } from 'react';
-import { useTheme, THEMES } from '../../lib/hooks/useTheme';
 import { useI18n } from '../../lib/i18n';
 import { ViewId } from '../../lib/types';
 import type { ChatContext } from '../../lib/chat/types';
@@ -93,15 +92,12 @@ function saveSize(size: { width: number; height: number }) {
 // ────────────────────────────────────────────────────────────────────────────
 
 export function TopBar({ currentView, activeRunCount, searchValue = '', onSearchChange, chatContext }: TopBarProps) {
-  const { theme, setTheme } = useTheme();
   const { locale: lang, setLocale: setLang, langs: LANGS } = useI18n();
 
-  const [themeOpen, setThemeOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
   const [chatOpen, setChatOpen] = useState(false);
   const [chatPos, setChatPos] = useState(loadPosition);
   const [chatSize, setChatSize] = useState(loadSize);
-  const themeRef = useRef<HTMLDivElement>(null);
   const langRef = useRef<HTMLDivElement>(null);
   const dragRef = useRef<{ startX: number; startY: number; origX: number; origY: number } | null>(null);
   const resizeRef = useRef<{
@@ -216,7 +212,6 @@ export function TopBar({ currentView, activeRunCount, searchValue = '', onSearch
   useEffect(() => {
     const handler = (e: MouseEvent) => {
       if (dragRef.current) return;
-      if (themeRef.current && !themeRef.current.contains(e.target as Node)) setThemeOpen(false);
       if (langRef.current && !langRef.current.contains(e.target as Node)) setLangOpen(false);
       // For the floating panel: check if click is outside BOTH the toggle AND panel
       // Use the root topbar container as boundary so the toggle button isn't falsely
@@ -235,20 +230,19 @@ export function TopBar({ currentView, activeRunCount, searchValue = '', onSearch
     return () => document.removeEventListener('mouseup', handler);
   }, [chatOpen]);
 
-  const currentTheme = THEMES.find((t) => t.id === theme) ?? THEMES[0];
   const currentLang  = LANGS.find((l) => l.id === lang)   ?? LANGS[0];
 
   return (
-    <div className="flex h-12 min-w-0 items-center justify-between gap-2 border-b border-stone-200/15 px-3 sm:px-5">
-      <h1 className="min-w-0 truncate text-[11px] font-semibold uppercase tracking-[0.18em] text-stone-100">
+    <div className="flex h-12 min-w-0 items-center justify-between gap-2 border-b border-border px-3 sm:px-5">
+      <h1 className="min-w-0 truncate text-[11px] font-semibold uppercase tracking-[0.18em] text-foreground">
         {VIEW_LABELS[currentView] ?? currentView}
       </h1>
 
       <div className="flex min-w-0 shrink-0 items-center gap-2">
         {activeRunCount > 0 && (
-          <div className="flex items-center gap-1.5 border border-cyan-400/30 bg-cyan-950/40 px-2.5 py-1">
-            <Zap size={10} className="text-cyan-400 animate-pulse" />
-            <span className="text-[10px] font-medium tracking-[0.1em] text-cyan-300">
+          <div className="flex items-center gap-1.5 rounded-md border border-amber-400/30 bg-amber-400/10 px-2.5 py-1">
+            <Zap size={10} className="text-amber-400 animate-pulse" />
+            <span className="text-3xs font-medium tracking-[0.1em] text-amber-400">
               {activeRunCount} RUNNING
             </span>
           </div>
@@ -260,13 +254,13 @@ export function TopBar({ currentView, activeRunCount, searchValue = '', onSearch
         {/* ── AI Assistant toggle ────────────────────────────────────────── */}
         <button
           id="chat-toggle-btn"
-          onClick={() => { setChatOpen((v) => !v); setThemeOpen(false); setLangOpen(false); }}
-          className="flex items-center gap-1.5 border border-stone-200/15 px-2 py-1.5 hover:bg-white/5 transition-colors"
+          onClick={() => { setChatOpen((v) => !v); setLangOpen(false); }}
+          className="flex items-center gap-1.5 rounded-md border border-border px-2 py-1.5 transition-colors hover:bg-accent"
           title="AI Assistant"
         >
-          <Bot size={13} className={chatOpen ? 'text-amber-300' : 'text-stone-400'} />
-          <span className="hidden text-[9px] font-medium uppercase tracking-[0.1em] text-stone-300/70 sm:inline">Assistant</span>
-          <ChevronDown size={9} className={`shrink-0 text-stone-500 transition-transform ${chatOpen ? 'rotate-180' : ''}`} />
+          <Bot size={13} className={chatOpen ? 'text-foreground' : 'text-muted-foreground'} />
+          <span className="hidden text-3xs font-medium uppercase tracking-[0.1em] text-muted-foreground sm:inline">Assistant</span>
+          <ChevronDown size={9} className={`shrink-0 text-muted-foreground transition-transform ${chatOpen ? 'rotate-180' : ''}`} />
         </button>
 
         {/* ── Floating draggable chat panel ──────────────────────────────── */}
@@ -294,83 +288,36 @@ export function TopBar({ currentView, activeRunCount, searchValue = '', onSearch
               aria-label="Resize AI Assistant panel"
               data-resize-handle
               onMouseDown={handleResizeStart}
-              className="absolute bottom-0 right-0 h-4 w-4 cursor-nwse-resize border-b border-r border-amber-200/40 bg-stone-900/80"
+              className="absolute bottom-0 right-0 h-4 w-4 cursor-nwse-resize rounded-br-md border-b border-r border-border bg-card"
               title="Resize AI Assistant panel"
             />
           </div>
         )}
 
-        {/* Theme dropdown */}
-        <div ref={themeRef} className="relative">
-          <button
-            onClick={() => { setThemeOpen((v) => !v); setLangOpen(false); }}
-            className="flex items-center gap-1.5 border border-stone-200/15 px-2 py-1.5 hover:bg-white/5 transition-colors"
-          >
-            <span className="flex h-4 w-6 shrink-0 overflow-hidden border border-stone-200/20">
-              <span className="h-full w-1/2" style={{ background: currentTheme.swatch[0] }} />
-              <span className="h-full w-1/2" style={{ background: currentTheme.swatch[1] }} />
-            </span>
-            <span className="hidden text-[9px] font-medium uppercase tracking-[0.1em] text-stone-300/70 sm:inline">
-              {currentTheme.label}
-            </span>
-            <ChevronDown size={9} className={`shrink-0 text-stone-500 transition-transform ${themeOpen ? 'rotate-180' : ''}`} />
-          </button>
-
-          {themeOpen && (
-            <div
-              className="absolute right-0 top-full mt-1 w-52 border border-stone-200/15 shadow-xl z-50"
-              style={{ background: 'var(--pm-sidebar)' }}
-            >
-              {THEMES.map((t) => (
-                <button
-                  key={t.id}
-                  onClick={() => { setTheme(t.id); setThemeOpen(false); }}
-                  className="flex w-full items-center gap-2.5 px-3 py-2.5 hover:bg-white/5 transition-colors text-left"
-                >
-                  <span className="flex h-5 w-8 shrink-0 overflow-hidden border border-stone-200/20">
-                    <span className="h-full w-1/2" style={{ background: t.swatch[0] }} />
-                    <span className="h-full w-1/2" style={{ background: t.swatch[1] }} />
-                  </span>
-                  <span className="flex-1 min-w-0">
-                    <span className="block text-[10px] font-semibold uppercase tracking-[0.12em] text-stone-200/85">
-                      {t.label}
-                    </span>
-                    <span className="block text-[9px] text-stone-500/70 leading-tight mt-0.5 truncate">
-                      {t.description}
-                    </span>
-                  </span>
-                  {theme === t.id && <span className="text-[10px] text-stone-300/60 shrink-0">✓</span>}
-                </button>
-              ))}
-            </div>
-          )}
-        </div>
-
         {/* Lang dropdown */}
         <div ref={langRef} className="relative">
           <button
-            onClick={() => { setLangOpen((v) => !v); setThemeOpen(false); }}
-            className="flex items-center gap-1 border border-stone-200/15 px-2 py-1.5 hover:bg-white/5 transition-colors"
+            onClick={() => { setLangOpen((v) => !v); }}
+            className="flex items-center gap-1 rounded-md border border-border px-2 py-1.5 transition-colors hover:bg-accent"
           >
             <span className="text-[12px] leading-none">{currentLang.flag}</span>
-            <span className="text-[9px] font-medium uppercase tracking-[0.1em] text-stone-300/70">{currentLang.label}</span>
-            <ChevronDown size={9} className={`shrink-0 text-stone-500 transition-transform ${langOpen ? 'rotate-180' : ''}`} />
+            <span className="text-3xs font-medium uppercase tracking-[0.1em] text-muted-foreground">{currentLang.label}</span>
+            <ChevronDown size={9} className={`shrink-0 text-muted-foreground transition-transform ${langOpen ? 'rotate-180' : ''}`} />
           </button>
 
           {langOpen && (
             <div
-              className="absolute right-0 top-full mt-1 w-40 border border-stone-200/15 shadow-xl z-50"
-              style={{ background: 'var(--pm-sidebar)' }}
+              className="absolute right-0 top-full z-50 mt-1 w-40 rounded-md border border-border bg-popover shadow-xl"
             >
               {LANGS.map((l) => (
                 <button
                   key={l.id}
                   onClick={() => { setLang(l.id); setLangOpen(false); }}
-                  className="flex w-full items-center gap-2 px-3 py-2 hover:bg-white/5 transition-colors text-left"
+                  className="flex w-full items-center gap-2 px-3 py-2 text-left transition-colors hover:bg-accent"
                 >
                   <span className="text-[13px] leading-none shrink-0">{l.flag}</span>
-                  <span className="flex-1 text-[10px] text-stone-300/80">{l.name}</span>
-                  {lang === l.id && <span className="text-[10px] text-stone-300/60 shrink-0">✓</span>}
+                  <span className="flex-1 text-2xs text-muted-foreground">{l.name}</span>
+                  {lang === l.id && <span className="text-2xs text-muted-foreground shrink-0">✓</span>}
                 </button>
               ))}
             </div>
@@ -378,14 +325,14 @@ export function TopBar({ currentView, activeRunCount, searchValue = '', onSearch
         </div>
 
         {/* Search */}
-        <div className="hidden items-center gap-2 border border-stone-200/15 bg-stone-900/40 px-2.5 py-1.5 md:flex">
-          <Search size={11} className="text-stone-500 shrink-0" />
+        <div className="hidden items-center gap-2 rounded-md border border-border bg-input px-2.5 py-1.5 md:flex">
+          <Search size={11} className="text-muted-foreground shrink-0" />
           <input
             type="text"
             value={searchValue}
             onChange={(e) => onSearchChange?.(e.target.value)}
             placeholder="Search..."
-            className="w-44 bg-transparent text-[11px] text-stone-200 placeholder-stone-600 outline-none"
+            className="w-44 bg-transparent text-[11px] text-foreground placeholder:text-muted-foreground outline-none"
           />
         </div>
       </div>
@@ -418,10 +365,10 @@ function DocsHelpButton({ view }: { view: ViewId }) {
       disabled={!enabled}
       aria-label={enabled ? 'Open documentation for this page' : 'No documentation available for this page'}
       title={enabled ? `Open page docs: ${url}` : 'Documentation coming soon'}
-      className="flex items-center gap-1.5 border border-stone-200/15 px-2 py-1.5 hover:bg-white/5 transition-colors disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent"
+      className="flex items-center gap-1.5 rounded-md border border-border px-2 py-1.5 transition-colors hover:bg-accent disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent"
     >
-      <HelpCircle size={13} className="text-stone-400" />
-      <span className="hidden text-[9px] font-medium uppercase tracking-[0.1em] text-stone-300/70 sm:inline">Help</span>
+      <HelpCircle size={13} className="text-muted-foreground" />
+      <span className="hidden text-3xs font-medium uppercase tracking-[0.1em] text-muted-foreground sm:inline">Help</span>
     </button>
   );
 }

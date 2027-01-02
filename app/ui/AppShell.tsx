@@ -27,13 +27,8 @@ export function AppShell({
 
   return (
     <main
-      className={`${isXmux ? 'h-screen overflow-hidden' : 'min-h-screen'} text-stone-100`}
-      style={{ background: 'var(--pm-bg)' }}
+      className={`${isXmux ? 'h-screen overflow-hidden' : 'min-h-screen'} bg-background text-foreground`}
     >
-      {/* Grid noise layer */}
-      <div className="fixed inset-0 pm-bg-noise" />
-      {/* Radial glow layer — theme-aware via CSS vars */}
-      <div className="fixed inset-0 pm-bg-glow" />
       <div
         className={`relative grid grid-cols-1 lg:grid-cols-[180px_minmax(0,1fr)] ${
           isXmux ? 'h-full min-h-0 overflow-hidden' : 'min-h-screen'
@@ -46,7 +41,7 @@ export function AppShell({
           chatContext={chatContext}
         />
         <div
-          className={`flex min-w-0 flex-col border-l border-stone-200/15 ${
+          className={`flex min-w-0 flex-col border-l border-border ${
             isXmux ? 'min-h-0 overflow-hidden' : ''
           }`}
         >
