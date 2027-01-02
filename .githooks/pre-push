@@ -1,23 +1,30 @@
 #!/usr/bin/env bash
-# Fast pre-push gate. Runs verify:quick locally for every push; GitHub Actions
-# runs the full verify:baseline on every PR and push to `main` as the clean-clone
-# source of truth, so the local hook deliberately does NOT duplicate it.
-# Force a full local baseline with PM_PRE_PUSH_BASELINE=1, or skip entirely with
-# PM_SKIP_PRE_PUSH_VERIFY=1 (document why in the PR).
+# Local-first pre-push gate. Runs the full verify:baseline locally for every
+# push by default; GitHub Actions is manual-only (workflow_dispatch) and is not
+# an automatic PR/push backstop.
+# Explicit escape hatches:
+#   PM_PRE_PUSH_QUICK=1        run verify:quick instead of full baseline
+#   PM_SKIP_PRE_PUSH_VERIFY=1  skip the hook entirely (document why in the PR)
+# PM_PRE_PUSH_BASELINE=1 is still accepted for backwards compatibility, but the
+# full baseline is now the default. Precedence: skip > quick > baseline.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
 if [[ "${PM_SKIP_PRE_PUSH_VERIFY:-}" == "1" ]]; then
-  echo "pre-push: skipped because PM_SKIP_PRE_PUSH_VERIFY=1"
+  echo "pre-push: skipped because PM_SKIP_PRE_PUSH_VERIFY=1 (local protection removed; document why in the PR)"
   exit 0
 fi
 
-if [[ "${PM_PRE_PUSH_BASELINE:-}" == "1" ]]; then
-  echo "pre-push: PM_PRE_PUSH_BASELINE=1; running npm run verify:baseline"
-  npm run verify:baseline
-else
-  echo "pre-push: running npm run verify:quick (CI runs verify:baseline on PR/main)"
+if [[ "${PM_PRE_PUSH_QUICK:-}" == "1" ]]; then
+  echo "pre-push: PM_PRE_PUSH_QUICK=1; running npm run verify:quick (explicit lighter gate, not full baseline)"
   npm run verify:quick
+else
+  if [[ "${PM_PRE_PUSH_BASELINE:-}" == "1" ]]; then
+    echo "pre-push: PM_PRE_PUSH_BASELINE=1 (full baseline is now the default); running npm run verify:baseline"
+  else
+    echo "pre-push: running npm run verify:baseline locally (full verification baseline)"
+  fi
+  npm run verify:baseline
 fi

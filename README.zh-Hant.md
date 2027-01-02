@@ -137,12 +137,17 @@ npm run tauri:build           # 打包成 .app / .exe；會拒絕 PM_DEV_PLAINTE
 
 - `npm run guard:legacy-surfaces`
 - `npm run branch:check`
+- `npm run verify:baseline`
+- `npm run verify:quick`
 - `npm run typecheck`
 - `npm run build`
 - `npm run docs:check`
 - `npm run docs:site:check`
 - `npm run standards:colors`
+- `npm run githooks:install`
 - `npm audit --omit=dev`
+
+驗證採 **local-first**：`npm install` / `npm ci` 會自動啟用 repo git hooks（`.githooks/`），`git push` 預設在本機執行完整 `npm run verify:baseline`。GitHub Actions（`.github/workflows/verify-baseline.yml`）改為僅手動觸發（`workflow_dispatch`）。`PM_PRE_PUSH_QUICK=1` / `PM_SKIP_PRE_PUSH_VERIFY=1` 旗標與 `--no-verify`／未安裝 hooks 的 clone 繞過風險，見 [Verification Runbook §7](./docs/engineering/verification-runbook.md#7-ci-and-local-git-hooks)。
 
 ## 技術文件入口
 

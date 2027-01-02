@@ -29,6 +29,7 @@
     "supabase:sync-env": "node scripts/sync-local-supabase-env.mjs",
     "table:sheet:audit": "node scripts/audit-table-sheets.mjs",
     "verify:static-export": "node scripts/check-static-export-hygiene.mjs",
+    "prepare": "bash scripts/install-githooks.sh --auto",
     "githooks:install": "bash scripts/install-githooks.sh",
     "standards:colors": "bash scripts/check-hard-coded-colors.sh .",
     "docs:check": "./scripts/docs-governance-check.sh",
