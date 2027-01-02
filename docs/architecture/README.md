@@ -40,6 +40,7 @@ ADR 記錄重要的技術決策、背景和決策理由，作為專案架構演�
 | [013](./ADR-013-agent-workflow-dag-control-plane.md) | Agent Workflow DAG Control Plane | Accepted | 2026-05-28 | Define multi-agent workflow DAG templates, runtime adapter boundary, and per-agent session isolation |
 | [015](./ADR-015-mobile-voice-remote-control.md) | Mobile Voice Remote Control | Proposed | 2026-06-04 | Treat the mobile app as a desktop-owned voice remote control with canonical intents, guarded execution, and channel-first validation |
 | [016](./ADR-016-supabase-cloud-control-plane-and-developer-runner.md) | Supabase-compatible Control Plane and Developer Runner | Proposed | 2026-06-04 | Support local-files, local Docker Supabase, self-hosted Supabase, and Supabase Cloud profiles while keeping Rust/Tauri as the local Developer Runner |
+| [018](./decisions/ADR-018-hexagonal-ports-and-adapters.md) | Hexagonal Ports and Adapters | Accepted | 2027-01-02 | Rebuild Project Manager as a hexagonal system so third-party apps integrate through versioned Ports |
 
 ## Architecture Sources
 
