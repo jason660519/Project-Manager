@@ -4,19 +4,19 @@ import type { DocumentationSiteManifest } from '../documentation/types';
 
 export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
   "sync": {
-    "generatedAt": "2026-12-31T05:14:13.870Z",
+    "generatedAt": "2027-01-02T00:35:15.627Z",
     "generatorVersion": "2.0.0",
     "mode": "heuristic",
     "sourceRoot": "docs",
     "manifestAudience": "internal",
-    "totalDocuments": 107,
-    "totalFolders": 16,
+    "totalDocuments": 108,
+    "totalFolders": 17,
     "publicDocuments": 37,
-    "internalDocuments": 69,
+    "internalDocuments": 70,
     "restrictedDocuments": 1,
     "publishableDocuments": 13,
-    "reviewRequiredDocuments": 66,
-    "warningCount": 134
+    "reviewRequiredDocuments": 67,
+    "warningCount": 135
   },
   "folders": [
     {
@@ -26,7 +26,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "sourcePath": "docs",
       "label": "All Docs",
       "title": "Documentation",
-      "summary": "107 documentation files indexed from docs.",
+      "summary": "108 documentation files indexed from docs.",
       "parentSlug": null,
       "folderSlugs": [
         "architecture",
@@ -45,14 +45,14 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       ],
       "classificationCounts": {
         "public": 37,
-        "internal": 69,
+        "internal": 70,
         "restricted": 1
       },
       "publishableCount": 13,
-      "reviewRequiredCount": 66,
+      "reviewRequiredCount": 67,
       "visibilityCounts": {
         "public": 37,
-        "internal": 69,
+        "internal": 70,
         "restricted": 1
       },
       "warnings": [
@@ -77,7 +77,9 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "title": "Architecture Decision Records (ADR)",
       "summary": "This directory contains all Architecture Decision Records (ADRs) for the Project Manager project. ADRs document important technical decisions, the context that led to them, and the reason...",
       "parentSlug": "",
-      "folderSlugs": [],
+      "folderSlugs": [
+        "architecture/decisions"
+      ],
       "docIds": [
         "architecture/adr-001-tauri-selection",
         "architecture/adr-002-schema-versioning",
@@ -102,14 +104,14 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       ],
       "classificationCounts": {
         "public": 0,
-        "internal": 19,
+        "internal": 20,
         "restricted": 1
       },
       "publishableCount": 0,
-      "reviewRequiredCount": 11,
+      "reviewRequiredCount": 12,
       "visibilityCounts": {
         "public": 0,
-        "internal": 19,
+        "internal": 20,
         "restricted": 1
       },
       "warnings": [
@@ -119,6 +121,35 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Contains credential assignment text",
         "Mentions secrets, tokens, or credentials",
         "Mentions environment files"
+      ]
+    },
+    {
+      "id": "architecture/decisions",
+      "slug": "architecture/decisions",
+      "route": "/documentation/architecture/decisions",
+      "sourcePath": "docs/architecture/decisions",
+      "label": "Decisions",
+      "title": "Decisions",
+      "summary": "1 documentation file indexed from docs/architecture/decisions.",
+      "parentSlug": "architecture",
+      "folderSlugs": [],
+      "docIds": [
+        "architecture/decisions/adr-018-hexagonal-ports-and-adapters"
+      ],
+      "classificationCounts": {
+        "public": 0,
+        "internal": 1,
+        "restricted": 0
+      },
+      "publishableCount": 0,
+      "reviewRequiredCount": 1,
+      "visibilityCounts": {
+        "public": 0,
+        "internal": 1,
+        "restricted": 0
+      },
+      "warnings": [
+        "Mentions secrets, tokens, or credentials"
       ]
     },
     {
@@ -671,7 +702,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.390Z"
+      "updatedAt": "2027-01-02T00:32:58.304Z"
     },
     {
       "id": "architecture/adr-002-schema-versioning",
@@ -703,7 +734,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "adr"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.390Z"
+      "updatedAt": "2027-01-02T00:32:58.305Z"
     },
     {
       "id": "architecture/adr-003-prompt-assembly",
@@ -737,7 +768,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.390Z"
+      "updatedAt": "2027-01-02T00:32:58.305Z"
     },
     {
       "id": "architecture/adr-004-api-call-security",
@@ -775,7 +806,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T04:07:52.390Z"
+      "updatedAt": "2027-01-02T00:32:58.305Z"
     },
     {
       "id": "architecture/adr-005-beta-testing",
@@ -811,7 +842,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.390Z"
+      "updatedAt": "2027-01-02T00:32:58.305Z"
     },
     {
       "id": "architecture/adr-006-schema-v2-sync-fields",
@@ -844,7 +875,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.390Z"
+      "updatedAt": "2027-01-02T00:32:58.305Z"
     },
     {
       "id": "architecture/adr-007-schema-v3-project-progress-fields",
@@ -877,7 +908,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.390Z"
+      "updatedAt": "2027-01-02T00:32:58.305Z"
     },
     {
       "id": "architecture/adr-008-dashboard-folder-consolidation",
@@ -909,7 +940,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "adr"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.390Z"
+      "updatedAt": "2027-01-02T00:32:58.306Z"
     },
     {
       "id": "architecture/adr-009-schema-v5-feature-readme-path",
@@ -942,7 +973,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.390Z"
+      "updatedAt": "2027-01-02T00:32:58.306Z"
     },
     {
       "id": "architecture/adr-010-documentation-site-static-sync",
@@ -974,7 +1005,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "adr"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.390Z"
+      "updatedAt": "2027-01-02T00:32:58.306Z"
     },
     {
       "id": "architecture/adr-011-schema-v6-located-section",
@@ -1007,7 +1038,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.390Z"
+      "updatedAt": "2027-01-02T00:32:58.306Z"
     },
     {
       "id": "architecture/adr-012-schema-v8-engineer-cron",
@@ -1043,7 +1074,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.390Z"
+      "updatedAt": "2027-01-02T00:32:58.306Z"
     },
     {
       "id": "architecture/adr-013-agent-workflow-dag-control-plane",
@@ -1078,7 +1109,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.306Z"
     },
     {
       "id": "architecture/adr-013-xmux-libghostty-terminal",
@@ -1111,7 +1142,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.306Z"
     },
     {
       "id": "architecture/adr-014-spawn-token-event-correlation",
@@ -1146,7 +1177,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.306Z"
     },
     {
       "id": "architecture/adr-015-mobile-voice-remote-control",
@@ -1182,7 +1213,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.307Z"
     },
     {
       "id": "architecture/adr-016-supabase-cloud-control-plane-and-developer-runner",
@@ -1218,7 +1249,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.307Z"
     },
     {
       "id": "architecture/adr-017-schema-v10-engineer-access-policies",
@@ -1253,7 +1284,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.307Z"
     },
     {
       "id": "architecture/architecture-overview",
@@ -1290,7 +1321,41 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.307Z"
+    },
+    {
+      "id": "architecture/decisions/adr-018-hexagonal-ports-and-adapters",
+      "slug": "architecture/decisions/adr-018-hexagonal-ports-and-adapters",
+      "route": "/documentation/architecture/decisions/adr-018-hexagonal-ports-and-adapters",
+      "sourcePath": "docs/architecture/decisions/ADR-018-hexagonal-ports-and-adapters.md",
+      "folderSlug": "architecture/decisions",
+      "folderPath": "docs/architecture/decisions",
+      "title": "ADR-018: Hexagonal architecture with ports and adapters for third-party plugins",
+      "summary": "- Status: Accepted - Date: 2027-01-02 - Deciders: Jason Project Manager is being rebuilt so it can orchestrate work across disciplines and plug in third-party apps, IDEs, agent CLIs, MCP...",
+      "content": "# ADR-018: Hexagonal architecture with ports and adapters for third-party plugins\n\n- Status: Accepted\n- Date: 2027-01-02\n- Deciders: Jason\n\n## Context\n\nProject Manager is being rebuilt so it can orchestrate work across disciplines and plug in third-party apps, IDEs, agent CLIs, MCP servers, and other runtimes. The current shape already has adapters and a plugin catalog, but the core still knows too much about specific commands, plugin kinds, and local process launch. That makes a new third-party app a core change, not a plugin.\n\nThe company Ports and Adapters rule lives in `aiyo-engine/AGENTS.md` (`Third-Party Integration Standard`). That rule is the principle source: core business logic must not bind to a vendor, and every external platform, SDK, CLI, or app integrates through a versioned Port. Project Manager is a Tauri and Next.js desktop product, so it will not copy AIYO's Python package layout.\n\nOn 2027-01-01 the owner decided to write this Project-Manager ADR instead of adopting the AIYO engine document as-is. On 2027-01-02 the owner decided this ADR must use the company ADR template and live at `docs/architecture/decisions/`.\n\nConstraints that stay in force:\n\n- ADR-003: prompt assembly stays in TypeScript.\n- ADR-004: secrets and outbound API calls stay behind the Rust bridge.\n- ADR-013: worker runtimes stay behind an adapter boundary; workflow definitions do not store raw secrets.\n- ADR-002: any breaking config change still bumps `schemaVersion`.\n\nExisting ADR-001 through ADR-017 remain in `docs/architecture/`. This ADR does not move those files.\n\n## Decision\n\nWe will rebuild Project Manager as a hexagonal system.\n\nWe will keep domain code, use cases, Ports, and adapters separate. Domain code owns the canonical project model, work packages, dispatch intent, and plugin capability rules. Domain code will not import vendor SDKs, Tauri APIs, CLI commands, or UI components.\n\nWe will make Ports the only way use cases reach the outside. Each Port is a typed interface plus a versioned JSON Schema, with `contract_version` as `MAJOR.MINOR.PATCH`.\n\nWe will keep ingest, triage, plan, dispatch, review, and report in use cases. Use cases call Ports. They will not call Cursor, Codex, Claude, GitHub, MCP, or any third-party app directly.\n\nWe will implement Ports with driven adapters for IDE, agent CLI, agent app, MCP, provider, skill, frontend plugin, filesystem, GitHub, and future third-party apps. The UI, Tauri commands, and local automation entry points are driving adapters. They call use cases and will not contain vendor logic.\n\nWe will allow a third-party app to enter only by registering a Port implementation. It will not import domain internals, write canonical project JSON, or reach secrets except through the approved secret Port.\n\nWe will keep vendor fields inside the adapter and convert them to the Project Manager schema before they cross the Port. Results separate success from failure and carry a structured `error`. Errors map to `unavailable`, `rate_limited`, `auth_error`, `no_coverage`, or `adapter_error`.\n\nWe will require every new external integration to ship, in the same change, a Port, a schema, an adapter, an offline double, and unit tests that prove no vendor field crosses the Port.\n\nWe will treat the existing `RuntimeAdapter`, built-in IDE, CLI, and app entries, and the plugin catalog as adapter implementations. They are not the architecture boundary.\n\nWe will adopt the Ports and Adapters principles. We will not adopt AIYO Python paths such as `packages/All_Countries_Shared`.\n\nFollow-up design will define these initial Ports: `DispatchPort`, `PluginRegistryPort`, `IngestionPort`, `SecretPort`, `SessionPort`, and `SourceSyncPort`.\n\n## Consequences\n\nNew third-party apps become adapter work, not core rewrites. UI and Tauri commands become driving adapters. ADR-003, ADR-004, and ADR-013 remain valid and sit inside this boundary.\n\nThe cost is a staged rebuild. Ports must be introduced around existing adapters first, then use cases move inward. Working dispatch paths stay until the Port path is verified.\n\nThe plugin catalog and `RuntimeAdapter` can drift apart unless the catalog becomes a driven adapter behind `PluginRegistryPort`. Secrets can leak into plugin config unless adapters request secrets through `SecretPort` and catalogs store references, not raw keys. A breaking contract or config change still needs an ADR-002 version bump and migration.\n\nThis ADR does not itself move code, bump `schemaVersion`, accept a plugin marketplace design, or relocate ADR-001 through ADR-017.\n\nFollow-up work must inventory current adapters, name the first Ports, and add import-boundary tests. Implementation PRs link back to this ADR.\n\n## Alternatives considered\n\n- **Adopt `aiyo-engine/AGENTS.md` as the Project-Manager standard.** Rejected by owner decision on 2027-01-01. The principle is right; the Python package layout and AIYO jurisdiction layers are not.\n- **Keep the current adapter registry and plugin catalog without Ports.** Rejected. New third-party apps would keep leaking vendor commands and plugin kinds into core and UI.\n- **Use only Tauri's native plugin system.** Rejected as the whole architecture. Tauri plugins can host native capabilities, but they do not define Project Manager domain Ports, schema versioning, or anti-corruption for third-party apps.\n- **Keep this ADR in the old Project-Manager template under `docs/architecture/`.** Rejected by owner decision on 2027-01-02. New ADRs follow the company template and `docs/architecture/decisions/`.\n\n## References\n\n- Company ADR standard: `company-governance/standards/adr-standard.md`\n- Company ADR template: `company-governance/templates/adr/ADR-template.md`\n- Company principle: `aiyo-engine/AGENTS.md`, Third-Party Integration Standard (Ports and Adapters)\n- `docs/architecture/architecture-overview.md`\n- `docs/architecture/ADR-002-schema-versioning.md`\n- `docs/architecture/ADR-003-prompt-assembly.md`\n- `docs/architecture/ADR-004-api-call-security.md`\n- `docs/architecture/ADR-013-agent-workflow-dag-control-plane.md`\n- `lib/adapters/registry.ts`\n- `lib/types/plugins.ts`\n",
+      "contentHash": "601d16a1984b3817",
+      "readingMinutes": 4,
+      "classification": "internal",
+      "classificationSource": "policy",
+      "classificationConfidence": 0.92,
+      "classificationReason": "Architecture decisions usually contain internal tradeoffs and implementation constraints.",
+      "matchedPolicyRule": "CLS-INTERNAL-ARCHITECTURE",
+      "publish": false,
+      "reviewStatus": "ai-classified",
+      "needsReview": true,
+      "visibility": "internal",
+      "audience": [
+        "engineers",
+        "technical-reviewers"
+      ],
+      "tags": [
+        "architecture",
+        "adr"
+      ],
+      "warnings": [
+        "Mentions secrets, tokens, or credentials"
+      ],
+      "updatedAt": "2027-01-02T00:35:15.087Z"
     },
     {
       "id": "architecture/readme",
@@ -1301,8 +1366,8 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "folderPath": "docs/architecture",
       "title": "Architecture Decision Records (ADR)",
       "summary": "This directory contains all Architecture Decision Records (ADRs) for the Project Manager project. ADRs document important technical decisions, the context that led to them, and the reason...",
-      "content": "# Architecture Decision Records (ADR)\n\n> **Created Date**: 2026-05-12\n> **Created By**: GitHub Copilot\n> **Last Modified**: 2026-06-21\n> **Modified By**: Codex\n> **Version**: 1.5\n> **Document Type**: Architecture / ADR Index\n\n---\n\n## Overview\n\nThis directory contains all Architecture Decision Records (ADRs) for the Project Manager project.\n\nADRs document important technical decisions, the context that led to them, and the reasoning behind the choice. They serve as a historical record of how the project's architecture has evolved.\n\n**此目錄包含 Project Manager 專案的所有架構決策記錄（ADR）。**\n\nADR 記錄重要的技術決策、背景和決策理由，作為專案架構演進的歷史紀錄。\n\n---\n\n## ADRs Index\n\n| # | Title | Status | Date | Summary |\n|---|-------|--------|------|---------|\n| [001](./ADR-001-tauri-selection.md) | Tauri Selection | Accepted | 2026-05-12 | Choose Tauri v2 + Next.js over Electron for desktop shell |\n| [002](./ADR-002-schema-versioning.md) | Schema Versioning | Accepted | 2026-05-12 | Implement versioning strategy for `.project-manager.json` |\n| [003](./ADR-003-prompt-assembly.md) | Prompt Assembly | Accepted | 2026-05-12 | Keep prompt template logic in TypeScript frontend |\n| [004](./ADR-004-api-call-security.md) | API Call Security | Accepted | 2026-05-12 | Route all API calls through Rust bridge for security |\n| [005](./ADR-005-beta-testing.md) | Beta Testing Strategy | Accepted | 2026-05-12 | Use AI personas for MVP testing instead of real users |\n| [006](./ADR-006-schema-v2-sync-fields.md) | Schema v2 Sync Fields | Accepted | 2026-05-12 | Add stable identity and audit fields for future sync |\n| [007](./ADR-007-schema-v3-project-progress-fields.md) | Schema v3 Project-Progress Phase Fields | Accepted | 2026-05-17 | Add lifecycle phase fields for the project-progress dashboard |\n| [008](./ADR-008-dashboard-folder-consolidation.md) | Dashboard Folder Consolidation | Accepted | 2026-05-19 | Use `.project-manager/` as the canonical dashboard artifact folder |\n| [009](./ADR-009-schema-v5-feature-readme-path.md) | Schema v5 Feature README Path | Accepted | 2026-05-19 | Split README file pointers from human-authored notes |\n| [010](./ADR-010-documentation-site-static-sync.md) | Documentation Site Static Sync | Accepted | 2026-05-23 | Generate `/documentation` routes from the repo `docs/` tree before static export |\n| [011](./ADR-011-schema-v6-located-section.md) | Schema v6 Located Section Rename | Accepted | 2026-05-24 | Rename `locatedPage` to `locatedSection` with backward-compatible migration |\n| [012](./ADR-012-schema-v8-engineer-cron.md) | Schema v8 Engineer Cron Dispatch | Accepted | 2026-05-24 | Add scheduled engineer dispatch action type and cron observability fields |\n| [013](./ADR-013-agent-workflow-dag-control-plane.md) | Agent Workflow DAG Control Plane | Accepted | 2026-05-28 | Define multi-agent workflow DAG templates, runtime adapter boundary, and per-agent session isolation |\n| [015](./ADR-015-mobile-voice-remote-control.md) | Mobile Voice Remote Control | Proposed | 2026-06-04 | Treat the mobile app as a desktop-owned voice remote control with canonical intents, guarded execution, and channel-first validation |\n| [016](./ADR-016-supabase-cloud-control-plane-and-developer-runner.md) | Supabase-compatible Control Plane and Developer Runner | Proposed | 2026-06-04 | Support local-files, local Docker Supabase, self-hosted Supabase, and Supabase Cloud profiles while keeping Rust/Tauri as the local Developer Runner |\n\n## Architecture Sources\n\n| Document | Purpose |\n|---|---|\n| [architecture-overview.md](./architecture-overview.md) | System data flow, runtime modes, and current implementation map |\n\n---\n\n## How to Add a New ADR\n\n1. Create a new file: `ADR-###-kebab-case-title.md`\n2. Copy the template below\n3. Fill in the sections\n4. Add entry to the table above\n5. Commit with message: `[Author] docs(architecture): add ADR-###`\n\n### ADR Template\n\n```markdown\n# ADR-###: Title of Decision\n\n> **Created Date**: YYYY-MM-DD\n> **Created By**: Author Name\n> **Last Modified**: YYYY-MM-DD\n> **Modified By**: Author Name\n> **Status**: Proposed | Accepted | Superseded\n> **Decision Maker**: Name\n\n## Background\n\nContext and problem statement.\n\n## Decision\n\nWhat decision was made and why.\n\n## Rationale\n\nWhy this decision was chosen over alternatives.\n\n## Evaluated Alternatives\n\nOther options that were considered.\n\n## Risks & Mitigation\n\nPotential risks and how to address them.\n\n## Consequences\n\nImpact on the project and team.\n\n## References\n\nRelated documents, links, and resources.\n```\n\n---\n\n## Status Legend\n\n- **Proposed**: Under discussion, not yet approved\n- **Accepted**: Approved and being implemented\n- **Superseded**: Replaced by a newer ADR\n- **Deprecated**: No longer valid or relevant\n\n---\n\n## 修改歷史\n\n| Date       | Version | Modified By    | Changes                    |\n| ---------- | ------- | -------------- | -------------------------- |\n| 2026-05-12 | 1.0     | GitHub Copilot | Initial ADR index creation |\n| 2026-05-15 | 1.1     | Codex          | Added ADR-006 to index |\n| 2026-05-19 | 1.2     | Codex          | Added ADR-007 through ADR-009 to index |\n| 2026-05-24 | 1.3     | Codex          | Added ADR-011 to index |\n| 2026-05-28 | 1.4     | Codex          | Added ADR-012 and ADR-013 to index |\n\n---\n\n> See also: [File Naming Standards](../file-naming-standards.md)\n",
-      "contentHash": "6b7c3cb7ecf87b48",
+      "content": "# Architecture Decision Records (ADR)\n\n> **Created Date**: 2026-05-12\n> **Created By**: GitHub Copilot\n> **Last Modified**: 2026-06-21\n> **Modified By**: Codex\n> **Version**: 1.5\n> **Document Type**: Architecture / ADR Index\n\n---\n\n## Overview\n\nThis directory contains all Architecture Decision Records (ADRs) for the Project Manager project.\n\nADRs document important technical decisions, the context that led to them, and the reasoning behind the choice. They serve as a historical record of how the project's architecture has evolved.\n\n**此目錄包含 Project Manager 專案的所有架構決策記錄（ADR）。**\n\nADR 記錄重要的技術決策、背景和決策理由，作為專案架構演進的歷史紀錄。\n\n---\n\n## ADRs Index\n\n| # | Title | Status | Date | Summary |\n|---|-------|--------|------|---------|\n| [001](./ADR-001-tauri-selection.md) | Tauri Selection | Accepted | 2026-05-12 | Choose Tauri v2 + Next.js over Electron for desktop shell |\n| [002](./ADR-002-schema-versioning.md) | Schema Versioning | Accepted | 2026-05-12 | Implement versioning strategy for `.project-manager.json` |\n| [003](./ADR-003-prompt-assembly.md) | Prompt Assembly | Accepted | 2026-05-12 | Keep prompt template logic in TypeScript frontend |\n| [004](./ADR-004-api-call-security.md) | API Call Security | Accepted | 2026-05-12 | Route all API calls through Rust bridge for security |\n| [005](./ADR-005-beta-testing.md) | Beta Testing Strategy | Accepted | 2026-05-12 | Use AI personas for MVP testing instead of real users |\n| [006](./ADR-006-schema-v2-sync-fields.md) | Schema v2 Sync Fields | Accepted | 2026-05-12 | Add stable identity and audit fields for future sync |\n| [007](./ADR-007-schema-v3-project-progress-fields.md) | Schema v3 Project-Progress Phase Fields | Accepted | 2026-05-17 | Add lifecycle phase fields for the project-progress dashboard |\n| [008](./ADR-008-dashboard-folder-consolidation.md) | Dashboard Folder Consolidation | Accepted | 2026-05-19 | Use `.project-manager/` as the canonical dashboard artifact folder |\n| [009](./ADR-009-schema-v5-feature-readme-path.md) | Schema v5 Feature README Path | Accepted | 2026-05-19 | Split README file pointers from human-authored notes |\n| [010](./ADR-010-documentation-site-static-sync.md) | Documentation Site Static Sync | Accepted | 2026-05-23 | Generate `/documentation` routes from the repo `docs/` tree before static export |\n| [011](./ADR-011-schema-v6-located-section.md) | Schema v6 Located Section Rename | Accepted | 2026-05-24 | Rename `locatedPage` to `locatedSection` with backward-compatible migration |\n| [012](./ADR-012-schema-v8-engineer-cron.md) | Schema v8 Engineer Cron Dispatch | Accepted | 2026-05-24 | Add scheduled engineer dispatch action type and cron observability fields |\n| [013](./ADR-013-agent-workflow-dag-control-plane.md) | Agent Workflow DAG Control Plane | Accepted | 2026-05-28 | Define multi-agent workflow DAG templates, runtime adapter boundary, and per-agent session isolation |\n| [015](./ADR-015-mobile-voice-remote-control.md) | Mobile Voice Remote Control | Proposed | 2026-06-04 | Treat the mobile app as a desktop-owned voice remote control with canonical intents, guarded execution, and channel-first validation |\n| [016](./ADR-016-supabase-cloud-control-plane-and-developer-runner.md) | Supabase-compatible Control Plane and Developer Runner | Proposed | 2026-06-04 | Support local-files, local Docker Supabase, self-hosted Supabase, and Supabase Cloud profiles while keeping Rust/Tauri as the local Developer Runner |\n| [018](./decisions/ADR-018-hexagonal-ports-and-adapters.md) | Hexagonal Ports and Adapters | Accepted | 2027-01-02 | Rebuild Project Manager as a hexagonal system so third-party apps integrate through versioned Ports |\n\n## Architecture Sources\n\n| Document | Purpose |\n|---|---|\n| [architecture-overview.md](./architecture-overview.md) | System data flow, runtime modes, and current implementation map |\n\n---\n\n## How to Add a New ADR\n\n1. Create a new file: `ADR-###-kebab-case-title.md`\n2. Copy the template below\n3. Fill in the sections\n4. Add entry to the table above\n5. Commit with message: `[Author] docs(architecture): add ADR-###`\n\n### ADR Template\n\n```markdown\n# ADR-###: Title of Decision\n\n> **Created Date**: YYYY-MM-DD\n> **Created By**: Author Name\n> **Last Modified**: YYYY-MM-DD\n> **Modified By**: Author Name\n> **Status**: Proposed | Accepted | Superseded\n> **Decision Maker**: Name\n\n## Background\n\nContext and problem statement.\n\n## Decision\n\nWhat decision was made and why.\n\n## Rationale\n\nWhy this decision was chosen over alternatives.\n\n## Evaluated Alternatives\n\nOther options that were considered.\n\n## Risks & Mitigation\n\nPotential risks and how to address them.\n\n## Consequences\n\nImpact on the project and team.\n\n## References\n\nRelated documents, links, and resources.\n```\n\n---\n\n## Status Legend\n\n- **Proposed**: Under discussion, not yet approved\n- **Accepted**: Approved and being implemented\n- **Superseded**: Replaced by a newer ADR\n- **Deprecated**: No longer valid or relevant\n\n---\n\n## 修改歷史\n\n| Date       | Version | Modified By    | Changes                    |\n| ---------- | ------- | -------------- | -------------------------- |\n| 2026-05-12 | 1.0     | GitHub Copilot | Initial ADR index creation |\n| 2026-05-15 | 1.1     | Codex          | Added ADR-006 to index |\n| 2026-05-19 | 1.2     | Codex          | Added ADR-007 through ADR-009 to index |\n| 2026-05-24 | 1.3     | Codex          | Added ADR-011 to index |\n| 2026-05-28 | 1.4     | Codex          | Added ADR-012 and ADR-013 to index |\n\n---\n\n> See also: [File Naming Standards](../file-naming-standards.md)\n",
+      "contentHash": "b4f2bc65bc5ac701",
       "readingMinutes": 4,
       "classification": "internal",
       "classificationSource": "policy",
@@ -1322,7 +1387,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:35:15.627Z"
     },
     {
       "id": "archive/archived-20260512-05-adr-tauri",
@@ -1359,7 +1424,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.308Z"
     },
     {
       "id": "deployment/readme",
@@ -1390,7 +1455,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "deployment"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.308Z"
     },
     {
       "id": "design/shared-ai-desktop-style",
@@ -1427,7 +1492,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.308Z"
     },
     {
       "id": "engineering/ai-sdks-store",
@@ -1462,7 +1527,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.309Z"
     },
     {
       "id": "engineering/document-classification-standard",
@@ -1496,7 +1561,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.309Z"
     },
     {
       "id": "engineering/documentation-site-sync",
@@ -1527,7 +1592,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "engineering"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.309Z"
     },
     {
       "id": "engineering/domain-glossary",
@@ -1563,7 +1628,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.309Z"
     },
     {
       "id": "engineering/external-ssd-internalization-report",
@@ -1595,7 +1660,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.309Z"
     },
     {
       "id": "engineering/hermes-agent-plugin",
@@ -1627,7 +1692,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.310Z"
     },
     {
       "id": "engineering/ingestion-pipeline",
@@ -1659,7 +1724,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.310Z"
     },
     {
       "id": "engineering/legacy-surface-guard",
@@ -1691,7 +1756,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.310Z"
     },
     {
       "id": "engineering/llm-vlm-arena-evaluation-spec-v1",
@@ -1725,7 +1790,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.310Z"
     },
     {
       "id": "engineering/multi-ai-config",
@@ -1757,7 +1822,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.310Z"
     },
     {
       "id": "engineering/ollama-docker-usage",
@@ -1789,7 +1854,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.311Z"
     },
     {
       "id": "engineering/openclaw-plugin",
@@ -1822,7 +1887,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.311Z"
     },
     {
       "id": "engineering/plugin-guide",
@@ -1857,7 +1922,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.311Z"
     },
     {
       "id": "engineering/pm-system-installer",
@@ -1891,7 +1956,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.311Z"
     },
     {
       "id": "engineering/readme",
@@ -1925,7 +1990,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.308Z"
     },
     {
       "id": "engineering/runtime-bridge",
@@ -1961,7 +2026,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.311Z"
     },
     {
       "id": "engineering/security-and-secrets",
@@ -1997,7 +2062,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.392Z"
+      "updatedAt": "2027-01-02T00:32:58.311Z"
     },
     {
       "id": "engineering/storage-and-schema",
@@ -2030,7 +2095,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.393Z"
+      "updatedAt": "2027-01-02T00:32:58.311Z"
     },
     {
       "id": "engineering/supabase-cloud-auth",
@@ -2065,7 +2130,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T04:07:52.393Z"
+      "updatedAt": "2027-01-02T00:32:58.312Z"
     },
     {
       "id": "engineering/supabase-db-design-standard",
@@ -2100,7 +2165,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T04:07:52.393Z"
+      "updatedAt": "2027-01-02T00:32:58.312Z"
     },
     {
       "id": "engineering/table-sheet-inventory",
@@ -2132,7 +2197,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.393Z"
+      "updatedAt": "2027-01-02T00:32:58.312Z"
     },
     {
       "id": "engineering/table-standards",
@@ -2166,7 +2231,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T04:07:52.393Z"
+      "updatedAt": "2027-01-02T00:32:58.313Z"
     },
     {
       "id": "engineering/technical-documentation-audit",
@@ -2200,7 +2265,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.393Z"
+      "updatedAt": "2027-01-02T00:32:58.313Z"
     },
     {
       "id": "engineering/ui-components-report",
@@ -2232,7 +2297,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.393Z"
+      "updatedAt": "2027-01-02T00:32:58.313Z"
     },
     {
       "id": "engineering/update-project-progress-dashboard-guide",
@@ -2265,7 +2330,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions local service ports"
       ],
-      "updatedAt": "2026-12-31T04:07:52.393Z"
+      "updatedAt": "2027-01-02T00:32:58.313Z"
     },
     {
       "id": "engineering/verification-runbook",
@@ -2300,7 +2365,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T04:07:52.393Z"
+      "updatedAt": "2027-01-02T00:32:58.313Z"
     },
     {
       "id": "file-naming-standards",
@@ -2334,7 +2399,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "No classification frontmatter and folder is not covered by the classification standard",
         "Folder is not covered by the classification standard"
       ],
-      "updatedAt": "2026-12-31T04:07:52.393Z"
+      "updatedAt": "2027-01-02T00:32:58.314Z"
     },
     {
       "id": "guides/features/agent-workflows",
@@ -2366,7 +2431,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.314Z"
     },
     {
       "id": "guides/features/ai-assistants-control-console",
@@ -2402,7 +2467,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.314Z"
     },
     {
       "id": "guides/features/channels",
@@ -2438,7 +2503,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.314Z"
     },
     {
       "id": "guides/features/chat",
@@ -2475,7 +2540,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions environment files",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.314Z"
     },
     {
       "id": "guides/features/company-standards",
@@ -2512,7 +2577,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions execution or command policy",
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.315Z"
     },
     {
       "id": "guides/features/cron-jobs",
@@ -2547,7 +2612,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.315Z"
     },
     {
       "id": "guides/features/dashboard",
@@ -2583,7 +2648,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.315Z"
     },
     {
       "id": "guides/features/dispatch",
@@ -2614,7 +2679,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:25:26.110Z"
+      "updatedAt": "2027-01-02T00:32:58.315Z"
     },
     {
       "id": "guides/features/documentation",
@@ -2645,7 +2710,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.315Z"
     },
     {
       "id": "guides/features/engineers",
@@ -2681,7 +2746,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.315Z"
     },
     {
       "id": "guides/features/execution-policy",
@@ -2715,7 +2780,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.316Z"
     },
     {
       "id": "guides/features/feature-management",
@@ -2750,7 +2815,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.316Z"
     },
     {
       "id": "guides/features/integrations-hub",
@@ -2785,7 +2850,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.316Z"
     },
     {
       "id": "guides/features/keys",
@@ -2821,7 +2886,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T04:07:52.395Z"
+      "updatedAt": "2027-01-02T00:32:58.316Z"
     },
     {
       "id": "guides/features/logs",
@@ -2856,7 +2921,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.395Z"
+      "updatedAt": "2027-01-02T00:32:58.316Z"
     },
     {
       "id": "guides/features/sessions",
@@ -2892,7 +2957,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2026-12-31T04:07:52.395Z"
+      "updatedAt": "2027-01-02T00:32:58.317Z"
     },
     {
       "id": "guides/features/settings",
@@ -2929,7 +2994,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.395Z"
+      "updatedAt": "2027-01-02T00:32:58.317Z"
     },
     {
       "id": "guides/features/workstation",
@@ -2961,7 +3026,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:25:26.110Z"
+      "updatedAt": "2027-01-02T00:32:58.317Z"
     },
     {
       "id": "guides/features/xmux",
@@ -2992,7 +3057,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.395Z"
+      "updatedAt": "2027-01-02T00:32:58.317Z"
     },
     {
       "id": "guides/getting-started",
@@ -3024,7 +3089,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:25:26.110Z"
+      "updatedAt": "2027-01-02T00:32:58.317Z"
     },
     {
       "id": "guides/index",
@@ -3055,7 +3120,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:26:00.795Z"
+      "updatedAt": "2027-01-02T00:32:58.340Z"
     },
     {
       "id": "guides/showcase",
@@ -3086,7 +3151,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T05:14:13.870Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/solutions/coordinator-agent-framework",
@@ -3118,7 +3183,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.395Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/solutions/fragmented-tools",
@@ -3152,7 +3217,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Public candidate needs review before external publishing",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.395Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/solutions/index",
@@ -3183,7 +3248,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.395Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/solutions/live-agent-observability",
@@ -3215,7 +3280,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.395Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/solutions/multi-project-multi-task",
@@ -3246,7 +3311,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.395Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/solutions/prompt-context-automation",
@@ -3278,7 +3343,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.395Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/solutions/realtime-voice-asr-tts",
@@ -3310,7 +3375,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/standards/index",
@@ -3343,7 +3408,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/standards/industry-localization-practices",
@@ -3375,7 +3440,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/standards/multilingual-interface-architecture",
@@ -3408,7 +3473,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.342Z"
     },
     {
       "id": "guides/standards/standards-update-governance",
@@ -3441,7 +3506,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.342Z"
     },
     {
       "id": "integrations/company-standards-plugin-contract",
@@ -3477,7 +3542,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.342Z"
     },
     {
       "id": "integrations/readme",
@@ -3508,7 +3573,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "integrations"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.342Z"
     },
     {
       "id": "product/competitive-analysis",
@@ -3539,7 +3604,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "product"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.342Z"
     },
     {
       "id": "product/project-manager-prd",
@@ -3575,7 +3640,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.342Z"
     },
     {
       "id": "product/readme",
@@ -3606,7 +3671,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "product"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.342Z"
     },
     {
       "id": "product/target-audience",
@@ -3640,7 +3705,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.343Z"
     },
     {
       "id": "product/user-scenarios",
@@ -3676,7 +3741,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local key storage",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.343Z"
     },
     {
       "id": "project-process/2026-05-12-dev-storage-abstraction",
@@ -3712,7 +3777,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local key storage"
       ],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.344Z"
     },
     {
       "id": "project-process/2026-05-18-plugin-runtime-isolation",
@@ -3747,7 +3812,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.344Z"
     },
     {
       "id": "project-process/2026-05-19-execution-target-dispatch-update",
@@ -3781,7 +3846,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.344Z"
     },
     {
       "id": "project-process/2026-05-24-commercial-readiness-status",
@@ -3814,7 +3879,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
       "warnings": [
         "Mentions secrets, tokens, or credentials"
       ],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.344Z"
     },
     {
       "id": "project-process/2026-05-25-commercial-readiness-update",
@@ -3848,7 +3913,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.344Z"
     },
     {
       "id": "project-process/2026-05-28-xmux-select-element-verification",
@@ -3880,7 +3945,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "runbook"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.344Z"
     },
     {
       "id": "project-process/2026-05-29-llm-arena-evaluation-validation-report",
@@ -3915,7 +3980,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local service ports"
       ],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.344Z"
     },
     {
       "id": "project-process/2026-05-29-llm-arena-reference-flow",
@@ -3951,7 +4016,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions local service ports",
         "Mentions execution or command policy"
       ],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.344Z"
     },
     {
       "id": "project-process/2026-05-29-vlm-arena-image-persistence-report",
@@ -3983,7 +4048,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.344Z"
     },
     {
       "id": "project-process/2026-05-29-vlm-image-to-image-evaluation-report",
@@ -4018,7 +4083,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions local service ports"
       ],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.344Z"
     },
     {
       "id": "project-process/commands/daily-report",
@@ -4052,7 +4117,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "Mentions secrets, tokens, or credentials",
         "Mentions roadmap, pricing, investor, or strategy material"
       ],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.345Z"
     },
     {
       "id": "project-process/commands/debug-retro",
@@ -4084,7 +4149,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.345Z"
     },
     {
       "id": "project-process/commands/feature-kickoff",
@@ -4116,7 +4181,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.345Z"
     },
     {
       "id": "project-process/commands/feature-resume",
@@ -4147,7 +4212,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "project-process"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.345Z"
     },
     {
       "id": "project-process/commands/update-progress",
@@ -4178,7 +4243,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "project-process"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.397Z"
+      "updatedAt": "2027-01-02T00:32:58.345Z"
     },
     {
       "id": "project-process/commands/verify-before-complete",
@@ -4209,7 +4274,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "project-process"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.398Z"
+      "updatedAt": "2027-01-02T00:32:58.345Z"
     },
     {
       "id": "superpowers/plans/2026-06-22-progress-templates-delete-custom-sheet",
@@ -4242,12 +4307,13 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
         "No classification frontmatter and folder is not covered by the classification standard",
         "Folder is not covered by the classification standard"
       ],
-      "updatedAt": "2026-12-31T04:07:52.398Z"
+      "updatedAt": "2027-01-02T00:32:58.345Z"
     }
   ],
   "routes": [
     "",
     "architecture",
+    "architecture/decisions",
     "archive",
     "deployment",
     "design",
@@ -4281,6 +4347,7 @@ export const DOCUMENTATION_SITE_INTERNAL_MANIFEST = {
     "architecture/adr-016-supabase-cloud-control-plane-and-developer-runner",
     "architecture/adr-017-schema-v10-engineer-access-policies",
     "architecture/architecture-overview",
+    "architecture/decisions/adr-018-hexagonal-ports-and-adapters",
     "architecture/readme",
     "archive/archived-20260512-05-adr-tauri",
     "deployment/readme",

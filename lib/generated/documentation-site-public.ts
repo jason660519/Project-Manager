@@ -4,7 +4,7 @@ import type { DocumentationSiteManifest } from '../documentation/types';
 
 export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
   "sync": {
-    "generatedAt": "2026-12-31T05:14:13.870Z",
+    "generatedAt": "2027-01-02T00:35:15.627Z",
     "generatorVersion": "2.0.0",
     "mode": "heuristic",
     "sourceRoot": "docs",
@@ -12,11 +12,11 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
     "totalDocuments": 13,
     "totalFolders": 5,
     "publicDocuments": 37,
-    "internalDocuments": 69,
+    "internalDocuments": 70,
     "restrictedDocuments": 1,
     "publishableDocuments": 13,
-    "reviewRequiredDocuments": 66,
-    "warningCount": 134
+    "reviewRequiredDocuments": 67,
+    "warningCount": 135
   },
   "folders": [
     {
@@ -198,7 +198,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "deployment"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.391Z"
+      "updatedAt": "2027-01-02T00:32:58.308Z"
     },
     {
       "id": "guides/features/agent-workflows",
@@ -230,7 +230,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.314Z"
     },
     {
       "id": "guides/features/dispatch",
@@ -261,7 +261,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:25:26.110Z"
+      "updatedAt": "2027-01-02T00:32:58.315Z"
     },
     {
       "id": "guides/features/documentation",
@@ -292,7 +292,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.394Z"
+      "updatedAt": "2027-01-02T00:32:58.315Z"
     },
     {
       "id": "guides/features/workstation",
@@ -324,7 +324,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:25:26.110Z"
+      "updatedAt": "2027-01-02T00:32:58.317Z"
     },
     {
       "id": "guides/features/xmux",
@@ -355,7 +355,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.395Z"
+      "updatedAt": "2027-01-02T00:32:58.317Z"
     },
     {
       "id": "guides/getting-started",
@@ -387,7 +387,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:25:26.110Z"
+      "updatedAt": "2027-01-02T00:32:58.317Z"
     },
     {
       "id": "guides/index",
@@ -418,7 +418,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:26:00.795Z"
+      "updatedAt": "2027-01-02T00:32:58.340Z"
     },
     {
       "id": "guides/showcase",
@@ -449,7 +449,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T05:14:13.870Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/standards/index",
@@ -482,7 +482,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/standards/industry-localization-practices",
@@ -514,7 +514,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "guides"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.341Z"
     },
     {
       "id": "guides/standards/multilingual-interface-architecture",
@@ -547,7 +547,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.342Z"
     },
     {
       "id": "guides/standards/standards-update-governance",
@@ -580,7 +580,7 @@ export const DOCUMENTATION_SITE_PUBLIC_MANIFEST = {
         "table"
       ],
       "warnings": [],
-      "updatedAt": "2026-12-31T04:07:52.396Z"
+      "updatedAt": "2027-01-02T00:32:58.342Z"
     }
   ],
   "routes": [
