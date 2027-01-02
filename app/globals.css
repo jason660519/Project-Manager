@@ -3,7 +3,9 @@
 @tailwind utilities;
 
 /* ── Theme CSS variables ─────────────────────────────────────────────────── */
-/* Shell-level color tokens only. Content-area colors inherit from Tailwind.  */
+/* Orca-flavoured neutral monochrome theme. The chrome is quiet grey; color is  */
+/* reserved for state. Values mirror Orca's dark tokens                         */
+/* (orca/src/renderer/src/assets/main.css).                                     */
 
 :root {
   color-scheme: dark;
@@ -11,73 +13,52 @@
   font-size: calc(16px * var(--pm-font-zoom));
   transition: font-size 120ms ease;
 
-  /* default = Hermes Teal adapted to PM's emerald palette */
-  --pm-bg-rgb:       7 27 24;
-  --pm-panel:        7 29 26;
-  --pm-input:        3 16 15;
-  --pm-rail:         6 21 18;
-  --pm-deep:         2 9 8;
-  --pm-card:         10 38 34;
-  --pm-card-2:       8 35 31;
-  --pm-card-3:       4 32 29;
+  /* Semantic tokens (Orca dark) */
+  --background:          #0a0a0a;
+  --foreground:          #f0f0f0;
+  --card:                #171717;
+  --card-foreground:     #f0f0f0;
+  --popover:             #171717;
+  --popover-foreground:  #f0f0f0;
+  --primary:             #e5e5e5;
+  --primary-foreground:  #0a0a0a;
+  --secondary:           #262626;
+  --secondary-foreground:#f0f0f0;
+  --muted:               #262626;
+  --muted-foreground:    #a1a1a1;
+  --accent:              #404040;
+  --accent-foreground:   #f0f0f0;
+  --destructive:         #ff6568;
+  --destructive-foreground:#0a0a0a;
+  --border:              rgba(255, 255, 255, 0.07);
+  --input:               rgba(255, 255, 255, 0.15);
+  --ring:                #737373;
+  --radius:              0.625rem;
+  --sidebar:             #171717;
+  --sidebar-foreground:  #f0f0f0;
+  --sidebar-border:      rgba(255, 255, 255, 0.07);
+
+  /* PM shell tokens — raw "R G B" triplets kept for rgb(var(--pm-*)) callers. */
+  --pm-bg-rgb:       10 10 10;
+  --pm-panel:        23 23 23;
+  --pm-input:        15 15 15;
+  --pm-rail:         23 23 23;
+  --pm-deep:          5 5 5;
+  --pm-card:         23 23 23;
+  --pm-card-2:       28 28 28;
+  --pm-card-3:       32 32 32;
   --pm-bg:           rgb(var(--pm-bg-rgb));
-  --pm-sidebar:      rgba(6, 21, 18, 0.95);
-  --pm-glow:         rgba(214, 185, 118, 0.12);
-  --pm-glow-from:    rgba(14, 63, 56, 0.9);
-  --pm-glow-to:      rgba(4, 18, 17, 0.98);
-  --pm-active-bg:    rgba(6, 35, 28, 0.6);
-  --pm-accent:       rgb(110 231 183);
-}
-
-[data-theme="midnight"] {
-  --pm-bg:           rgb(10 10 31);
-  --pm-sidebar:      rgba(8, 8, 32, 0.95);
-  --pm-glow:         rgba(167, 139, 250, 0.18);
-  --pm-glow-from:    rgba(15, 10, 50, 0.9);
-  --pm-glow-to:      rgba(4, 4, 20, 0.98);
-  --pm-active-bg:    rgba(20, 15, 50, 0.6);
-  --pm-accent:       rgb(167 139 250);
-}
-
-[data-theme="ember"] {
-  --pm-bg:           rgb(26 10 6);
-  --pm-sidebar:      rgba(21, 8, 4, 0.95);
-  --pm-glow:         rgba(249, 115, 22, 0.28);
-  --pm-glow-from:    rgba(50, 20, 8, 0.9);
-  --pm-glow-to:      rgba(20, 6, 2, 0.98);
-  --pm-active-bg:    rgba(50, 20, 8, 0.6);
-  --pm-accent:       rgb(251 146 60);
-}
-
-[data-theme="mono"] {
-  --pm-bg:           rgb(14 14 14);
-  --pm-sidebar:      rgba(10, 10, 10, 0.95);
-  --pm-glow:         rgba(255, 255, 255, 0.06);
-  --pm-glow-from:    rgba(20, 20, 20, 0.9);
-  --pm-glow-to:      rgba(8, 8, 8, 0.98);
-  --pm-active-bg:    rgba(30, 30, 30, 0.6);
-  --pm-accent:       rgb(229 229 229);
-}
-
-/* ── Shell background gradients (theme-aware) ────────────────────────────── */
-.pm-bg-noise {
-  background-image:
-    linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
-  background-size: 72px 72px;
-}
-
-.pm-bg-glow {
-  background-image:
-    radial-gradient(circle at 50% 0%, var(--pm-glow), transparent 38%),
-    linear-gradient(135deg, var(--pm-glow-from), var(--pm-glow-to) 62%);
+  --pm-sidebar:      rgba(23, 23, 23, 0.94);
+  --pm-active-bg:    rgba(255, 255, 255, 0.06);
+  --pm-accent:       #e5e5e5;
 }
 
 /* ── Base reset ──────────────────────────────────────────────────────────── */
 body {
   margin: 0;
   background: var(--pm-bg);
-  color: rgb(245 245 244);
+  color: var(--foreground);
+  font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 button,
@@ -87,7 +68,7 @@ textarea {
 }
 
 ::selection {
-  background: rgba(253, 230, 138, 0.35);
+  background: rgba(255, 255, 255, 0.16);
 }
 
 /* ── Always-visible styled scrollbars for table / sheet scroll panes ───────── */
@@ -104,12 +85,12 @@ textarea {
 .pm-scroll::-webkit-scrollbar { height: 12px; width: 12px; }
 .pm-scroll::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.03); }
 .pm-scroll::-webkit-scrollbar-thumb {
-  background: rgba(168, 162, 158, 0.4);
+  background: rgba(255, 255, 255, 0.16);
   border-radius: 7px;
   border: 3px solid transparent;
   background-clip: content-box;
 }
-.pm-scroll::-webkit-scrollbar-thumb:hover { background: rgba(214, 211, 209, 0.6); }
+.pm-scroll::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.28); }
 .pm-scroll::-webkit-scrollbar-corner { background: transparent; }
 
 /* Thin persistent-bar variant. Same WKWebView trick as .pm-scroll (NO
@@ -120,31 +101,31 @@ textarea {
 .pm-scroll-thin::-webkit-scrollbar { height: 7px; width: 7px; }
 .pm-scroll-thin::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.02); }
 .pm-scroll-thin::-webkit-scrollbar-thumb {
-  background: rgba(168, 162, 158, 0.35);
+  background: rgba(255, 255, 255, 0.14);
   border-radius: 4px;
   border: 2px solid transparent;
   background-clip: content-box;
 }
-.pm-scroll-thin::-webkit-scrollbar-thumb:hover { background: rgba(214, 211, 209, 0.55); }
+.pm-scroll-thin::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.26); }
 .pm-scroll-thin::-webkit-scrollbar-corner { background: transparent; }
 
 /* ── FeatureDocPanel markdown prose ─────────────────────────────────────── */
-.pm-prose { color: rgb(214 211 209); font-size: 13px; line-height: 1.7; }
-.pm-prose h1 { font-size: 17px; font-weight: 700; color: rgb(245 245 244); margin: 0 0 12px; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 6px; }
-.pm-prose h2 { font-size: 14px; font-weight: 600; color: rgb(231 229 228); margin: 20px 0 8px; letter-spacing: 0.03em; }
-.pm-prose h3 { font-size: 13px; font-weight: 600; color: rgb(214 211 209); margin: 16px 0 6px; }
+.pm-prose { color: rgb(212 212 212); font-size: 13px; line-height: 1.7; }
+.pm-prose h1 { font-size: 17px; font-weight: 700; color: var(--foreground); margin: 0 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+.pm-prose h2 { font-size: 14px; font-weight: 600; color: var(--foreground); margin: 20px 0 8px; letter-spacing: 0.03em; }
+.pm-prose h3 { font-size: 13px; font-weight: 600; color: rgb(212 212 212); margin: 16px 0 6px; }
 .pm-prose p  { margin: 0 0 10px; }
 .pm-prose ul, .pm-prose ol { margin: 0 0 10px 18px; padding: 0; }
 .pm-prose li { margin-bottom: 4px; }
-.pm-prose strong { color: rgb(245 245 244); font-weight: 600; }
-.pm-prose code { font-family: ui-monospace, monospace; font-size: 11px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1); border-radius: 3px; padding: 1px 5px; color: rgb(110 231 183); }
-.pm-prose pre  { background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 4px; padding: 12px 14px; overflow-x: auto; margin: 0 0 12px; }
-.pm-prose pre code { background: none; border: none; padding: 0; color: rgb(163 230 53); font-size: 11.5px; }
-.pm-prose blockquote { border-left: 2px solid rgba(110,231,183,0.4); margin: 0 0 10px 0; padding: 4px 12px; color: rgb(168 162 158); font-style: italic; }
-.pm-prose hr { border: none; border-top: 1px solid rgba(255,255,255,0.1); margin: 18px 0; }
-.pm-prose a  { color: rgb(103 232 249); text-decoration: underline; text-underline-offset: 2px; }
-.pm-prose a:hover { color: rgb(165 243 252); }
+.pm-prose strong { color: var(--foreground); font-weight: 600; }
+.pm-prose code { font-family: var(--font-mono, ui-monospace), monospace; font-size: 11px; background: rgba(255,255,255,0.06); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; color: var(--foreground); }
+.pm-prose pre  { background: rgba(0,0,0,0.4); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; overflow-x: auto; margin: 0 0 12px; }
+.pm-prose pre code { background: none; border: none; padding: 0; color: rgb(212 212 212); font-size: 11.5px; }
+.pm-prose blockquote { border-left: 2px solid var(--border); margin: 0 0 10px 0; padding: 4px 12px; color: var(--muted-foreground); font-style: italic; }
+.pm-prose hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
+.pm-prose a  { color: var(--foreground); text-decoration: underline; text-underline-offset: 2px; }
+.pm-prose a:hover { color: #ffffff; }
 .pm-prose table { width: 100%; border-collapse: collapse; margin: 0 0 12px; font-size: 12px; }
-.pm-prose th { background: rgba(255,255,255,0.06); color: rgb(231 229 228); font-weight: 600; text-align: left; padding: 6px 10px; border: 1px solid rgba(255,255,255,0.08); }
-.pm-prose td { padding: 5px 10px; border: 1px solid rgba(255,255,255,0.07); color: rgb(214 211 209); }
-.pm-prose tr:nth-child(even) td { background: rgba(255,255,255,0.025); }
+.pm-prose th { background: rgba(255,255,255,0.05); color: var(--foreground); font-weight: 600; text-align: left; padding: 6px 10px; border: 1px solid var(--border); }
+.pm-prose td { padding: 5px 10px; border: 1px solid var(--border); color: rgb(212 212 212); }
+.pm-prose tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
