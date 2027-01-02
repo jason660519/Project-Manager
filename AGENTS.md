@@ -71,7 +71,10 @@ Full pipeline + data flow: [`docs/architecture/architecture-overview.md`](./docs
    - **ADR-004** — Anthropic key never reaches the renderer; proxy through `call_anthropic`
    - **ADR-018** — hexagonal Ports and Adapters. Third-party apps, IDEs, agent CLIs, MCP servers, and other runtimes integrate through versioned Ports. Domain code, use cases, UI, and Tauri commands must not bind to a vendor. Read [`docs/architecture/decisions/ADR-018-hexagonal-ports-and-adapters.md`](./docs/architecture/decisions/ADR-018-hexagonal-ports-and-adapters.md) before changing adapters, plugins, dispatch, ingestion, secrets, sessions, or source sync.
 4. **Verification baseline.** Run **`npm run verify:baseline`** (single gate) before claiming
-   done or shipping. Partial runs do not count.
+   done or shipping. Partial runs do not count. Verification is local-first: the
+   pre-push hook runs the full baseline by default, hooks auto-enable on `npm install`,
+   and GitHub Actions is manual-only (`workflow_dispatch`). Git hooks cannot be forced;
+   `--no-verify` or an uninstalled clone removes local protection.
 5. **No false completion.** Never mark a feature 100%, say "verification passed", or offer
    commit / PR without green `verify:baseline` and (for UI) manual browser smoke in
    Chrome / Safari / Tauri (not Cursor embedded browser alone).
@@ -99,6 +102,21 @@ Full pipeline + data flow: [`docs/architecture/architecture-overview.md`](./docs
 npm run verify:baseline   # typecheck + docs + hygiene + test + cargo + build
 ```
 
+Verification is **local-first**:
+
+- `npm install` / `npm ci` auto-enables the repository hooks (`.githooks/`) through
+  the `prepare` lifecycle script (`core.hooksPath=.githooks`). The installer skips
+  safely outside a git worktree, when git is unavailable, or in CI.
+- `.githooks/pre-push` runs **full `npm run verify:baseline` locally by default**
+  before every push. `PM_PRE_PUSH_QUICK=1 git push` runs `npm run verify:quick` as an
+  explicit lighter gate instead; `PM_SKIP_PRE_PUSH_VERIFY=1 git push` skips the hook
+  entirely (document why in the PR).
+- `.github/workflows/verify-baseline.yml` is **manual-only** (`workflow_dispatch`); it
+  no longer runs automatically on `pull_request` or `push`.
+- **Residual risk:** hooks cannot be enforced by git. Someone can bypass with
+  `--no-verify` or push from a clone where hooks were never installed. CI is manual-only,
+  so reviewers must treat a missing or red local `verify:baseline` result as a blocker.
+
 For UI / routing / `'use client'` / i18n / localStorage changes also do manual browser
 smoke per [`docs/engineering/verification-runbook.md`](./docs/engineering/verification-runbook.md) §6.
 
@@ -115,6 +133,7 @@ npm run verify:baseline   # Single completion gate (see §6)
 npm run build             # Static export to out/
 npm run docs:check        # Bilingual doc governance
 npm run agents:check      # AI-config drift check (see multi-ai-config.md)
+npm run githooks:install  # Re-enable repo hooks manually (npm install does this automatically)
 cargo check --manifest-path src-tauri/Cargo.toml
 ```
 

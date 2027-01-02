@@ -139,13 +139,22 @@ npm run tauri:build           # Builds production installer (.app / .exe; reject
 
 - `npm run guard:legacy-surfaces`
 - `npm run branch:check`
+- `npm run verify:baseline`
 - `npm run verify:quick`
 - `npm run typecheck`
 - `npm run build`
 - `npm run docs:check`
 - `npm run docs:site:check`
 - `npm run standards:check`
+- `npm run githooks:install`
 - `npm audit --omit=dev`
+
+Verification is **local-first**: `npm install` / `npm ci` auto-enables the repo git hooks
+(`.githooks/`), and `git push` runs the full `npm run verify:baseline` locally by default.
+GitHub Actions (`.github/workflows/verify-baseline.yml`) is manual-only via
+`workflow_dispatch`. See [Verification Runbook §7](./docs/engineering/verification-runbook.md#7-ci-and-local-git-hooks)
+for the `PM_PRE_PUSH_QUICK=1` / `PM_SKIP_PRE_PUSH_VERIFY=1` flags and the residual
+`--no-verify` / uninstalled-clone bypass risk.
 
 ## Technical Documentation Entrance
 

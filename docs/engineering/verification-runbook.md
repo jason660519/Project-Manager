@@ -1,8 +1,8 @@
 # Verification Runbook
 
 > Status: Active  
-> Last updated: 2026-06-04
-> Primary files: `package.json`, `scripts/verify-quick.sh`, `scripts/verify-baseline.sh`, `scripts/docs-governance-check.sh`, `src-tauri/Cargo.toml`, `vitest.config.ts`
+> Last updated: 2027-01-02
+> Primary files: `package.json`, `scripts/verify-quick.sh`, `scripts/verify-baseline.sh`, `scripts/install-githooks.sh`, `.githooks/pre-push`, `.github/workflows/verify-baseline.yml`, `scripts/docs-governance-check.sh`, `src-tauri/Cargo.toml`, `vitest.config.ts`
 
 ---
 
@@ -45,8 +45,9 @@ npm run build
 ```
 
 Use `verify:quick` for narrow local checks, but do not treat it as release
-readiness. PR/main landing still requires one `verify:baseline` after syncing
-the branch with `origin/main`.
+readiness. Landing still requires one `verify:baseline` after syncing the branch
+with `origin/main`; `.githooks/pre-push` now runs that full baseline locally by
+default (see §7).
 
 ## 2. What Each Check Covers
 
@@ -201,7 +202,14 @@ Operational controls:
 
 Workflow: `.github/workflows/verify-baseline.yml`
 
-Runs on every **pull request** and **push to `main`**: `npm run verify:baseline` (typecheck, docs, hygiene, full tests, `cargo check`, static build). Company `standards:check` is skipped in CI (`VERIFY_SKIP_STANDARDS=1`) because the standards repo path is machine-local; run `npm run standards:check` locally before ship.
+**Manual-only.** GitHub Actions no longer runs automatically on `pull_request` or
+`push`; the workflow is triggered only via **`workflow_dispatch`** (Actions tab
+or `gh workflow run verify-baseline.yml`). Manual runs still perform
+`npm run verify:baseline` (typecheck, docs, hygiene, full tests, `cargo check`,
+static build) plus the optional macOS Tauri E2E smoke job
+(`e2e-tauri-pilot-smoke`). Company `standards:check` is skipped in CI
+(`VERIFY_SKIP_STANDARDS=1`) because the standards repo path is machine-local; run
+`npm run standards:check` locally before ship.
 
 ### 7.1a Scheduled Company Standards Governance
 
@@ -212,23 +220,48 @@ Company Standards governance is the right home for recurring cross-app checks:
 - File naming and documentation layout trend reports across governed apps.
 - App profile adoption and standards package extraction readiness.
 
-Scheduled governance supplements PR checks; it does not replace per-diff
-typecheck, tests, build, Rust, static-export, schema, bridge, or manual UI smoke.
+Scheduled governance supplements local pre-push/landing checks and manual
+workflow runs; it does not replace per-diff typecheck, tests, build, Rust,
+static-export, schema, bridge, or manual UI smoke.
 
-### 7.2 Local git hooks (optional, recommended)
+### 7.2 Local git hooks (auto-installed; local-first)
 
-Install once per clone:
+`npm install` / `npm ci` runs the root `prepare` lifecycle script, which invokes
+`bash scripts/install-githooks.sh --auto`:
+
+- It sets `core.hooksPath=.githooks` in the current repo/worktree and makes
+  `.githooks/pre-commit` and `.githooks/pre-push` executable.
+- It exits 0 quietly when git is unavailable, the directory is not inside a git
+  worktree, or `CI` / `GITHUB_ACTIONS` is set. Set
+  `PM_SKIP_GITHOOKS_INSTALL=1` to skip it explicitly.
+- To re-enable manually in an existing clone, run:
 
 ```bash
 npm run githooks:install
 ```
 
+Confirm activation with `git config --get core.hooksPath` (expected: `.githooks`).
+
 Hooks live under `.githooks/`:
 
 - `pre-commit` runs **`npm run verify:static-export`** when staged files include `.ts` / `.tsx`, plus table-governance static checks for table surfaces. Fast guard against client `fs` leaks, hydration footguns, and incomplete table baseline fixes.
-- `pre-push` runs **`npm run verify:quick`** for every push. It deliberately does **not** escalate to the full baseline for `main` — CI runs `verify:baseline` on every PR and push to `main` as the clean-clone source of truth, so duplicating it locally only adds latency and tempts the `PM_SKIP_PRE_PUSH_VERIFY=1` escape hatch. Set `PM_PRE_PUSH_BASELINE=1` to force the full baseline locally before a push when you want it.
+- `pre-push` runs **full `npm run verify:baseline` locally by default** for every push and prints the exact command it is about to run. Controls:
+  - `PM_PRE_PUSH_QUICK=1 git push` — run `npm run verify:quick` instead (explicit lighter gate; not a release-readiness claim).
+  - `PM_SKIP_PRE_PUSH_VERIFY=1 git push` — skip the hook entirely (existing escape hatch; use only when justified and document why in the PR).
+  - `PM_PRE_PUSH_BASELINE=1` — still accepted for backwards compatibility, but full baseline is now the default, so it changes nothing.
+  - Precedence: `PM_SKIP_PRE_PUSH_VERIFY=1` > `PM_PRE_PUSH_QUICK=1` > default full baseline.
 
-To bypass in an emergency (discouraged): `git commit --no-verify` or `PM_SKIP_PRE_PUSH_VERIFY=1 git push` — document why in the PR.
+**Residual risk:** git hooks cannot be enforced by git. Anyone can remove local
+protection with `git commit --no-verify` / `git push --no-verify`,
+`PM_SKIP_PRE_PUSH_VERIFY=1`, or by pushing from a clone where hooks were never
+installed (for example a tarball or a repo where install scripts were skipped).
+Because GitHub Actions is manual-only, a bypassed push has no automatic cloud
+`verify:baseline` backstop; reviewers must ask for the local result and treat a
+missing or red local baseline as a blocker.
+
+To bypass in an emergency (discouraged): `git commit --no-verify`,
+`git push --no-verify`, or `PM_SKIP_PRE_PUSH_VERIFY=1 git push` — document why in
+the PR. Bypassing removes local protection and is not equivalent to passing.
 
 ---
 
@@ -266,8 +299,9 @@ cargo check --manifest-path src-tauri/Cargo.toml
 npm run build
 ```
 
-小型 local 檢查可跑 `verify:quick`，但 PR/main landing 仍必須在同步 `origin/main`
-後跑一次 `verify:baseline`。
+小型 local 檢查可跑 `verify:quick`，但 landing 仍必須在同步 `origin/main`
+後跑一次 `verify:baseline`；`.githooks/pre-push` 現在預設會在本機執行完整
+baseline（見 §7）。
 
 ## 2. 各檢查涵蓋範圍
 
@@ -406,22 +440,35 @@ npm run verify:restart-pm
 
 Workflow：`.github/workflows/verify-baseline.yml`
 
-每個 **pull request** 與 **push 到 `main`** 執行 `npm run verify:baseline`（typecheck、docs、hygiene、完整 tests、`cargo check`、static build）。CI 略過 Company `standards:check`（`VERIFY_SKIP_STANDARDS=1`），因 standards repo 路徑在本機；ship 前請在本機跑 `npm run standards:check`。
+改為 **manual-only**：GitHub Actions 不再於 `pull_request` 或 `push` 自動執行，僅透過 **`workflow_dispatch`** 手動觸發（Actions 分頁或 `gh workflow run verify-baseline.yml`）。手動執行時仍會跑 `npm run verify:baseline`（typecheck、docs、hygiene、完整 tests、`cargo check`、static build），並保留選用的 macOS Tauri E2E smoke job（`e2e-tauri-pilot-smoke`）。CI 略過 Company `standards:check`（`VERIFY_SKIP_STANDARDS=1`），因 standards repo 路徑在本機；ship 前請在本機跑 `npm run standards:check`。
 
-### 7.2 Local git hooks（選用，建議）
+### 7.2 本機 git hooks（自動安裝；local-first）
 
-每個 clone 安裝一次：
+`npm install` / `npm ci` 會執行 root `prepare` lifecycle script，呼叫
+`bash scripts/install-githooks.sh --auto`：
+
+- 在目前 repo/worktree 設定 `core.hooksPath=.githooks`，並讓 `.githooks/pre-commit` 與 `.githooks/pre-push` 可執行。
+- 若 git 不可用、不在 git worktree 內、或已設定 `CI` / `GITHUB_ACTIONS`，會安靜地 exit 0。也可用 `PM_SKIP_GITHOOKS_INSTALL=1` 明確略過。
+- 既有 clone 可手動重新啟用：
 
 ```bash
 npm run githooks:install
 ```
 
+用 `git config --get core.hooksPath` 確認啟用狀態（預期為 `.githooks`）。
+
 Hook 位於 `.githooks/`：
 
 - `pre-commit`：當 staged 檔含 `.ts` / `.tsx` 時執行 **`npm run verify:static-export`**，並對 table surfaces 跑 table-governance 靜態檢查。快速擋 client `fs` leak、hydration 反模式與未完成的 table baseline 修正。
-- `pre-push`：每次 push 都執行 **`npm run verify:quick`**。刻意**不**為 `main` 升級成 full baseline —— CI 已在每個 PR 與 push 到 `main` 跑 `verify:baseline` 當 clean-clone 唯一真相來源，本機重複只會增加延遲並誘使大家用 `PM_SKIP_PRE_PUSH_VERIFY=1` 跳過。需要時設 `PM_PRE_PUSH_BASELINE=1` 在 push 前強制跑一次 full baseline。
+- `pre-push`：每次 push 前預設**在本機執行完整 `npm run verify:baseline`**，並清楚印出即將執行的指令。控制旗標：
+  - `PM_PRE_PUSH_QUICK=1 git push`：改跑 `npm run verify:quick`（明確的較輕關卡；不代表可 release）。
+  - `PM_SKIP_PRE_PUSH_VERIFY=1 git push`：完全略過 hook（既有 escape hatch；僅在合理情況使用，並在 PR 說明原因）。
+  - `PM_PRE_PUSH_BASELINE=1`：仍接受以維持向下相容，但 full baseline 已是預設，因此不改變行為。
+  - 優先順序：`PM_SKIP_PRE_PUSH_VERIFY=1` > `PM_PRE_PUSH_QUICK=1` > 預設 full baseline。
 
-緊急略過（不建議）：`git commit --no-verify` 或 `PM_SKIP_PRE_PUSH_VERIFY=1 git push` — 請在 PR 說明原因。
+**殘餘風險：** git 無法強制執行 hooks。任何人仍可用 `git commit --no-verify` / `git push --no-verify`、`PM_SKIP_PRE_PUSH_VERIFY=1`，或從從未安裝 hooks 的 clone（例如 tarball 或略過 install scripts 的 repo）push 來移除本機保護。由於 GitHub Actions 已改為僅手動觸發，被繞過的 push 不會自動獲得雲端 `verify:baseline` 保護；reviewer 必須要求提供本機結果，並把缺少或失敗的本機 baseline 視為阻擋合併。
+
+緊急略過（不建議）：`git commit --no-verify`、`git push --no-verify` 或 `PM_SKIP_PRE_PUSH_VERIFY=1 git push` — 請在 PR 說明原因。繞過會移除本機保護，不等於驗證通過。
 
 ---
 

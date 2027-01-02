@@ -1,13 +1,13 @@
-# Full verification baseline — required on pull requests and pushes to main.
+# Full verification baseline — manual-only (workflow_dispatch).
+# Local-first policy: `npm install`/`npm ci` auto-enables the repo githooks and
+# `.githooks/pre-push` runs `npm run verify:baseline` locally by default.
+# Automatic pull_request/push triggers were removed; run this manually from the
+# Actions tab or with `gh workflow run verify-baseline.yml`.
 # Mirrors `npm run verify:baseline` (see scripts/verify-baseline.sh).
 #
 name: Verify Baseline
 
 on:
-  pull_request:
-    branches: [main]
-  push:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:
